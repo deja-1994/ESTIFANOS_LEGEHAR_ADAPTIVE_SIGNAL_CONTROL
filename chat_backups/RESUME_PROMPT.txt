@@ -1,0 +1,10 @@
+Continue my Estifanos–Legehar MSc traffic-signal project from the attached files or the authorized repository:
+https://github.com/deja-1994/ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL
+
+First read chat_backups/PROJECT_MASTER_INSTRUCTIONS.md and the latest dated PROJECT_HANDOVER file. Follow the master instructions and any later explicit corrections from me. Treat the handover as a summary, not a full transcript.
+
+Use current local project files first, then verified current GitHub contents. Inspect current evidence before assuming that the 2026-10-06 repository mismatch still exists. Keep user-provided facts separate from independently verified findings.
+
+The immediate research priority is a validated movement-level Max Pressure observer for Legehar. Preserve the research sequence and do not jump to RL/LLM. State missing files or unresolved assumptions rather than inventing them.
+
+When substantive project work is completed, save a new dated checkpoint in chat_backups, preserve earlier ones, and provide the verified GitHub link. Be explicit if saving fails. A saved checkpoint is not an automatic backup of every account conversation.
