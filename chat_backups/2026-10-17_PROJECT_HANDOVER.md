@@ -96,3 +96,28 @@ Reported output confirms:
   - `02_sumo_model/network/working/corridor_legehar_3lane.net.xml.gz`
 - Nothing is staged. These local modifications have not yet been committed or pushed according to this status output.
 - Safe next step: make an external backup of these three files, inspect both configuration diffs and compare decompressed local network XML with the tracked HEAD version. Do not restore/reset or commit/push until the changes are reviewed.
+
+
+## Network structure comparison result supplied by researcher on 2026-10-17
+
+The read-only script `compare_network_structure.py` compared the current Windows local XML with `origin/master`.
+
+Reported top-level counts:
+- Local: 692 edges, 196 junctions, 1,262 connections.
+- GitHub: 690 edges, 190 junctions, 1,238 connections.
+- Both parsed successfully with XML root `net`.
+
+Important local-vs-remote difference at Bole-Outgoing:
+- Local `224859351#0` connects from `cluster_1642556745_2304667126_2304667130_2304667132` to `6952119961`, has four lanes, assigned length `220.00`, and lane shapes of approximately 80 m.
+- GitHub `224859351#0` has four lanes, assigned length `79.68`, and similar approximately 80 m lane shapes.
+- Local `6952119961` is `type="priority"`, has four internal lanes, and four through connections from `224859351#0` to `E3`.
+- GitHub `6952119961` is `type="dead_end"`, has no internal lanes in its junction record, and the four connections to `E3` are absent.
+- The local network therefore contains a connectivity correction not present in GitHub, but it also appears to have assigned 220 m to an approximately 80 m edge. Do not discard the local network; inspect and correct the length before approving/pushing.
+- The user-supplied Google Earth ruler measurement is 220.54 m for the combined Bole-outgoing road section. The GitHub assigned lengths `79.68 + 139.33 = 219.01 m` are broadly consistent with the combined section. Do not assign 220 m to the first edge and then also retain the continuation length without checking the segment endpoints.
+- Comparison reports many other changed edges, junctions and connections (117 added / 93 removed / 2 modified connections; 19 added / 17 removed / 40 modified edges; 12 added / 6 removed / 8 modified junctions). These may reflect NetEdit regeneration and other local geometry edits; each change must not be assumed correct solely because it exists locally.
+
+Next read-only checks:
+1. Inspect local `E3` assigned length, lane shapes, and downstream junction/connection.
+2. Confirm that `224859351#0` is assigned its own geometry-based length (approximately 80 m) and `E3` retains its own approximately 140 m length, after checking exact Google Earth endpoints and SUMO junction boundaries.
+3. Inspect changed connections and dead-end lanes around the affected junctions.
+4. Only after review, validate the network and decide what to commit/push. Preserve the local correction.
