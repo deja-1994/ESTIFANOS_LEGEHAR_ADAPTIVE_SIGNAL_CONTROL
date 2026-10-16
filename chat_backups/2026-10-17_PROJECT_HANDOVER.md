@@ -80,3 +80,19 @@ This supports the interpretation that the **220 m length may have been assigned 
 - The currently tracked GitHub `corridor.sumocfg` (last remote copy checked) points to `corridor_legehar_3lane.net.xml.gz`.
 - The currently tracked GitHub `corridor.netecfg` also points to `corridor_legehar_3lane.net.xml.gz`.
 - The `corridor.sumocfg` and `corridor.netecfg` copies attached in this conversation are older snapshots dated 2026-10-05 and point to `corridor_legehar_manual_v1.net.xml.gz`. They are not evidence of the current Windows configuration. Verify the files on Windows before running SUMO; do not replace the current remote configuration with the stale attached copies.
+
+
+## Windows Git status confirmed by researcher on 2026-10-17
+
+The researcher ran `git status` and `git log -1 --oneline` from:
+`C:\\Users\\Administrator\\PyCharmMiscProject\\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL`
+
+Reported output confirms:
+- Branch `master` is up to date with `origin/master`.
+- Local HEAD and origin/master both point to `7d18e66` (`clarify current and stale SUMO configuration snapshots`).
+- Three unstaged local modifications are present:
+  - `02_sumo_model/network/working/corridor.netecfg`
+  - `02_sumo_model/network/working/corridor.sumocfg`
+  - `02_sumo_model/network/working/corridor_legehar_3lane.net.xml.gz`
+- Nothing is staged. These local modifications have not yet been committed or pushed according to this status output.
+- Safe next step: make an external backup of these three files, inspect both configuration diffs and compare decompressed local network XML with the tracked HEAD version. Do not restore/reset or commit/push until the changes are reviewed.
