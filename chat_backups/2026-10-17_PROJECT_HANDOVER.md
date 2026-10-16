@@ -1,0 +1,75 @@
+# Project handover — 2026-10-17
+
+This is a concise project checkpoint, not a verbatim transcript and not a claim that the newest Windows working tree has been synchronized.
+
+## Project and repository connection
+
+- Project: Estifanos–Legehar Adaptive Traffic Signal Control, Addis Ababa, Ethiopia.
+- Authoritative repository: https://github.com/deja-1994/ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL
+- The connected GitHub account was verified as `deja-1994`; repository access includes push permission.
+- Remote branch: `master`.
+- Remote HEAD immediately before this checkpoint: `f91356b12ef8eb16bb89941a67d543da189c9234` — “validate Estifanos junction geometry and lane connections”.
+- Do not infer the Windows working-tree status from this connector check.
+
+## Network snapshot reviewed
+
+The detailed checks below were run against the user-uploaded snapshot `corridor_legehar_3lane.net.xml(20261016-091259).gz` in the conversation. This is a specific uploaded snapshot, not direct access to the current Windows working directory.
+
+- Decompressed XML size: 691,085 bytes.
+- 193 non-internal/non-connector road edges; 197 junctions; 1,265 connection records; 0 `tlLogic` traffic-light programs.
+- No connections were found referencing nonexistent edges or out-of-range lane indices.
+- 32 lane records had no outgoing connection in this snapshot. Many appear to be terminal/dead-end edges; these must be classified by route and road context, not automatically “fixed” as errors.
+- The uploaded compressed file is 90,682 bytes, while the tracked GitHub file is 88,853 bytes. The compressed Git blob hashes differ. Gzip metadata/recompression can cause byte differences, so this alone does not prove XML-level differences. **Do not overwrite the tracked network until the local Git status and intended XML changes are checked.**
+
+## Bole-outgoing intermediate junction 6952119961
+
+In the uploaded snapshot:
+
+- Junction type: `priority`.
+- Incoming edge: `224859351#0`, four lanes.
+- Outgoing edge: `E3`, four lanes.
+- All four direct through connections exist:
+  - `224859351#0_0 -> E3_0`
+  - `224859351#0_1 -> E3_1`
+  - `224859351#0_2 -> E3_2`
+  - `224859351#0_3 -> E3_3`
+- No evidence currently requires deleting this intermediate junction.
+
+## Google Earth distance and lane-length issue
+
+The user supplied a Google Earth ruler measurement of **220.54 m** along the Bole-outgoing road section.
+
+For the uploaded SUMO snapshot:
+
+- Edge `224859351#0`: each lane has configured length `220.00 m`; its visible lane-shape polyline is approximately `80.15 m`.
+- Edge `E3`: each lane has configured length `139.33 m`; its visible lane-shape polyline is approximately `140.02 m`.
+- The two visible lane-shape lengths sum to approximately `220.17 m`, 0.37 m from the Google Earth ruler measurement.
+
+This supports the interpretation that the **220 m length may have been assigned to the first segment even though the ruler measures the combined road section**. It does not justify blindly applying a precise length without checking the exact ruler endpoints and SUMO junction-boundary treatment. Before editing, confirm that the ruler spans the beginning of the visible lane on `224859351#0` to the end of the visible lane on `E3`. If confirmed, revise the first segment's assigned length to its own approximately 80–81 m length, keep `E3` near its own approximately 140 m length, then recompute and re-inspect the network. Do not assign 220 m to both segments.
+
+## Other items to inspect, not automatically change
+
+- Main junction `cluster_1642556745_2304667126_2304667130_2304667132` has `type="priority"` and `roundabout="1"`. Verify this marker against the actual intersection form before changing it.
+- Two connections at that junction are classified as U-turns:
+  - `283562278#4.226_4 -> 224859351#0_3`
+  - `757834002_1 -> 224859359#0_2`
+  Verify permitted movements from field evidence/signs/markings before retaining or removing them.
+- The current uploaded snapshot has zero traffic-light programs. The network is not yet a validated signalized model or fixed-time baseline.
+- The repository script `02_sumo_model/network/working/inspect_sumo_junction.py` references edge `1096253618`, which is absent from the uploaded snapshot. Guard the lookup or confirm the intended edge ID before relying on that script with this snapshot.
+
+## Immediate next actions
+
+1. On Windows, run `git status` and preserve any uncommitted network edits before syncing.
+2. Compare the current local `corridor_legehar_3lane.net.xml.gz` with the tracked version; do not replace it solely on the basis of differing compressed hashes.
+3. In NetEdit, confirm the exact Google Earth measurement endpoints and correct the assigned length of `224859351#0` only after confirming the split: approximately 80–81 m for the first segment and approximately 140 m for `E3`, subject to geometry and SUMO recomputation.
+4. Recheck the four lane connections at `6952119961`, the two U-turns, permissions, dead ends, junction shape, and the roundabout marker.
+5. Validate the network and traffic-light program before routes/demand and a reproducible fixed-time baseline.
+6. Continue in the required research order: fixed-time baseline → simple adaptive benchmark → movement-level Max Pressure observer → corridor coordination → DQN/RL only after validation.
+
+## Evidence discipline
+
+- Google Earth: image-based distance estimate/measurement, not a surveyed road-design plan.
+- Lane counts, IDs, connection records and lengths above: SUMO-configured or derived from the uploaded XML snapshot.
+- Traffic demand: not validated by this geometry audit.
+- The previously discussed Legehar-to-St Joseph flow of 117 veh/h remains an estimate, not observed traffic.
+- Engineering validity takes priority over controller complexity. Do not jump directly to DQN or an LLM.
