@@ -73,3 +73,10 @@ This supports the interpretation that the **220 m length may have been assigned 
 - Traffic demand: not validated by this geometry audit.
 - The previously discussed Legehar-to-St Joseph flow of 117 veh/h remains an estimate, not observed traffic.
 - Engineering validity takes priority over controller complexity. Do not jump directly to DQN or an LLM.
+
+
+## Configuration cross-check added after commit
+
+- The currently tracked GitHub `corridor.sumocfg` (last remote copy checked) points to `corridor_legehar_3lane.net.xml.gz`.
+- The currently tracked GitHub `corridor.netecfg` also points to `corridor_legehar_3lane.net.xml.gz`.
+- The `corridor.sumocfg` and `corridor.netecfg` copies attached in this conversation are older snapshots dated 2026-10-05 and point to `corridor_legehar_manual_v1.net.xml.gz`. They are not evidence of the current Windows configuration. Verify the files on Windows before running SUMO; do not replace the current remote configuration with the stale attached copies.
