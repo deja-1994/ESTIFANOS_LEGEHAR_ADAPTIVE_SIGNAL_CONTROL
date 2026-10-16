@@ -121,3 +121,30 @@ Next read-only checks:
 2. Confirm that `224859351#0` is assigned its own geometry-based length (approximately 80 m) and `E3` retains its own approximately 140 m length, after checking exact Google Earth endpoints and SUMO junction boundaries.
 3. Inspect changed connections and dead-end lanes around the affected junctions.
 4. Only after review, validate the network and decide what to commit/push. Preserve the local correction.
+
+
+## Focused Bole-outgoing inspection results from local Windows network (2026-10-17)
+
+The researcher ran `inspect_bole_outgoing_section.py` on the local network. Results:
+
+### Edge `224859351#0`
+- From `cluster_1642556745_2304667126_2304667130_2304667132` to `6952119961`.
+- Four lanes, all assigned `220.00 m`.
+- Lane-shape lengths reported: 80.15 m, 79.42 m, 79.12 m, 78.82 m (mean approximately 79.38 m).
+- The edge-level shape polyline length was 104.59 m. This differs from lane-shape lengths because edge shape includes geometry around junction boundaries; do not treat edge-shape polyline length as the lane's driving distance without checking the network representation.
+- Four through connections exist, each with a matching lane index, using internal lanes `:6952119961_0_0` through `:6952119961_0_3`.
+
+### Edge `E3`
+- From `6952119961` to `cluster_13974765003_270491580_6349457948`.
+- Four lanes, each assigned `139.33 m`.
+- Lane-shape lengths reported: 140.02 m, 139.56 m, 139.10 m, 138.65 m (mean approximately 139.33 m).
+- The edge-level shape polyline length was 153.20 m; it should not be confused with assigned driving length.
+- The sum of mean lane-shape lengths for both edges is approximately 218.71 m. Google Earth ruler measurement for the combined road section is 220.54 m, a difference of approximately 1.83 m (0.83%). Confirm exact ruler endpoints before treating this as a geometry error.
+
+### Recommended safe correction
+- Backups of all three locally modified files were confirmed in `..ESTIFANOS_LEGEHAR_backup_2026-10-17_before_sync`.
+- Do not replace the local network with the GitHub version: GitHub has `6952119961` as `dead_end` and lacks the four through connections, while local has a priority junction and four connections.
+- In NetEdit, use the documented **Reset edge length** action on edge `224859351#0` (official docs: https://sumo.dlr.de/docs/Netedit/neteditPopupFunctions.html) to replace the manual `220.00 m` length with its geometry-computed value. Save the network, then re-run the inspection script to verify the edge/lane length values and that the four connections remain.
+- SUMO documentation notes that lane lengths can differ from geometric shape lengths and that assigned lane length is shared across an edge's lanes; compare the edge's lane geometry rather than using the full edge-level shape polyline blindly (https://sumo.dlr.de/docs/Simulation/Distances.html and https://sumo.dlr.de/docs/Networks/SUMO_Road_Networks.html).
+- The Google Earth 220.54 m measurement is for the combined section, not the first edge alone. Do not set 220.54 m on `224859351#0` while retaining the approximately 139.33 m continuation `E3`.
+- After correcting this one length, recheck the downstream movements from `E3`. The reported connections include multiple movements from `E3_0` and `E3_2`, and the exact legal movement permissions must be verified against the real junction before approving them.
