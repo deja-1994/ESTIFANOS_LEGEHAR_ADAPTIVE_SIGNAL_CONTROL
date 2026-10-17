@@ -14,7 +14,8 @@ Created on 2026-10-06 (Asia/Shanghai). This initial backup contains the user's p
 | [2026-10-17_PROJECT_HANDOVER.md](2026-10-17_PROJECT_HANDOVER.md) | Main project handover with repository state, network comparison, and validation priorities. |
 | [2026-10-17_PROJECT_HANDOVER_1706.md](2026-10-17_PROJECT_HANDOVER_1706.md) | Stop-line decision: provisional 3.0 m setback and correct SUMO attribute to inspect. |
 | [2026-10-17_LEGEHAR_TLS_TARGET_INSPECTION.md](2026-10-17_LEGEHAR_TLS_TARGET_INSPECTION.md) | Read-only Legehar target-junction and lane-connection inspection. |
-| [2026-10-17_UPLOADED_NETWORK_AUDIT.md](2026-10-17_UPLOADED_NETWORK_AUDIT.md) | Structural audit of the newly uploaded candidate network; records TLS/demand blockers and explains why the candidate has not replaced the tracked network. |
+| [2026-10-17_UPLOADED_NETWORK_AUDIT.md](2026-10-17_UPLOADED_NETWORK_AUDIT.md) | Audit of the earlier 11:43 uploaded network candidate; retained as historical evidence. |
+| [2026-10-17_UPLOADED_NETWORK_AUDIT_1940.md](2026-10-17_UPLOADED_NETWORK_AUDIT_1940.md) | Latest 19:40 NetEdit candidate audit, including 21 Legehar lane connections, missing documented movements, zero TLS, demand readiness, and promotion blockers. |
 | [RESUME_PROMPT.txt](RESUME_PROMPT.txt) | Prompt to use when continuing in a new chat or account. |
 | [../AGENTS.md](../AGENTS.md) | Guidance for assistants working in this repository, including checkpoint handling. |
 
