@@ -102,7 +102,7 @@ A lane-continuity flag needs investigation: at the next junction, `758179882_0` 
 
 The candidate has **33 non-internal lane records with no outgoing connection**. Many may be terminal edges, lane drops, or connector-related cases; route and junction context is required before classifying them as errors.
 
-Eight lane records have configured lengths below 5 m. Examples include `758179884` at 3.75 m and several 0.20 m connector/split edges. These are review flags, not automatic errors: SUMO lane geometry can be clipped by junction boundaries, and a short edge can be intentional. Confirm each against the actual network geometry before changing lengths.
+**Nineteen lane records across eight non-internal edges** have configured lengths below 5 m. Examples include `758179884` at 3.75 m and several 0.20 m connector/split edges. These are review flags, not automatic errors: SUMO lane geometry can be clipped by junction boundaries, and a short edge can be intentional. Confirm each against the actual network geometry before changing lengths.
 
 A simple screen found **63 lane records** where the configured lane length differs from the polyline length calculated from the lane's `shape` attribute by more than 1 m. The largest differences include lanes on `757834002`, `757843852`, `593666642`, `-E3`, and `E0`. This screen is not a formal SUMO validity test: lane-shape offsets, junction geometry, and edited attributes can affect the comparison. Do not mass-correct these values. Inspect the flagged lanes in NetEdit against their source geometry and measured road segments.
 
