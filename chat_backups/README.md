@@ -9,7 +9,12 @@ Created on 2026-10-06 (Asia/Shanghai). This initial backup contains the user's p
 | File | Purpose |
 | --- | --- |
 | [PROJECT_MASTER_INSTRUCTIONS.md](PROJECT_MASTER_INSTRUCTIONS.md) | User-provided project instructions, retained as supplied. |
-| [2026-10-06_PROJECT_HANDOVER.md](2026-10-06_PROJECT_HANDOVER.md) | Dated summary of current priorities, verified repository findings, uncertainties, and next actions. |
+| [2026-10-06_PROJECT_HANDOVER.md](2026-10-06_PROJECT_HANDOVER.md) | Initial dated summary of priorities, repository findings, uncertainties, and next actions. |
+| [2026-10-12_PROJECT_HANDOVER.md](2026-10-12_PROJECT_HANDOVER.md) | Follow-up project checkpoint. |
+| [2026-10-17_PROJECT_HANDOVER.md](2026-10-17_PROJECT_HANDOVER.md) | Main project handover with repository state, network comparison, and validation priorities. |
+| [2026-10-17_PROJECT_HANDOVER_1706.md](2026-10-17_PROJECT_HANDOVER_1706.md) | Stop-line decision: provisional 3.0 m setback and correct SUMO attribute to inspect. |
+| [2026-10-17_LEGEHAR_TLS_TARGET_INSPECTION.md](2026-10-17_LEGEHAR_TLS_TARGET_INSPECTION.md) | Read-only Legehar target-junction and lane-connection inspection. |
+| [2026-10-17_UPLOADED_NETWORK_AUDIT.md](2026-10-17_UPLOADED_NETWORK_AUDIT.md) | Structural audit of the newly uploaded candidate network; records TLS/demand blockers and explains why the candidate has not replaced the tracked network. |
 | [RESUME_PROMPT.txt](RESUME_PROMPT.txt) | Prompt to use when continuing in a new chat or account. |
 | [../AGENTS.md](../AGENTS.md) | Guidance for assistants working in this repository, including checkpoint handling. |
 
