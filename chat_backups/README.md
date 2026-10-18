@@ -19,6 +19,7 @@ Created on 2026-10-06 (Asia/Shanghai). This initial backup contains the user's p
 | [2026-10-17_UPLOADED_NETWORK_AUDIT.md](2026-10-17_UPLOADED_NETWORK_AUDIT.md) | Audit of the earlier 11:43 uploaded network candidate; retained as historical evidence. |
 | [2026-10-17_UPLOADED_NETWORK_AUDIT_1940.md](2026-10-17_UPLOADED_NETWORK_AUDIT_1940.md) | Latest 19:40 NetEdit candidate audit, including 21 Legehar lane connections, missing documented movements, zero TLS, demand readiness, and promotion blockers. |
 | [2026-10-18_VEHICLE_NETWORK_FIXED_TIME_BASELINE_AUDIT.md](2026-10-18_VEHICLE_NETWORK_FIXED_TIME_BASELINE_AUDIT.md) | Read-only review of Kebede Figure 4.14, the 90 s versus approximately 205 s timing discrepancy, current TLS absence, route/config readiness, and baseline blockers. |
+| [2026-10-18_END_OF_DAY_CHECKPOINT_1721.md](2026-10-18_END_OF_DAY_CHECKPOINT_1721.md) | End-of-day checkpoint: source OSM signal tags, import settings, comparison of original/current networks, current Legehar movements, TLS import diagnosis, and exact next steps. |
 | [RESUME_PROMPT.txt](RESUME_PROMPT.txt) | Prompt to use when continuing in a new chat or account. |
 | [../AGENTS.md](../AGENTS.md) | Guidance for assistants working in this repository, including checkpoint handling. |
 
