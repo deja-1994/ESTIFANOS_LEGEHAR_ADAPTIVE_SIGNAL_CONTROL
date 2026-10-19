@@ -20,6 +20,7 @@ Created on 2026-10-06 (Asia/Shanghai). This initial backup contains the user's p
 | [2026-10-17_UPLOADED_NETWORK_AUDIT_1940.md](2026-10-17_UPLOADED_NETWORK_AUDIT_1940.md) | Latest 19:40 NetEdit candidate audit, including 21 Legehar lane connections, missing documented movements, zero TLS, demand readiness, and promotion blockers. |
 | [2026-10-18_VEHICLE_NETWORK_FIXED_TIME_BASELINE_AUDIT.md](2026-10-18_VEHICLE_NETWORK_FIXED_TIME_BASELINE_AUDIT.md) | Read-only review of Kebede Figure 4.14, the 90 s versus approximately 205 s timing discrepancy, current TLS absence, route/config readiness, and baseline blockers. |
 | [2026-10-18_END_OF_DAY_CHECKPOINT_1721.md](2026-10-18_END_OF_DAY_CHECKPOINT_1721.md) | End-of-day checkpoint: source OSM signal tags, import settings, comparison of original/current networks, current Legehar movements, TLS import diagnosis, and exact next steps. |
+| [2026-10-19_END_OF_DAY_CHECKPOINT_2126.md](2026-10-19_END_OF_DAY_CHECKPOINT_2126.md) | Honest end-of-day status of the local 188-second corridor candidates, their XML-only checks and limitations, the empty-run symptom, GitHub scope, and tomorrow's actual-demand/fixed-time validation plan. |
 | [RESUME_PROMPT.txt](RESUME_PROMPT.txt) | Prompt to use when continuing in a new chat or account. |
 | [../AGENTS.md](../AGENTS.md) | Guidance for assistants working in this repository, including checkpoint handling. |
 
@@ -47,5 +48,5 @@ Do not commit login credentials, access tokens, full shared-account exports, or 
 
 ## Official guidance checked on 2026-10-06
 
-- [Exporting ChatGPT history and data](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data)
+- [Exporting ChatGPT history and data](https://help.openai.com/en/articles/7260999-exporting-chatgpt-history-and-data)
 - [Using exported conversations in another ChatGPT account](https://help.openai.com/en/articles/9106926-transfer-exported-conversations-between-chatgpt-accounts)
