@@ -1,0 +1,15 @@
+
+<additional>
+    <laneData
+        id="emissions"
+        type="emissions"
+        period="30"
+        file="output/lane_emissions.xml"
+        excludeEmpty="true"/>
+
+    <laneData
+        id="traffic"
+        period="30"
+        file="output/lane_traffic.xml"
+        excludeEmpty="true"/>
+</additional>

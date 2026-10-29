@@ -1,0 +1,65 @@
+Loading net-file from 'C:\Users\Administrator\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\SUMO_GhionT_Candidate_Test_20261024\SUMO_GhionT_Candidate_Test_20261024\Estifanos_Legehar_Corridor.net.xml' ... done (44ms).
+Loading route-files incrementally from 'C:\Users\Administrator\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\SUMO_GhionT_Candidate_Test_20261024\SUMO_GhionT_Candidate_Test_20261024\A_ORIGINAL.rou.xml'
+Loading done.
+Simulation started with time: 0.00.
+Warning: Vehicle 'Ghion_L.7' performs emergency braking on lane '534588271#0_1' with decel=9.00, wished=4.50, severity=1.00, time=47.00.
+Warning: Teleporting vehicle 'Bole-L.47'; waited too long (jam), lane='283562278#1_3', time=538.00.
+Warning: Vehicle 'Bole-L.47' ends teleporting on edge '283562278#4', time=538.00.
+Warning: Teleporting vehicle 'Bole-L.128'; waited too long (jam), lane='283562278#1_3', time=2580.00.
+Warning: Vehicle 'Bole-L.128' ends teleporting on edge '283562278#4', time=2580.00.
+Warning: Teleporting vehicle 'Bole-L.132'; waited too long (jam), lane='283562278#0_3', time=2582.00.
+Warning: Vehicle 'Bole-L.132' ends teleporting on edge '283562278#1', time=2582.00.
+Warning: Teleporting vehicle 'Megenagna_L.51'; waited too long (yield), lane=':St.Estifanos_2_0', time=3126.00.
+Warning: Vehicle 'Megenagna_L.51' ends teleporting on edge '224859351#0', time=3126.00.
+Warning: Teleporting vehicle 'StJoseph-T.704'; waited too long (jam), lane=':St.Estifanos_13_0', time=3136.00.
+Warning: Vehicle 'StJoseph-T.704' ends teleporting on edge '224859357#0', time=3136.00.
+Warning: Teleporting vehicle 'Bole-L.140'; waited too long (jam), lane='283562278#1_3', time=3163.00.
+Warning: Vehicle 'Bole-L.140' ends teleporting on edge '283562278#4', time=3163.00.
+Warning: Teleporting vehicle 'Bole-L.132'; waited too long (jam), lane=':St.Estifanos_10_0', time=3231.00.
+Warning: Vehicle 'Bole-L.132' ends teleporting on edge '757834001#0', time=3231.00.
+Warning: Teleporting vehicle 'Bole-L.91'; waited too long (jam), lane=':St.Estifanos_10_0', time=3232.00.
+Warning: Vehicle 'Bole-L.91' ends teleporting on edge '757834001#0', time=3232.00.
+Warning: Teleporting vehicle 'Bole-L.92'; waited too long (jam), lane=':St.Estifanos_10_0', time=3234.00.
+Warning: Teleporting vehicle 'Bole-L.93'; waited too long (jam), lane=':St.Estifanos_10_0', time=3236.00.
+Warning: Teleporting vehicle 'Bole-L.94'; waited too long (jam), lane=':St.Estifanos_10_0', time=3238.00.
+Warning: Teleporting vehicle 'Bole-L.95'; waited too long (yield), lane='742524930#0_3', time=3239.00.
+Warning: Vehicle 'Bole-L.92' ends teleporting on edge '757834001#0', time=3249.00.
+Warning: Vehicle 'Bole-L.93' ends teleporting on edge '757834001#0', time=3250.00.
+Warning: Vehicle 'Bole-L.94' ends teleporting on edge '757834001#0', time=3256.00.
+Warning: Vehicle 'Bole-L.95' ends teleporting on edge '757834001#0', time=3256.00.
+Warning: Teleporting vehicle 'Bole-L.124'; waited too long (jam), lane=':cluster271900700_271900701_0_3', time=3276.00.
+Warning: Vehicle 'Bole-L.124' ends teleporting on edge '757834001#0', time=3481.00.
+Warning: Teleporting vehicle 'Ghion_T.34'; waited too long (yield), lane='-160945735_0', time=5901.00.
+Warning: Vehicle 'Ghion_T.34' ends teleporting on edge '-43210166#1', time=6009.00.
+Warning: Teleporting vehicle 'Ghion_T.33'; waited too long (yield), lane='-160945735_0', time=6205.00.
+Warning: Teleporting vehicle 'Ghion_T.101'; waited too long (yield), lane='757843852_2', time=6281.00.
+Warning: Vehicle 'Ghion_T.101' ends teleporting on edge '719482779', time=6281.00.
+Warning: Vehicle 'Ghion_T.33' ends teleporting on edge '-43210166#1', time=6313.00.
+Warning: Teleporting vehicle 'Ghion_T.38'; waited too long (yield), lane='-160945735_0', time=6510.00.
+Warning: Teleporting vehicle 'Ghion_T.103'; waited too long (yield), lane='757843852_2', time=6604.00.
+Warning: Vehicle 'Ghion_T.103' ends teleporting on edge '719482779', time=6604.00.
+Warning: Vehicle 'Ghion_T.38' ends teleporting on edge '-43210166#1', time=6618.00.
+Warning: Teleporting vehicle 'Ghion_T.42'; waited too long (yield), lane='-160945735_0', time=6816.00.
+Warning: Teleporting vehicle 'Ghion_T.50'; waited too long (yield), lane='160945735_0', time=6830.00.
+Warning: Vehicle 'Ghion_T.42' ends teleporting on edge '160945735', time=6830.00.
+Warning: Teleporting vehicle 'Ghion_T.64'; waited too long (jam), lane='151483792#0_0', time=6843.00.
+Warning: Teleporting vehicle 'Ghion_T.101'; waited too long (jam), lane='719482779_0', time=6877.00.
+Warning: Vehicle 'Ghion_T.50' ends teleporting on edge '-43210166#1', time=7045.00.
+Warning: Teleporting vehicle 'Ghion_T.44'; waited too long (yield), lane='-160945735_0', time=7122.00.
+Warning: Vehicle 'Ghion_T.101' ends teleporting on edge '-160945735', time=7122.00.
+Warning: Teleporting vehicle 'Ghion_T.66'; waited too long (jam), lane='151483792#0_0', time=7153.00.
+Warning: Vehicle 'Ghion_T.64' ends teleporting on edge '-43210166#1', time=7164.00.
+Simulation ended at time: 7200.00.
+Reason: The final simulation step has been reached.
+Performance:
+ Duration: 410.48s
+ Real time factor: 17.5405
+ UPS: 9680.580493
+Vehicles:
+ Inserted: 16281 (Loaded: 17171)
+ Running: 169
+ Waiting: 890
+ Teleports: 24 (Jam: 14, Yield: 10)
+ Emergency Braking: 1
+DijkstraRouter answered 99853 queries and explored 2.77 edges on average.
+DijkstraRouter spent 0.21s answering queries (0.00ms on average).

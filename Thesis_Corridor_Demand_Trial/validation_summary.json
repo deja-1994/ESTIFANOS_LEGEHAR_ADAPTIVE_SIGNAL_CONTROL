@@ -1,0 +1,38 @@
+{
+  "network_file": "Estifanos_Legehar_Corridor.net.xml",
+  "network_sha256": "90f506de0ac52dda6405dceb429e825868b419ad6d51f2eb894cec2dee0b3135",
+  "tls_programs": [
+    {
+      "TLS_ID": "St.Estifanos",
+      "Program_ID": "0",
+      "Type": "static",
+      "Phase_Count": 10,
+      "Cycle_s": 188.0
+    },
+    {
+      "TLS_ID": "St.Joseph",
+      "Program_ID": "0",
+      "Type": "static",
+      "Phase_Count": 10,
+      "Cycle_s": 188.0
+    },
+    {
+      "TLS_ID": "cluster_Legehar",
+      "Program_ID": "0",
+      "Type": "static",
+      "Phase_Count": 10,
+      "Cycle_s": 188.0
+    }
+  ],
+  "source_local_counts": {
+    "Legehar": 4400,
+    "St. Estifanos": 6490,
+    "St. Joseph": 5378,
+    "sum_local_passage_counts": 16268
+  },
+  "mapped_trial_vehicles": 15128,
+  "unmapped_nonzero_movement_total": 1140,
+  "route_count": 34,
+  "flow_count": 81,
+  "trial_scope": "local one-junction movement counts, not corridor OD trips"
+}

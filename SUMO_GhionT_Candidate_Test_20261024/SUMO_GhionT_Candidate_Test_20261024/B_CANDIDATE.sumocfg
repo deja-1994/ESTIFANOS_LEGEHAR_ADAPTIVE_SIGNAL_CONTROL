@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configuration>
+  <input>
+    <net-file value="Estifanos_Legehar_Corridor.net.xml"/>
+    <route-files value="B_CANDIDATE_no_reverse_GhionT.rou.xml"/>
+  </input>
+  <time>
+    <begin value="0"/>
+    <end value="7200"/>
+  </time>
+  <output>
+    <tripinfo-output value="outputs/B_CANDIDATE_tripinfo.xml"/>
+    <summary-output value="outputs/B_CANDIDATE_summary.xml"/>
+    <statistic-output value="outputs/B_CANDIDATE_statistics.xml"/>
+  </output>
+  <report>
+    <log value="outputs/B_CANDIDATE_sumo.log"/>
+  </report>
+  <random_number>
+    <seed value="42"/>
+  </random_number>
+</configuration>

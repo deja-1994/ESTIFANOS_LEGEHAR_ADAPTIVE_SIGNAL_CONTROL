@@ -1,0 +1,11 @@
+
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="Silence.net.xml"/>
+        <route-files value="Silence.rou.xml"/>
+        <additional-files value="Silence.add.xml"/>
+    </input>
+
+</sumoConfiguration>

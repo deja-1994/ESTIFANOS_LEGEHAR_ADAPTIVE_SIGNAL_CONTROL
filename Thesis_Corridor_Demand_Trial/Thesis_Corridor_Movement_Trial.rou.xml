@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-24T16:18:49.752799+08:00 by Eclipse SUMO netedit 1.27.1
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="4Kilo-L" begin="0.00" end="3600.00" perHour="140.02" from="35977533" to="224859357#0" via="151430192#0 757834002"/>
+    <flow id="4Kilo-R" begin="0.00" end="3600.00" perHour="424.03" from="151430192#0" to="1173008684#0-AddedOnRampEdge" via="532883868"/>
+    <flow id="4Kilo-T" begin="0.00" end="3600.00" perHour="748.44" from="151430192#0" to="194608194#3" via="757834002 224859351#0 1096253618 194608194#0 194608194#1"/>
+    <flow id="Bherawi_L" begin="0.00" end="3600.00" perHour="279.07" from="104503691#1" to="-163598660#1" via="1173008679#0 1173008679#1 1173008679#1.55 758179886#0 758179882 1175387136#1"/>
+    <flow id="Bherawi_R" begin="0.00" end="3600.00" perHour="128.99" from="1173008679#0" to="758179893#1" via="1173008679#1 1173008679#1.55 758179886#0 758179887"/>
+    <flow id="Bherawi_T" begin="0.00" end="3600.00" perHour="108.99" from="104503691#0" to="40886399#3" via="104503691#1 1173008679#0 1173008679#1 1173008679#1.55 758179886#0 758179889#0 717920972 534436266 40886399#0"/>
+    <flow id="Bherawi_U-turn" begin="0.00" end="3600.00" perHour="24.00" from="1173008679#1" to="40886432#3" via="1173008679#1.55 758179886#0 758179885#0 E2 104503672#0 593643113#0 40886432#2"/>
+    <flow id="Bole-L" begin="0.00" end="3600.00" perHour="1318.68" from="283562278#0" to="1173008684#0-AddedOnRampEdge" via="283562278#1 283562278#4 742524930#0 757834001#0"/>
+    <flow id="Bole-R" begin="0.00" end="3600.00" perHour="12.00" from="283562278#4" to="224859357#3" via="742524930#0 224859357#0"/>
+    <flow id="Bole-T" begin="0.00" end="3600.00" perHour="653.36" from="283562278#0" to="718106673" via="283562278#1 283562278#4 742524930#0 224859359#0 718106673-AddedOnRampEdge"/>
+    <flow id="Ghion-U" begin="0.00" end="3600.00" perHour="1.00" from="534588271#0" to="1227322507-AddedOnRampEdge" via="1227322504 757843852 1173008683"/>
+    <flow id="Ghion_L" begin="0.00" end="3600.00" perHour="717.13" from="534588271#0" to="224859358#0" via="1227322504 757843852"/>
+    <flow id="Ghion_R" begin="0.00" end="3600.00" perHour="125.00" from="-534588270#2" to="717920971#2" via="534588271#0 1227322504 593666642 717920971#1"/>
+    <flow id="Ghion_T" begin="0.00" end="3600.00" perHour="236.07" from="1227322504" to="-43210166#1" via="757843852 719482779 151483792#0 -160945735"/>
+    <flow id="Legehar-L" begin="0.00" end="3600.00" perHour="136.00" from="E0" to="758179887"/>
+    <flow id="Legehar-R" begin="0.00" end="3600.00" perHour="32.00" from="534436267#0" to="758179882" via="E0"/>
+    <flow id="Legehar-T" begin="0.00" end="3600.00" perHour="661.76" from="-712667227#1" to="104503672#0" via="E0 758179885#0 E2"/>
+    <flow id="Legehar-U-turn" begin="0.00" end="3600.00" perHour="19.00" from="E0" to="717920972" via="758179889#0"/>
+    <flow id="Megenagna-L" begin="0.00" end="3600.00" perHour="451.69" from="1173008684#0-AddedOnRampEdge" to="151483792#1" via="221437411#0 719482779 151483792#0"/>
+    <flow id="Megenagna-R" begin="0.00" end="3600.00" perHour="882.35" from="1173008684#0-AddedOnRampEdge" to="221437407#0" via="532883869 1227322507-AddedOnRampEdge 1227322507"/>
+    <flow id="Megenagna-T" begin="0.00" end="3600.00" perHour="1395.35" from="1173008684#0-AddedOnRampEdge" to="717920971#2" via="221437411#0 717920971#0 717920971#1"/>
+    <flow id="Megenagna_L" begin="0.00" end="3600.00" perHour="91.00" from="678126832" to="194608194#3" via="678126832.246 758179848#0 224859351#0 1096253618 194608194#0 194608194#1"/>
+    <flow id="Megenagna_R" begin="0.00" end="3600.00" perHour="116.02" from="678126832" to="95458443#2-AddedOnRampEdge" via="678126832.246 532883867#0 224859359#1 718106673-AddedOnRampEdge 718106673 25038238 25038242 95458443#0"/>
+    <flow id="Megenagna_T" begin="0.00" end="3600.00" perHour="949.87" from="678126832" to="1173008684#0-AddedOnRampEdge" via="678126832.246 758179848#0 757834001#0"/>
+    <flow id="Megenagna_U" begin="0.00" end="3600.00" perHour="10.00" from="221437411#0" to="E1" via="224859358#0"/>
+    <flow id="Mexico-L" begin="0.00" end="3600.00" perHour="203.97" from="758179894#0" to="104503672#0" via="758179894#0-AddedOffRampEdge 758179885#0 E2"/>
+    <flow id="Mexico-R" begin="0.00" end="3600.00" perHour="69.01" from="758179894#0" to="534436268" via="758179894#0-AddedOffRampEdge 758179889#0 717920972 534436266 40886399#0"/>
+    <flow id="Mexico-T" begin="0.00" end="3600.00" perHour="1200.00" from="758179894#0" to="1175387136#1" via="758179894#0-AddedOffRampEdge 758179882"/>
+    <flow id="Mexico-U_turn" begin="0.00" end="3600.00" perHour="34.00" from="758179894#0" to="-40205388#1" via="758179894#0-AddedOffRampEdge 758179887 40205389#0"/>
+    <flow id="StJoseph-L" begin="0.00" end="3600.00" perHour="231.96" from="E1" to="95458443#2" via="224859359#0 224859359#1 718106673-AddedOnRampEdge 718106673 25038238 25038242 95458443#0 95458443#2-AddedOnRampEdge"/>
+    <flow id="StJoseph-R" begin="0.00" end="3600.00" perHour="1025.64" from="E1" to="194608194#3" via="224859351#0 1096253618 194608194#0 194608194#1"/>
+    <flow id="StJoseph-T" begin="0.00" end="3600.00" perHour="939.95" from="E1" to="224859357#3" via="224859357#0"/>
+    <flow id="StJoseph-U" begin="0.00" end="3600.00" perHour="20.00" from="E1" to="1173008684#0-AddedOnRampEdge" via="757834001#0"/>
+    <flow id="StJoseph_L" begin="0.00" end="3600.00" perHour="301.00" from="161021879#2" to="717920971#2" via="757834005 717920971#0 717920971#1"/>
+    <flow id="StJoseph_R" begin="0.00" end="3600.00" perHour="198.02" from="161021879#2" to="532885611#0"/>
+    <flow id="StJoseph_T" begin="0.00" end="3600.00" perHour="358.92" from="161021879#2" to="221437407#0" via="757834005 1173008683 1227322507-AddedOnRampEdge 1227322507"/>
+    <flow id="Stadium-L" begin="0.00" end="3600.00" perHour="51.00" from="1175387137#1-AddedOffRampEdge" to="534436266" via="1175387137#1-AddedOffRampEdge.51 758179884 758179889#0 717920972"/>
+    <flow id="Stadium-R" begin="0.00" end="3600.00" perHour="114.00" from="1227322508#0" to="104503672#2" via="717920971#2 1176305612#2 1175387137#1-AddedOffRampEdge 1175387137#1-AddedOffRampEdge.51 42656216#0 E2 104503672#0 104503672#1"/>
+    <flow id="Stadium-T" begin="0.00" end="3600.00" perHour="1165.05" from="1176305612#2" to="758179887" via="1175387137#1-AddedOffRampEdge 1175387137#1-AddedOffRampEdge.51 758179884"/>
+    <flow id="Stadium-U-turn" begin="0.00" end="3600.00" perHour="171.02" from="1175387137#1-AddedOffRampEdge.51" to="758179882" via="758179884"/>
+    <flow id="Stadium_R" begin="0.00" end="3600.00" perHour="112.99" from="1176305611#1" to="719482779"/>
+    <flow id="Stadium_T" begin="0.00" end="3600.00" perHour="1294.96" from="1176305611#1" to="224859358#0"/>
+</routes>
