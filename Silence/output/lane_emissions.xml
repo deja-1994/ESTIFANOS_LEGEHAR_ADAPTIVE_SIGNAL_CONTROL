@@ -82529,12 +82529,7 @@
             <lane id="E3_2" sampledSeconds="156.14" CO_abs="465.96" CO2_abs="332885.45" HC_abs="3.07" PMx_abs="9.39" NOx_abs="107.33" fuel_abs="107916.56" electricity_abs="0.00"
             CO_normed="650.18" CO2_normed="464491.32" HC_normed="4.29" PMx_normed="13.10" NOx_normed="149.76" fuel_normed="150581.24" electricity_normed="0.00"
             traveltime="31.70" CO_perVeh="94.61" CO2_perVeh="67587.97" HC_perVeh="0.62" PMx_perVeh="1.91" NOx_perVeh="21.79" fuel_perVeh="21911.02" electricity_perVeh="0.00"/>
-            <lane id="E3_3" sampledSeconds="149.18" CO_abs="514.76" CO2_abs="339997.04" HC_abs="3.39" PMx_abs="9.87" NOx_abs="107.11" fuel_abs="110221.79" electricity_abs="0.00"
-            CO_normed="718.26" CO2_normed="474414.47" HC_normed="4.73" PMx_normed="13.78" NOx_normed="149.46" fuel_normed="153797.84" electricity_normed="0.00"
-            traveltime="30.29" CO_perVeh="104.51" CO2_perVeh="69031.75" HC_perVeh="0.69" PMx_perVeh="2.00" NOx_perVeh="21.75" fuel_perVeh="22379.03" electricity_perVeh="0.00"/>
-        </edge>
-    </interval>
-    <interval begin="5670.00" end="5693.00" id="emissions">
+            <lane id="E3_3" sampledSeconds="149.18" CO_abs="514.76" CO2_abs="339997.04" HC_abs="3.39" PMx_abs="9.87" NOx_abs="107.11" fuel_abs="110221.79"     <interval begin="5670.00" end="5693.00" id="emissions">
         <edge id="194608194#3">
             <lane id="194608194#3_0" sampledSeconds="31.87" CO_abs="170.60" CO2_abs="51988.61" HC_abs="1.14" PMx_abs="5.82" NOx_abs="18.25" fuel_abs="16854.16" electricity_abs="0.00"
             CO_normed="111.72" CO2_normed="34046.06" HC_normed="0.75" PMx_normed="3.81" NOx_normed="11.95" fuel_normed="11037.37" electricity_normed="0.00"
@@ -82551,6 +82546,12 @@
             CO_normed="1031.54" CO2_normed="168074.31" HC_normed="6.85" PMx_normed="16.02" NOx_normed="58.69" fuel_normed="54487.45" electricity_normed="0.00"
             traveltime="17.09" CO_perVeh="250.57" CO2_perVeh="40826.20" HC_perVeh="1.66" PMx_perVeh="3.89" NOx_perVeh="14.26" fuel_perVeh="13235.31" electricity_perVeh="0.00"/>
             <lane id="E10_2" sampledSeconds="63.19" CO_abs="744.73" CO2_abs="127624.85" HC_abs="4.98" PMx_abs="14.80" NOx_abs="45.53" fuel_abs="41374.43" electricity_abs="0.00"
+            CO_normed="600.43" CO2_normed="102895.14" HC_normed="4.01" PMx_normed="11.93" NOx_normed="36.71" fuel_normed="33357.36" electricity_normed="0.00"
+            traveltime="15.99" CO_perVeh="188.48" CO2_perVeh="32300.04" HC_perVeh="1.26" PMx_perVeh="3.74" NOx_perVeh="11.52" fuel_perVeh="10471.28" electricity_perVeh="0.00"/>
+        </edge>
+    </interval>
+</meandata>
+_abs="0.00"
             CO_normed="600.43" CO2_normed="102895.14" HC_normed="4.01" PMx_normed="11.93" NOx_normed="36.71" fuel_normed="33357.36" electricity_normed="0.00"
             traveltime="15.99" CO_perVeh="188.48" CO2_perVeh="32300.04" HC_perVeh="1.26" PMx_perVeh="3.74" NOx_perVeh="11.52" fuel_perVeh="10471.28" electricity_perVeh="0.00"/>
         </edge>
