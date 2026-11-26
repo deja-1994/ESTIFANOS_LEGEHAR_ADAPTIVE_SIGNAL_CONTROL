@@ -1,0 +1,80 @@
+# Master Research State
+
+**Project:** Transition from Fixed-Time to Adaptive Traffic Signal Control: A Coordination Framework for the Estifanos–Legehar Corridor, Addis Ababa, Ethiopia.  
+**Last verified:** 26 November 2026 (UTC+08:00).  
+**Repository:** https://github.com/deja-1994/ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL  
+**Default branch:** master  
+**Continuity branch:** research-continuity/2026-11-26
+
+## Study intersection crosswalk
+
+| Study intersection | SUMO TLS ID |
+|---|---|
+| Legehar | Legehar |
+| St. Joseph | St.Joseph |
+| St. Estifanos | St.Stephen |
+
+The user confirmed that SUMO ID `St.Stephen` represents St. Estifanos. Preserve the exact SUMO ID in code.
+
+## Research sequence
+
+1. Fixed-Time Baseline.
+2. Simple Adaptive Benchmark.
+3. Movement-Level Max Pressure.
+4. Corridor Coordination.
+5. DQN / Reinforcement Learning.
+6. Constrained LLM-Assisted Coordination.
+7. Comparative Evaluation and Thesis Finalisation.
+
+Target completion: 31 January 2027. Do not skip validation or begin DQN/LLM before the Max Pressure observer and corridor coordination are validated.
+
+## Current Silence5 model
+
+Folder: `Silence5_OSM_Rebuild/03_Traffic_Signals/Silence5_FT90_Visual_Editor_v01`
+
+Network: `Silence5_FT90_working.net.xml`  
+SHA-256: `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f`  
+Size: 219,805 bytes.
+
+Visual-editor route candidate: `Silence5_8506_working.rou.xml`  
+SHA-256: `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba`  
+8,506 vehicles, 81 distinct route sequences, departures 0.03–3,599.84 s.
+
+The current network hash matches the InitV2 `network_edited.net.xml` hash in its input manifest. The InitV2 reconciled demand is a different route file: `demand_reconciled.rou.xml`, SHA-256 `fa8f64a99338b1f136d4a2524029bdbe170bceead7686ceb3297636d8772848f`. A previous comparison found 957 route-sequence differences while IDs and departure times matched. Do not conflate the two demand candidates.
+
+## Current static connection audit
+
+The uploaded connection-audit archive's original report targeted another network hash: `eff48259e6cfcff92458abbaf28857a60c952f6d4710767e3b2fecba3ec85376`. Its audit script was rerun against the actual current Silence5 network.
+
+Current rerun:
+- 172 edge elements (60 external, 112 internal)
+- 68 junctions
+- 393 connection records
+- 3 TLS programs
+- zero structural mapping-count errors
+
+| TLS | Incoming lanes | Lane connections | Controlled | Uncontrolled | Partial groups | TLS links | Phases | Cycle |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Legehar | 15 | 23 | 16 | 7 | 0 | 16 | 10 | 90 s |
+| St.Joseph | 13 | 20 | 16 | 4 | 0 | 16 | 10 | 90 s |
+| St.Stephen | 16 | 20 | 17 | 3 | 1 | 17 | 10 | 90 s |
+
+Unresolved static finding: St.Joseph phase index 7, 6 seconds, state `rrrrrrrGGrrrrrGG`, has a protected-green conflict between TLS links 7 and 14. No signal change has been approved or applied. Yellow-green foe overlaps require clearance review; they are not proof of unsafe runtime behaviour.
+
+## Configuration issue
+
+The uploaded `Silence5_FT90_Visual.sumocfg` references network and route files but does not explicitly set begin/end time, step length, additional files or output files. `Open_SumoGUI.ps1` prints “Opening 0-5400s”, but this horizon is not specified in the config. Resolve and verify the effective runtime horizon before using this setup for reproducible experiments.
+
+## Initialization pilot
+
+InitV2 uses warm-up durations 0, 15, 30 and 45 minutes, seeds 42–45, 60-minute measurement and 30-minute clearance. Synthetic warm-up trips are assumptions, not field observations. Earlier review reported no teleports in W15/W30 across four seeds, and one teleport-affected run each for W0/W45. This is pilot evidence, not proof of equivalence or final baseline acceptance.
+
+## Max Pressure observer requirements
+
+Immediate priority: build a read-only movement-level observer grounded in Varaiya (2013). Use actual SUMO connections, route-based movement intentions, one movement queue assignment per vehicle, defensible turning proportions, correct downstream links, explicit terminal-link handling, TLS linkIndex validation, and reconciliation against live SUMO vehicle states. Do not invent saturation-flow values. A simplified upstream-minus-downstream queue expression alone is not proof of canonical Max Pressure.
+
+## Next action
+
+Resolve the FT90 simulation horizon/configuration discrepancy. Then run a controlled SUMO 1.27.1 runtime smoke test on the exact current network and explicitly selected route candidate. Verify St.Joseph phase 7 in the loaded model without changing it. Then validate route-based lane-level movements and the read-only Max Pressure observer.
+
+Research principle: **Validated models → Reliable comparisons → Credible results → Practical contribution.**
