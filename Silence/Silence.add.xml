@@ -1,4 +1,4 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
 <additional>
     <laneData
         id="emissions"
@@ -6,7 +6,6 @@
         period="30"
         file="output/lane_emissions.xml"
         excludeEmpty="true"/>
-
     <laneData
         id="traffic"
         period="30"
