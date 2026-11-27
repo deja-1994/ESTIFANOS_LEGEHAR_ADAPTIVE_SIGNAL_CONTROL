@@ -115,6 +115,7 @@ Get-FileHash (Join-Path $env:EL_MODEL_DIR "Silence5_8506_working.rou.xml") -Algo
 
 # Run only after the script path and hashes are confirmed.
 $python = "C:\Users\Administrator\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\.venv\Scripts\python.exe"
+if (!(Test-Path -LiteralPath $python)) { throw "Project Python environment not found. Stop and verify the active venv." }
 & $python $script --seed 42
 ```
 
