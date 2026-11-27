@@ -154,3 +154,25 @@ At the end of the session:
 Stop-Transcript
 
 Keep the ChatGPT continuity record, PowerShell transcript, input files, audit CSVs, and scripts as separate evidence artifacts. Do not overwrite prior versions.
+
+
+### 8. Follow-up script prepared after this checkpoint
+
+A versioned read-only script, audit_legehar_routes_downstream_v02.py, was generated in the ChatGPT session and Python syntax compilation passed. It has NOT yet been run against the user's Windows files.
+
+The script:
+- Verifies the same exact network and route SHA-256 values before processing.
+- Traces lane-level downstream paths through successive external edges until the first downstream TLS, network-terminal lane, loop, or depth limit.
+- Distinguishes route transition occurrences from unique vehicle IDs.
+- Reports vehicles with multiple Legehar transitions.
+- Calculates route-derived within-approach proportions using transition occurrences.
+- Computes route-conditioned downstream outcomes instead of using global final-edge destination counts.
+- Exports separate movement coverage, downstream lane paths, route downstream outcomes, vehicle traversal audit, and unmapped-pair reports.
+- Preserves the v01 output folder and refuses to overwrite a pre-existing v02 output folder.
+- Does not modify the network or route input files.
+
+Expected local placement: alongside Silence5_FT90_working.net.xml and Silence5_8506_working.rou.xml in the active visual-editor folder.
+
+Expected output: 01_Audit_Outputs/Legehar_RouteDownstream_v02.
+
+Only syntax compilation has been verified. Windows execution and all resulting counts remain NOT RUN pending the user's execution and uploaded outputs.
