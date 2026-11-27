@@ -85,6 +85,17 @@ The route-derived turning proportions are from the assigned simulation route fil
 
 See `Silence5_OSM_Rebuild/05_MaxPressure_Observer/Silence5_MovementLevel_Observer_v01/STATIC_AUDIT_REPORT_2026-11-27.md`.
 
+### Observer v0.2 code verification — 27 November 2026
+
+A separate v0.2 script was prepared without overwriting v0.1. It adds an explicit seed (default 42), static contiguous-linkIndex checks, phase-state width checks, active-program verification, and exact runtime incoming/outgoing/via lane-tuple comparison for every TLS linkIndex.
+
+- Python syntax compilation: PASS.
+- CLI seed argument: PASS.
+- Static-only execution against the exact Silence5 hashes: PASS.
+- Expected runtime link tuple helper compared against the user's recorded runtime listing: 49/49 groups matched, zero mismatches.
+
+This does not constitute a live v0.2 TraCI run. The runtime comparison code still requires execution on Windows SUMO 1.27.1. Dynamic queues and edge reconciliation remain NOT RUN.
+
 ## Controller readiness
 
 | Experiment | Status |
