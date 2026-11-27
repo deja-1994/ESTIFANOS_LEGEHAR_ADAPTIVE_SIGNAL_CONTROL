@@ -86,6 +86,16 @@ Scope is limited to startup-time TLS object queries with `--end 1`; it is not a 
 
 Immediate priority: build a read-only movement-level observer grounded in Varaiya (2013). Use actual SUMO connections, route-based movement intentions, one movement queue assignment per vehicle, defensible turning proportions, correct downstream links, explicit terminal-link handling, TLS linkIndex validation, and reconciliation against live SUMO vehicle states. Do not invent saturation-flow values. A simplified upstream-minus-downstream queue expression alone is not proof of canonical Max Pressure.
 
+## Movement-level observer static audit — 27 November 2026
+
+The Silence5 observer v0.1 was syntax-compiled and run in static-only mode against the exact Silence5 network/route pair. It found 35,819/35,819 route transitions mapped, zero unmatched, 8,506 vehicles and 81 distinct route sequences. Study movement groups: Legehar 15, St.Joseph 11, St.Stephen 11; queue groups: 15, 11 and 15. One unresolved St.Joseph phase-7 protected-green foe conflict remains.
+
+The user's 26 November runtime TLS listing was compared against the exact network XML: all 49 controlled-link groups matched incoming/outgoing/via lane tuples. The full TraCI observer run and live queue reconciliation remain NOT RUN. Turning proportions are route-file-derived, not field-observed; saturation flows are NOT CALIBRATED; no controller is implemented.
+
+Detailed evidence: `Silence5_OSM_Rebuild/05_MaxPressure_Observer/Silence5_MovementLevel_Observer_v01/STATIC_AUDIT_REPORT_2026-11-27.md`.
+
+The separate 188 s / 140 s timing and GEH workbook has 48 GEH rows (maximum 0.90), but lacks network/route identity and count/simulation provenance and does not match the Silence5 FT90 90 s cycle. Do not treat it as validation of Silence5 FT90.
+
 ## Next action
 
 1. Confirm whether Silence4 or Silence5 is the active study network.
