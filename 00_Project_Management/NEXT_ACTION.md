@@ -70,3 +70,19 @@ The uploaded workbook `Fixed_Time_Signal_Timings_and_GEH_Validation.xlsx` contai
 ## v0.2 technical review
 
 Read `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md` before interpreting the v0.2 output. It records the lane-compatibility issue, model-path mismatch, output-root mismatch and runtime-precheck limitations. Current decision: **static mapping PASS; dynamic observer NOT RUN; movement queue semantics OPEN.**
+
+
+## Additional source-level review — 27 November 2026
+
+A further review of the v0.2 code against Varaiya (2013) identified four acceptance issues:
+
+1. **Queue definition:** v0.2 calculates its movement weight from halting vehicles (<0.1 m/s), whereas Varaiya's (x(l,m)) is a movement-specific point-queue state. Treat the current field as a halting-queue proxy, not validated canonical pressure. Keep total route-intent and halting counts separate.
+2. **Lane serviceability:** route-intent vehicles on lanes with no legal connection to the intended outgoing edge remain in the current movement weight. Keep route-intent, lane-compatible and lane-incompatible counts distinct.
+3. **Reconciliation:** current reconciliation is aggregated by incoming edge counts, not exact lane vehicle-ID sets. It does not independently prove every vehicle is assigned to exactly one correct movement.
+4. **Acceptance gate:** the final console success condition omits sampled unmatched study/network vehicle events and terminal-study vehicle events. Inspect these counters in `run_summary.json`; do not rely on the final console RESULT line.
+
+The runtime TLS check also verifies program presence and phase-state width, but not full loaded-program equality or the current phase/state at each sample.
+
+**Decision:** preserve v0.1/v0.2 unchanged. v0.2 may only be used as a diagnostic candidate after path/hash checks; do not accept its movement weights as canonical Varaiya pressure. A future v0.3 should expose parallel queue definitions, implement lane/vehicle-ID reconciliation, tighten the acceptance gate and compare the loaded TLS program exactly with the XML program.
+
+The source basis and detailed reasoning are recorded in `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md`.
