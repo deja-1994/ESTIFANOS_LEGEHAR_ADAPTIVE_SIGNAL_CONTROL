@@ -11,7 +11,7 @@ Status labels: PASS, PARTIAL, OPEN, NOT RUN.
 | Network inventory | PASS | 172 edges (60 external, 112 internal), 68 junctions, 393 connections. |
 | TLS inventory | PASS | Legehar, St.Joseph, St.Stephen. |
 | Structural request mapping counts | PASS | Static audit rerun reported zero structural mapping-count errors. |
-| SUMO runtime load | NOT RUN in this sync | Must be tested on Windows with SUMO 1.27.1. |
+| SUMO startup / TraCI access | PASS (limited) | 26 Nov 2026 startup-time audit loaded the exact Silence5 network/route pair in SUMO 1.27.1 and returned all three TLS objects. |\n| Full multi-step simulation smoke test | NOT RUN | Captured script used `--end 1` and queried TLS objects; it did not establish a multi-step traffic run or experiment horizon. |
 
 ## Lane-level mapping
 
@@ -22,6 +22,21 @@ Status labels: PASS, PARTIAL, OPEN, NOT RUN.
 | St.Stephen | 16 | 20 | 17 | 3 | 1 | 17 | 10 | 90 s |
 
 The original audit ZIP report targets another network snapshot. The figures above are from rerunning its static audit script against the current uploaded network.
+
+## Runtime TLS startup audit — 26 November 2026
+
+Exact tested input pair:
+- Network SHA-256: `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f`.
+- Route SHA-256: `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba`.
+
+The user-supplied TraCI output reports:
+- TLS IDs: Legehar, St.Joseph, St.Stephen.
+- Controlled-link groups: 16, 16 and 17 respectively; all matched expected counts.
+- 10 phases and a 90-second cycle for each TLS.
+- Every phase-state string length matched the number of controlled-link groups.
+- Final output: `PASSED: Runtime TLS mapping matches expected counts.`
+
+**Scope limitation:** this is a startup-time TLS object audit using `--end 1`, not a full multi-step simulation or traffic-performance test. It does not validate route-to-movement intentions, vehicle queues, downstream links, terminal links, phase-conflict compatibility, clearance operation, or the configured experiment horizon. It applies to the Silence5 input pair only.
 
 ## Signal compatibility
 
