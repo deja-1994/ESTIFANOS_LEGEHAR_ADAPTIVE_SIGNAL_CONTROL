@@ -293,3 +293,28 @@ Silence5 observer v0.1 is preserved unchanged. Before accepting its dynamic outp
 4. Run the full TraCI observer on Windows SUMO 1.27.1 and inspect live queue reconciliation, unmatched events, lane compatibility, teleports, arrivals, departures and remaining vehicles.
 
 The active study model is still not confirmed: project-level instructions identify Silence4, while the current uploaded observer and runtime evidence are Silence5. Confirm the active model before applying any mappings or starting a full observer run.
+
+
+### I. Silence5 observer v0.2 prepared and statically verified — 27 November 2026
+
+A new versioned candidate was created without overwriting v0.1:
+
+`Silence5_OSM_Rebuild/05_MaxPressure_Observer/Silence5_MovementLevel_Observer_v02/`
+
+Changes in v0.2:
+- Explicit `--seed` argument, default 42, recorded in the run summary.
+- Static check that each TLS XML linkIndex set is contiguous and matches expected link-group counts.
+- Static check that all TLS phase-state widths match the expected link-group count.
+- Runtime comparison of every `getControlledLinks()` group against the exact XML incoming-lane, outgoing-lane and `via`-lane tuple for that linkIndex.
+- Check that the active runtime program exists among the loaded program logics.
+
+Verification performed:
+- Python syntax compilation: PASS.
+- CLI help / seed argument: PASS.
+- Static-only execution against the exact Silence5 hashes: PASS.
+- Static mapping results unchanged: 35,819/35,819 route transitions mapped, zero unmatched, one St.Joseph phase-7 protected-green conflict.
+- The v0.2 expected-link mapping helper was compared with the user's recorded SUMO/TraCI output: 49/49 link groups matched, zero mismatches.
+
+**Important limitation:** the 49/49 comparison uses the user's recorded runtime listing; v0.2 has not yet been run live against TraCI on Windows. The full dynamic observer and queue reconciliation remain NOT RUN. The v0.2 static-only run does not prove the runtime pre-check or dynamic queue accounting passes on the Windows SUMO installation.
+
+Use v0.2 for the next Silence5 full observer test only if Silence5 is confirmed as the active study model. Preserve v0.1 unchanged.
