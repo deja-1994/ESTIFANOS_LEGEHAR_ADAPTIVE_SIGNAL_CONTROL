@@ -86,3 +86,30 @@ The runtime TLS check also verifies program presence and phase-state width, but 
 **Decision:** preserve v0.1/v0.2 unchanged. v0.2 may only be used as a diagnostic candidate after path/hash checks; do not accept its movement weights as canonical Varaiya pressure. A future v0.3 should expose parallel queue definitions, implement lane/vehicle-ID reconciliation, tighten the acceptance gate and compare the loaded TLS program exactly with the XML program.
 
 The source basis and detailed reasoning are recorded in `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md`.
+
+
+## New immediate gate from the 27 November PowerShell output
+
+Do not run the observer yet. The preflight failed:
+- Network hash matched the registered Silence5 candidate.
+- Route hash matched the registered visual-editor route candidate.
+- Local config hash was `d991f62bec8049493593d83b18c54168ac6acce6e7498f8105fbe6036a06aad9`, not the registered `333c952bb697b558e9e5bb50cf5888d2f03c938cab70c00af4d65b3d78263fb`.
+- The v0.2 script was absent from the specified local path; Python reported that it could not open the file. No static-only observer run occurred.
+- Python 3.14.0 and SUMO 1.27.1 were detected, but TraCI compatibility in this environment is not yet demonstrated.
+
+The terminal's later text "Preflight checks passed" was printed after the preflight had already thrown an error; it must not be treated as a pass.
+
+### Fixed-time baseline acceptance before adaptive work
+
+E1 remains PARTIAL, not validated. The current FT90 network contains all three study TLSs, each with ten static phases, a 90-second cycle and offset 0. This is a three-intersection corridor network, but it is not evidence of coordinated fixed-time progression. St.Joseph phase 7 remains an unresolved protected-green foe conflict. The local config mismatch and lack of an accepted full-horizon baseline run are also open.
+
+Next sequence:
+1. Inspect the exact local `Silence5_FT90_Visual.sumocfg` content and compare it with the registered version. Do not overwrite it.
+2. Confirm the selected route file and its provenance (visual-editor 8,506-vehicle route file versus the distinct InitV2 reconciled route file).
+3. Define and explicitly record begin/end time, step length, seed, warm-up/measurement/clearance periods and outputs for E1. Do not infer the horizon from launcher text.
+4. Recheck the St.Joseph phase-7 conflict and the full signal clearance/foe compatibility before accepting the signal plan.
+5. Run the full fixed-time baseline under reproducible conditions; review departures, arrivals, unfinished vehicles, teleports, collisions, travel time, waiting time, time loss, queues and throughput.
+6. Establish whether zero offsets are retained as the uncoordinated fixed-time reference or whether a defensible progression/offset plan is needed. Do not call it a coordinated plan without progression evidence.
+7. Only after E1 is accepted, proceed with the next benchmark and the read-only movement-level observer sequence. DQN and LLM remain blocked.
+
+The current PowerShell output did not execute v0.2 in either static-only or dynamic mode.
