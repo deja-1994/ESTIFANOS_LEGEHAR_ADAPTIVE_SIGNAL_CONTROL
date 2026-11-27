@@ -2,7 +2,7 @@
 
 **Project:** Transition from Fixed-Time to Adaptive Traffic Signal Control: A Coordination Framework for the Estifanos–Legehar Corridor, Addis Ababa, Ethiopia  
 **Created:** 27 November 2026  
-**Latest technical checkpoint represented:** 26 November 2026  
+**Latest technical checkpoint represented:** 27 November 2026  
 **Target thesis completion:** 31 January 2027  
 **Repository:** https://github.com/deja-1994/ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL  
 **Branch:** `research-continuity/2026-11-26`
@@ -318,3 +318,47 @@ Verification performed:
 **Important limitation:** the 49/49 comparison uses the user's recorded runtime listing; v0.2 has not yet been run live against TraCI on Windows. The full dynamic observer and queue reconciliation remain NOT RUN. The v0.2 static-only run does not prove the runtime pre-check or dynamic queue accounting passes on the Windows SUMO installation.
 
 Use v0.2 for the next Silence5 full observer test only if Silence5 is confirmed as the active study model. Preserve v0.1 unchanged.
+
+
+### J. v0.2 queue semantics and migrated-workspace review — 27 November 2026
+
+A source-level technical review of `Silence5_MovementLevel_MP_Observer_v02.py` has been committed at:
+
+`00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md`
+
+Key conclusions:
+
+- v0.2 static mapping is PASS: 8,506 routes, 81 route sequences, 35,819/35,819 route transitions mapped, zero unmatched, and 49/49 expected TLS controlled-link tuples matched against the user's recorded runtime listing.
+- The v0.2 live TraCI pre-check and full dynamic observer run remain NOT RUN.
+- The static XML contains 15 Legehar, 11 St.Joseph and 11 St.Stephen edge-to-edge movement groups. The queue groups are 15, 11 and 15 respectively.
+- Many controlled movement groups have incoming lanes that do not connect to that particular outgoing movement. This is expected in turn-specific lane layouts and is not, by itself, a network defect.
+- However, v0.2 currently counts every halting route-intent vehicle in the movement queue and movement weight, including vehicles whose current lane has no legal connection for that movement. It records lane-incompatible halting vehicles but does not exclude them. This leaves the distinction between route-intent queue and lane-serviceable queue OPEN. Do not accept the calculated weights as canonical movement pressures until the queue definition is justified and applied consistently to upstream and downstream terms.
+- The static conflict checker remains limited to protected `G` indications. Permissive `g`, yellow clearance and intergreen safety review remain OPEN.
+- The v0.2 script's default `MODEL_DIR` points to the original source folder and its default `OUTPUT_ROOT` points to a v0.1 output folder. For the migrated workspace, explicitly set `EL_MODEL_DIR` and `EL_OBSERVER_OUTPUT_ROOT` as shown in the technical review.
+
+### K. Local file-copy and Git branch identity
+
+The user's 26 November PowerShell hash comparison identified the migrated fixed-time copy as the Silence5 pair expected by v0.2:
+
+`C:\Users\Administrator\PyCharmMiscProject\EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01`
+
+- Network SHA-256: `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f`.
+- Route SHA-256: `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba`.
+
+The separate local copy under `EL_Research\Silence5_OSM_Rebuild\03_Traffic_Signals\Silence5_FT90_Visual_Editor_v01` had different network and route hashes (prefixes `9D671F...` and `9A9EC2...`). Do not run the v0.2 observer against that copy. Recompute full hashes before execution.
+
+The migration rules place the legacy `Silence 4\` material under `archive\Silence4\` and the Silence5 visual-editor model under `03_Fixed_Time_Baseline\`. This is evidence that Silence5 is the current working candidate after reorganisation, but the exact local path and hashes must still be checked at execution.
+
+A GitHub branch comparison returned status `diverged`, with continuity branch ahead by 26 commits and behind master by 1 commit from common ancestor `f1885072c74560f8eee28ebf953bb03a708b110c`. The remote branch search currently finds `research-continuity/2026-11-26`; the local branch name `research/reorganized-2026-11-26` shown in the supplied terminal record was not found as a remote branch. Do not assume the reorganized local branch is published, and do not merge/rebase/force-push automatically.
+
+### L. Updated immediate next action
+
+1. Treat the migrated Silence5 FT90 copy as the current candidate, subject to a fresh local SHA-256 check.
+2. Confirm that the v0.2 script exists in the active checkout. The migration rules shown in the supplied terminal record did not explicitly copy the Silence5 Max-Pressure observer folder.
+3. Set `EL_MODEL_DIR` to the migrated fixed-time model folder, `SUMO_HOME` to the verified SUMO 1.27.1 installation, and `EL_OBSERVER_OUTPUT_ROOT` to a v0.2-specific output directory.
+4. Run the v0.2 read-only dynamic observer with an explicit seed only after script path and hashes match. Its CLI sets a 1-second step and 7,200-second ceiling.
+5. Review the run summary, edge reconciliation, lane-incompatible halting counts, route assignment, teleports, arrivals, departures and remaining vehicles.
+6. Decide and document whether movement pressure uses route-intent queues or lane-serviceable queues; preserve both diagnostics. If code changes are required, create v0.3 and preserve v0.1/v0.2 unchanged.
+7. Complete the permissive-`g` and intergreen review before any signal-stage selection or controller implementation.
+
+The Max-Pressure observer remains a read-only research gate. DQN and LLM implementation remain blocked until movement-level observer validation and corridor coordination are complete.
