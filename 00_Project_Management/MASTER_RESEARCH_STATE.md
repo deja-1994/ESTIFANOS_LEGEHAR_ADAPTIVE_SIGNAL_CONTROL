@@ -104,12 +104,13 @@ Use v0.2 for the next Silence5 dynamic observer run against the migrated fixed-t
 
 ## Next action
 
-1. Confirm whether Silence4 or Silence5 is the active study network.
-2. Verify the exact network, route and configuration paths and SHA-256 hashes.
-3. If Silence5 is selected, run the prepared v0.2 observer on Windows SUMO 1.27.1 with `--seed 42`; preserve all outputs and console logs.
-4. Review live TLS link identity checks, route assignment, lane compatibility, queue reconciliation, terminal/unmatched events, teleports, departures, arrivals and remaining vehicles.
-5. Resolve the St.Joseph phase-7 protected-green foe conflict through a separate operational signal/clearance review; do not edit signal logic from a static flag alone.
-6. If Silence4 is selected, inspect its current network, route and configuration and rerun the Legehar movement audit against that exact snapshot. Do not transfer Silence5 mappings.
+1. Verify the migrated Silence5 candidate at `EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01` against the exact network and route SHA-256 values above.
+2. Verify that the v0.2 observer script exists in the active checkout. The supplied migration rules did not explicitly include the Silence5 observer folder.
+3. Set `EL_MODEL_DIR`, `SUMO_HOME` and `EL_OBSERVER_OUTPUT_ROOT` explicitly, then run the read-only v0.2 TraCI observer with `--seed 42` on Windows SUMO 1.27.1.
+4. Review live TLS tuple checks, movement assignment, edge queue reconciliation, lane-incompatible halting counts, teleports, departures, arrivals and remaining vehicles.
+5. Resolve the distinction between route-intent and lane-serviceable queues before accepting the movement weights as canonical pressure.
+6. Recheck the St.Joseph phase-7 protected-green conflict and permissive-`g` / intergreen sequence. Do not edit signal logic based only on the static conflict flag.
+7. Only after observer acceptance, proceed to corridor-level coordinated Max Pressure. DQN and LLM remain blocked.
 
 GitHub branch note: continuity work remains on `research-continuity/2026-11-26`. The default branch has a separate `f2f769e` update; the branches diverged from `f188507` and must not be merged/rebased automatically.
 
