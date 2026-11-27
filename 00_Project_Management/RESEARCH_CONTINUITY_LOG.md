@@ -349,7 +349,7 @@ The separate local copy under `EL_Research\Silence5_OSM_Rebuild\03_Traffic_Signa
 
 The migration rules place the legacy `Silence 4\` material under `archive\Silence4\` and the Silence5 visual-editor model under `03_Fixed_Time_Baseline\`. This is evidence that Silence5 is the current working candidate after reorganisation, but the exact local path and hashes must still be checked at execution.
 
-A GitHub branch comparison returned status `diverged`, with continuity branch ahead by 26 commits and behind master by 1 commit from common ancestor `f1885072c74560f8eee28ebf953bb03a708b110c`. The remote branch search currently finds `research-continuity/2026-11-26`; the local branch name `research/reorganized-2026-11-26` shown in the supplied terminal record was not found as a remote branch. Do not assume the reorganized local branch is published, and do not merge/rebase/force-push automatically.
+A GitHub branch comparison returned status `diverged`, with continuity branch ahead by 45 commits and behind master by 1 commit from common ancestor `f1885072c74560f8eee28ebf953bb03a708b110c`. The remote branch search currently finds `research-continuity/2026-11-26`; the local branch name `research/reorganized-2026-11-26` shown in the supplied terminal record was not found as a remote branch. Do not assume the reorganized local branch is published, and do not merge/rebase/force-push automatically.
 
 ### L. Updated immediate next action
 
