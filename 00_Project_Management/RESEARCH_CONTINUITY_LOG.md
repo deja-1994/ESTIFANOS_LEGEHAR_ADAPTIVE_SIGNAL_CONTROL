@@ -481,3 +481,35 @@ Recommended session transcript directory:
 00_Project_Management/PowerShell_Transcripts
 
 Use a timestamped, no-overwrite transcript file and call Stop-Transcript at session end. Keep the ChatGPT continuity checkpoint, PowerShell transcript, scripts, inputs, and audit CSVs as separate evidence artifacts.
+
+
+### P. Legehar downstream audit v02 prepared — 27 November 2026
+
+After reviewing the user's v01 output CSVs and the exact Silence5 FT90 network XML, a new read-only script, audit_legehar_routes_downstream_v02.py, was generated and Python syntax compilation passed.
+
+The script has NOT been executed against the user's Windows files. Its intended placement is alongside the exact Silence5 FT90 network and route files in the active visual-editor folder. It writes only to a new folder:
+01_Audit_Outputs/Legehar_RouteDownstream_v02
+and stops if that output folder already exists.
+
+The v02 script is designed to:
+1. Recheck exact network and route hashes.
+2. Trace lane-level downstream paths through successive external edges to the first downstream TLS, network-terminal lane, loop or depth limit.
+3. Distinguish movement-transition occurrences from globally unique vehicle IDs.
+4. Identify vehicles with multiple Legehar transitions.
+5. Calculate route-derived within-approach proportions from transition occurrences.
+6. Compute route-conditioned downstream outcomes, rather than interpreting global final-edge counts as Legehar-specific.
+7. Export separate movement coverage, lane-path trace, route downstream outcomes, vehicle traversal, and unmapped-pair CSVs.
+8. Preserve v01 and all input files.
+
+Windows execution and all v02 results remain NOT RUN until the user runs the script and supplies the resulting summary and CSVs.
+
+The PowerShell session-transcript helper was also added to this continuity branch:
+00_Project_Management/Start_Research_Session_Transcript.ps1
+
+It creates timestamped, no-overwrite PowerShell transcripts under:
+00_Project_Management/PowerShell_Transcripts
+
+A PowerShell transcript captures commands and console output from the time it starts; it does not capture or export the ChatGPT conversation. The structured conversation checkpoint is preserved separately at:
+chat_backups/2026-11-27_LEGEHAR_ROUTE_DOWNSTREAM_AUDIT_v01.md
+
+No changes were made to master. No network, route, TLS or controller files were modified.
