@@ -1,4 +1,4 @@
-# Validation Status — 26 November 2026
+# Validation Status — 27 November 2026
 
 Status labels: PASS, PARTIAL, OPEN, NOT RUN.
 
@@ -121,3 +121,49 @@ Before controller implementation, demonstrate:
 7. TLS link indices match actual signal states.
 8. Observer queues reconcile against live SUMO vehicle IDs/lane/route states.
 9. Saturation-flow weights are supported by defensible data or explicitly omitted.
+
+
+## v0.2 technical review and queue semantics — 27 November 2026
+
+| Check | Status | Evidence / limitation |
+|---|---|---|
+| v0.2 static network/route mapping | PASS | 8,506 vehicles; 81 routes; 35,819/35,819 route transitions mapped; zero unmatched. |
+| Static TLS linkIndex inventory and phase-state widths | PASS | Contiguous linkIndex sets and expected phase-state widths checked. |
+| Expected lane-tuple mapping | PASS (recorded-output comparison) | 49/49 XML link groups matched the user's recorded SUMO/TraCI tuples. This is not the v0.2 script's live runtime check. |
+| v0.2 live TraCI TLS pre-check | NOT RUN | Must execute on Windows SUMO 1.27.1. |
+| v0.2 dynamic movement queues | NOT RUN | No full dynamic run output supplied yet. |
+| Edge queue reconciliation | NOT RUN | Requires full dynamic observer output. |
+| Route-intent versus lane-serviceable queue definition | OPEN | Current v0.2 weights include lane-incompatible halting vehicles. |
+| Saturation-flow calibration | NOT CALIBRATED | No saturation-flow values are used or invented. |
+| Protected-green conflict review | OPEN | One St.Joseph phase-7 protected-green foe conflict remains. |
+| Permissive-g / intergreen safety review | NOT RUN | Current conflict checker is limited to protected \`G\` indications. |
+
+### Lane-compatibility review finding
+
+An independent parse of the exact Silence5 network XML found that several controlled movement groups do not have a lane-to-lane connection from every lane on their incoming edge:
+
+| TLS | Movement groups | Controlled groups | Uncontrolled groups | Partially controlled groups | Controlled-containing groups with incomplete incoming-lane coverage |
+|---|---:|---:|---:|---:|---:|
+| Legehar | 15 | 8 | 7 | 0 | 8/8 |
+| St.Joseph | 11 | 7 | 4 | 0 | 6/7 |
+| St.Stephen | 11 | 8 | 2 | 1 | 9/9 |
+
+This does not, by itself, indicate a network defect; turn-specific lane allocation can produce this pattern. The v0.2 script currently counts all halting vehicles with the relevant route intention in the movement queue, including vehicles currently on lanes without a legal connection to that outgoing movement. The script records lane-incompatible halting counts but does not exclude them from the pressure weight or downstream weighted queue.
+
+Before accepting the weights as canonical movement-level pressure, define and report both:
+- Route-intent queue: all vehicles intending the edge-to-edge movement.
+- Lane-serviceable queue: vehicles intending the movement and currently occupying a lane with a legal connection for it.
+
+Use a consistent, explicitly justified definition for upstream and downstream queue terms. A dynamic v0.2 run may quantify the discrepancy, but its weights remain provisional until this issue is resolved.
+
+### Local model path and output path
+
+The user's 26 November hash comparison identifies the migrated candidate under:
+
+\`EL_Research\\03_Fixed_Time_Baseline\\Silence5_FT90_Visual_Editor_v01\`
+
+with the expected network and route hashes. A separate copy under \`EL_Research\\Silence5_OSM_Rebuild\\03_Traffic_Signals\\Silence5_FT90_Visual_Editor_v01\` has different hashes and must not be used with v0.2.
+
+The v0.2 script defaults \`MODEL_DIR\` to the original source project path and defaults \`OUTPUT_ROOT\` to a v0.1 folder. Set \`EL_MODEL_DIR\` and \`EL_OBSERVER_OUTPUT_ROOT\` explicitly for the migrated workspace. Verify the v0.2 script exists in the active checkout before execution.
+
+See \`00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md\` for the full review and controlled run instructions.
