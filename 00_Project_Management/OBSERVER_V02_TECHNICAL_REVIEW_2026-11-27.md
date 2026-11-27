@@ -128,3 +128,71 @@ Required outputs for review: `run_summary.json`, `movement_queue_timeseries.csv`
 Current decision: **STATIC MAPPING PASS; DYNAMIC OBSERVER NOT RUN; MOVEMENT QUEUE SEMANTICS OPEN.**
 
 Do not use v0.2 weights as validated canonical Max-Pressure evidence yet. First execute the read-only dynamic observer against the hash-matched input pair, inspect reconciliation and lane-incompatible halting counts, resolve the queue definition, and rerun the observer after any versioned correction. Preserve v0.1 and v0.2 unchanged.
+
+
+## 8. Independent methodological and acceptance-gate review — 27 November 2026
+
+A further source-level inspection of the committed v0.2 script was completed against Varaiya (2013) and the SUMO TraCI lane-count definitions.
+
+### 8.1 Halting count is not automatically the Varaiya movement queue
+
+The script currently sets:
+
+- upstream queue: `current["halting"]`;
+- downstream movement queue: `downstream_count["halting"]`;
+- halting threshold: speed < 0.1 m/s.
+
+SUMO defines `getLastStepHaltingNumber` as the number of vehicles with speed below 0.1 m/s. This is a stopped-vehicle measure. Varaiya (2013), by contrast, models a separate point queue for each turn movement and defines the movement weight as:
+
+`w(l,m) = x(l,m) - sum_p r(m,p) * x(m,p)`
+
+The paper's queue state is the number of vehicles waiting for each turn movement in its store-and-forward model; it does not define (x(l,m)) as SUMO's halting-vehicle count. Therefore, v0.2 currently computes a **halting-queue proxy weight**, not an automatically canonical Varaiya movement weight. The script already reports total route-intent vehicles separately, but does not use that quantity in the weight.
+
+Required treatment in a future version:
+1. Retain total route-intent vehicles and halting vehicles as separate observations.
+2. Retain lane-compatible and lane-incompatible counts as separate observations.
+3. Calculate any candidate upstream/downstream weight variants using the same queue definition on both sides.
+4. Label the halting-only result as a sensitivity/operational proxy unless a defensible equivalence to the point-queue state is established.
+5. Do not label a saturation-flow-weighted stage score as computed: v0.2 correctly leaves saturation flows uncalibrated and does not calculate Varaiya's phase pressure (gamma(S)).
+
+The total route-intent count is a candidate approximation to (x(l,m)), but it is not automatically accepted either: lane serviceability, physical link storage and the treatment of lane-incompatible vehicles still require justification.
+
+### 8.2 Current reconciliation is edge-count-level, not vehicle-ID/lane-level
+
+The dynamic code compares, for each incoming edge, the sum of SUMO lane vehicle counts and halting counts with route-assigned movement totals. It does not compare the actual vehicle-ID sets from each lane with the IDs assigned to each movement queue, nor does it produce a sampled per-vehicle assignment audit.
+
+Consequently, equal edge totals alone do not prove that every vehicle has been assigned to the correct movement queue exactly once. A future version should add lane-level ID-set reconciliation (or an equivalently auditable sampled vehicle-assignment record), with explicit categories for:
+- assigned to exactly one movement;
+- route transition unmatched to a network connection;
+- route-intent movement present but no matching queue specification;
+- terminal-route vehicle;
+- vehicle on an internal connector lane, outside the external-link queue state.
+
+### 8.3 Final console acceptance message omits unmatched runtime events
+
+The v0.2 final success condition checks edge reconciliation failures, runtime pre-check errors, remaining expected vehicles, teleports and static unmatched route transitions. It does **not** check:
+- `sampled_unmatched_study_vehicle_events`;
+- `sampled_unmatched_network_vehicle_events`;
+- `sampled_terminal_study_vehicle_events`.
+
+The run can therefore print its completion message even if one of these sampled runtime event counters is non-zero, provided the other conditions pass. This does not invalidate the raw counters, but it makes the final console label too permissive.
+
+Until corrected, do not use the final `RESULT` line as the acceptance decision. Inspect all three counters in `run_summary.json` and require an explicit explanation for any non-zero value. A future version must include the relevant unmatched-event counters in its acceptance gate.
+
+### 8.4 Runtime phase check is not a full loaded-program identity check
+
+v0.2 confirms that the active program ID is present among the loaded program logics and that loaded phase-state strings have the expected width. It does not compare the complete loaded phase sequence and durations against the selected network XML program, or record the current phase index, current state string and simulation time during the observer run.
+
+A future version should record these runtime values and compare the loaded program's phase sequence, state strings and durations with the exact selected XML program before accepting the run.
+
+### 8.5 Current decision and versioning
+
+**Decision: v0.2 remains a diagnostic candidate only.** Preserve v0.1 and v0.2 unchanged. Do not use its `varaiya_movement_weight_veh` field as validated canonical Max-Pressure evidence.
+
+A future v0.3 should address the queue-definition alternatives, lane-serviceability split, lane/vehicle-ID reconciliation, runtime unmatched-event acceptance gate and exact loaded TLS program comparison. Run syntax compilation and static tests before any SUMO execution. The dynamic run should then be checked against the same exact network/route hashes.
+
+### References
+
+Varaiya, P. (2013). Max pressure control of a network of signalized intersections. *Transportation Research Part C: Emerging Technologies, 36*, 177–195. https://doi.org/10.1016/j.trc.2013.08.014
+
+Eclipse SUMO. (n.d.). *Lane value retrieval*. SUMO documentation. https://sumo.dlr.de/docs/TraCI/Lane_Value_Retrieval.html
