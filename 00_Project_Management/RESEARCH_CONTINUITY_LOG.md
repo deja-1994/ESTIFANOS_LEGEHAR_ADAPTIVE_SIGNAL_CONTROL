@@ -556,3 +556,14 @@ The 4,174 unique vehicle IDs agree with 4,174 Legehar route transition occurrenc
 ZIP status: NOT YET CREATED. The latest user transcript stops after `Get-ChildItem $Output`; no successful Compress-Archive command appears. The previous ZIP attempt occurred before the v02 output folder existed. Now run Compress-Archive to create `01_Audit_Outputs/Legehar_RouteDownstream_v02.zip`, verify with Test-Path/Get-Item, then stop the active PowerShell transcript.
 
 The seven v02 output files have not yet been uploaded for independent content inspection. Next: receive ZIP, inspect all CSV/TXT contents, validate route-conditioned downstream paths and St.Joseph TLS links 9–11, examine lane ambiguity/branch handling, then reconcile dynamic SUMO vehicle states and develop the passive movement-level Max Pressure observer. No controller, DQN or LLM has been implemented.
+### R. ZIP creation attempt: null PowerShell variables — 27 November 2026
+
+The user attempted to create the ZIP in a PowerShell session where `$Model` had not been initialized. `$Output` and `$Zip` therefore became null. Split-Path, Test-Path, Compress-Archive, ZipFile.OpenRead and Get-Item all failed due to null/empty paths. The subsequent unconditional Write-Host success message is not evidence of archive creation. No ZIP path, size, timestamp or entry listing was verified.
+
+Stop-Transcript reported that the host was not currently transcribing, so the latest ZIP attempt was not captured in an active transcript. The earlier audit transcript is separate.
+
+The previously successful v02 audit execution and seven generated files remain the current audit evidence. Do not rerun v02. Use a self-contained PowerShell block that initializes absolute paths, checks all seven source files, creates the archive only if absent, verifies the archive's seven names and lengths, and starts/stops a transcript around the complete operation.
+
+Expected ZIP: `Silence5_OSM_Rebuild/03_Traffic_Signals/Silence5_FT90_Visual_Editor_v01/01_Audit_Outputs/Legehar_RouteDownstream_v02.zip`.
+
+After ZIP verification, inspect all seven outputs, particularly downstream lane path and route outcome CSVs, then validate St.Joseph TLS links 9–11. Dynamic SUMO queue reconciliation and the passive movement-level Max Pressure observer remain pending. No DQN/LLM implementation.
