@@ -567,3 +567,22 @@ The previously successful v02 audit execution and seven generated files remain t
 Expected ZIP: `Silence5_OSM_Rebuild/03_Traffic_Signals/Silence5_FT90_Visual_Editor_v01/01_Audit_Outputs/Legehar_RouteDownstream_v02.zip`.
 
 After ZIP verification, inspect all seven outputs, particularly downstream lane path and route outcome CSVs, then validate St.Joseph TLS links 9–11. Dynamic SUMO queue reconciliation and the passive movement-level Max Pressure observer remain pending. No DQN/LLM implementation.
+### S. Independent review of Legehar downstream audit v02 ZIP — 27 November 2026
+
+The uploaded `Legehar_RouteDownstream_v02.zip` was inspected directly. ZIP CRC passed; exactly seven unique files were present. Network and route SHA-256 values match the expected hashes.
+
+Counts: 172 edges (60 external), 393 connection records, 185 external-to-external lane connections, 4 incoming and 4 outgoing Legehar edges, 23 lane-level movement connections, 15 movement groups, 8,506 vehicle route elements, 0 unresolved routes, 4,174 Legehar transition occurrences, 4,174 unique vehicle IDs, 0 multiple Legehar transitions, 0 unmapped Legehar movement pairs, 0 unmapped downstream route pairs, 29 lane path records, 23 downstream outcome groups. CSV arithmetic checks pass: movement and downstream totals each equal 4,174; vehicle audit has 4,174 rows; within-approach proportions sum to 1.0.
+
+There are 8 controlled movement groups (16 lane connections) and 7 uncontrolled groups (7 lane connections). Route-derived proportions (not field observations) are: Bherawi→Stadium 55.4%, Cherkos 25.3%, Mexico 17.4%, Bherawi 1.8%; Cherkos→Bherawi 71.0%, Mexico 22.2%, Stadium 4.3%, Cherkos 2.5%; Mexico→Stadium 75.6%, Bherawi 16.2%, Cherkos 5.5%, Mexico 2.7%; Stadium→Mexico 51.3%, Cherkos 42.6%, Stadium 6.1%. Retain SUMO `dir` codes; do not infer `t` means U-turn without geometry and SUMO semantics.
+
+Downstream route outcomes: 723 (17.32%) reach the next signalized junction St.Joseph; 1,709 (40.94%) end on a Legehar outgoing edge; 1,742 (41.73%) end their route beyond Legehar before another TLS is encountered. The 723 next-TLS cases are Bherawi-Incoming→Stadium-Outgoing (61), Cherkos-Incoming→Stadium-Outgoing (21), Mexico-Incoming→Stadium-Outgoing (641). Edge sequence: Stadium-Outgoing→1176305611#0→Legehar-Incoming→St.Joseph-Outgoing. Route-derived intent only, not field counts or runtime trajectories.
+
+Confirmed output defect: all three NEXT_SIGNALIZED_JUNCTION path strings duplicate Legehar-Incoming (`... > Legehar-Incoming > Legehar-Incoming`). In the script's route_downstream_outcome TLS branch, `path_edges` already ends with `from_edge`, but code returns `path_edges + [from_edge]`. Correct by returning `path_edges` (or deduplicating) in a new version. Preserve v02; create v03 only after reviewing exact current script and inputs.
+
+The reported `next_TLS_link_indices` `9|10|11` are candidate indices across lane connections for TLS `St.Joseph`, not per-vehicle lane assignments. Route edge sequences do not identify actual lanes. TLS linkIndex values are local to each TLS ID; Legehar itself also uses 9, 10, 11 on its own signal. Always pair linkIndex with TLS ID.
+
+Zero unmapped edge pairs establish edge-level connection coverage only, not unique lane legality or runtime traversability. Lane-path NETWORK_TERMINAL means no successor for the traced `(edge,lane)` in the script's filtered graph, not necessarily that the entire edge is physically terminal. The 29 lane trace rows include 8 structural paths to St.Joseph, including two from Stadium-Incoming→Stadium-Outgoing; however, the 53 route records for that movement end on Stadium-Outgoing. Structural possibility is not route demand.
+
+Decision: v02 execution and ZIP integrity pass; movement route coverage and basic edge-pair coverage pass as a static audit. v02 downstream route path output has a confirmed duplication bug, and per-vehicle lane/TLS linkIndex assignment is not validated. Do not accept v02 as final downstream-path validation.
+
+Next: preserve v02; obtain the exact current v02 script, network and route files; produce v03 in a new folder with corrected path output and clearer field semantics; then develop a passive TraCI observer for vehicle-to-movement assignment and downstream queue reconciliation. Max Pressure controller, DQN and LLM remain blocked pending observer validation.
