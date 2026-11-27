@@ -381,3 +381,27 @@ Supporting technical review: `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIE
 References:
 - Varaiya, P. (2013). Max pressure control of a network of signalized intersections. *Transportation Research Part C: Emerging Technologies, 36*, 177–195. https://doi.org/10.1016/j.trc.2013.08.014
 - Eclipse SUMO. (n.d.). *Lane value retrieval*. https://sumo.dlr.de/docs/TraCI/Lane_Value_Retrieval.html
+
+
+### N. 27 November PowerShell preflight result and fixed-time baseline gate
+
+The user supplied the local PowerShell output for the attempted Silence5 migrated-workspace preflight.
+
+- Network SHA-256 matched the registered candidate: `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f`.
+- Visual-editor route SHA-256 matched the registered route: `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba`.
+- Local SUMO config SHA-256 was `d991f62bec8049493593d83b18c54168ac6acce6e7498f8105fbe6036a06aad9`, which differs from the registered source config hash `333c952bb697b558e9e5bb50cf5888d2f03c938cab70c00af4d65b3d78263fb`. The local config content and effective settings must be inspected.
+- The v0.2 observer file was absent at the expected local path. Python returned `can't open file`; the static-only observer did not run.
+- Python 3.14.0 and SUMO 1.27.1 were detected. This does not establish TraCI compatibility or a successful observer run.
+- The user continued entering commands after the missing-file exception. The later manually printed "Preflight checks passed" message is not evidence of a passed preflight.
+
+**No new static-only or dynamic observer evidence was produced by this PowerShell session.**
+
+#### Fixed-time baseline and corridor interpretation
+
+E1 remains **PARTIAL / NOT ACCEPTED AS VALIDATED**.
+
+The current Silence5 FT90 network contains the three study TLS programs (Legehar, St.Joseph, St.Stephen), each with ten static phases, a 90-second cycle and zero offset. This supports describing it as a three-intersection corridor network. It does not support describing it as a validated coordinated fixed-time corridor plan. Equal cycles and zero offsets do not demonstrate progression; the St.Joseph phase-7 protected-green foe conflict remains unresolved. No accepted full-horizon fixed-time performance run has been established in the current evidence.
+
+The 188 s / 140 s timing and GEH workbook remains a separate candidate because its network/route identity and field/simulation provenance are not established and its cycle lengths differ from the FT90 network.
+
+Next work must prioritise inspection of the local config, confirmation of the demand source, explicit run horizon and measurement windows, signal conflict/clearance review, and a reproducible full E1 run. Do not proceed to adaptive-controller comparison until E1 acceptance criteria are met.
