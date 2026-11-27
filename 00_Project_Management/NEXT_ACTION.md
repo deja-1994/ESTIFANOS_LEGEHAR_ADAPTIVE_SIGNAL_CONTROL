@@ -54,7 +54,7 @@ The uploaded workbook `Fixed_Time_Signal_Timings_and_GEH_Validation.xlsx` contai
 ## Repository handling
 
 - Continue documentation and candidate code work on `research-continuity/2026-11-26`.
-- Do not merge or rebase automatically against master. The latest GitHub comparison reports the continuity branch as diverged, 45 commits ahead and 1 behind master, from common ancestor `f188507`. The master-side `f2f769e` update includes a 91-path cleanup. Review before reconciliation. The local `research/reorganized-2026-11-26` branch shown in the supplied terminal record was not found in remote branch search.
+- Do not merge or rebase automatically against master. The latest GitHub comparison reports the continuity branch as diverged from master and was one commit behind at the last comparison; re-check the current comparison before any reconciliation `f188507`. The master-side `f2f769e` update includes a 91-path cleanup. Review before reconciliation. The local `research/reorganized-2026-11-26` branch shown in the supplied terminal record was not found in remote branch search.
 - Do not force-push or overwrite user working files.
 - Preserve original network, route, config and result files.
 
