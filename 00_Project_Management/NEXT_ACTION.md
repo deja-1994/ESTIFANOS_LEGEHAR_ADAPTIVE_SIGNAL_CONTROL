@@ -32,7 +32,8 @@ This is a **static mapping partial pass**, not a validated dynamic observer. The
    ```powershell
    $script = Join-Path $PWD "Silence5_OSM_Rebuild\05_MaxPressure_Observer\Silence5_MovementLevel_Observer_v02\Silence5_MovementLevel_MP_Observer_v02.py"
    $python = "C:\Users\Administrator\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\.venv\Scripts\python.exe"
-& $python $script --seed 42
+   if (!(Test-Path -LiteralPath $python)) { throw "Project Python environment not found. Stop and verify the active venv." }
+   & $python $script --seed 42
    ```
 
    The script uses 1-second simulation steps, 5-second observation sampling and a 7,200-second ceiling. Preserve all output files and the console log.
