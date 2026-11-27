@@ -513,3 +513,33 @@ A PowerShell transcript captures commands and console output from the time it st
 chat_backups/2026-11-27_LEGEHAR_ROUTE_DOWNSTREAM_AUDIT_v01.md
 
 No changes were made to master. No network, route, TLS or controller files were modified.
+
+### P. v02 execution attempt and Git fetch failure — 27 November 2026
+
+The user supplied a PyCharm screenshot and Windows PowerShell output after the v02 downstream audit script was prepared.
+
+#### P.1 Git retrieval
+
+The local git fetch failed with: fatal: unable to access ... Recv failure: Connection was reset.
+This is evidence of a connection reset during this fetch attempt. It does not establish an authentication failure or repository corruption.
+The subsequent retrieval loop found three target continuity files already present and skipped them via Test-Path. No local files were overwritten, but because fetch failed, these files were not refreshed or verified against the latest remote branch.
+
+#### P.2 Transcript status
+
+The PowerShell helper successfully created 00_Project_Management/PowerShell_Transcripts/TrafficSignalResearch_20261127_192147.txt.
+However, Stop-Transcript was run before the v02 execution attempt. Therefore, this transcript did not capture the later missing-script error or compression error. Future transcripts must remain active through the entire execution and verification sequence.
+
+#### P.3 v02 execution status
+
+The user attempted to run audit_legehar_routes_downstream_v02.py from the Silence5 visual-editor folder. Python returned [Errno 2] No such file or directory.
+The PyCharm screenshot shows v01 and its output folder, but not v02. The assistant had supplied v02 as a separate downloadable file but omitted it from the Git retrieval block. This was an installation-instruction omission.
+The script did not execute. The v02 output directory was not created. The subsequent Compress-Archive failure is a direct consequence of the missing output directory, not a separate audit failure.
+No evidence indicates that network, route, configuration or v01 audit files were modified. v01 remains the latest available Legehar route/downstream audit evidence. No v02 results have been produced.
+
+#### P.4 Next action
+
+Download audit_legehar_routes_downstream_v02.py and place it alongside the exact Silence5 network and route files in Silence5_OSM_Rebuild/03_Traffic_Signals/Silence5_FT90_Visual_Editor_v01.
+Verify the script exists and recheck both input SHA-256 hashes before execution. Run v02, inspect all outputs, and compress the output folder only after successful creation. Preserve v01.
+The v02 script passed syntax compilation in the assistant environment but remains NOT RUN on the user's Windows model.
+
+The next research sequence remains: Legehar downstream audit v02 → St.Joseph TLS link 9–11 validation → dynamic movement queue and vehicle-ID reconciliation → Max Pressure observer acceptance. DQN and LLM remain blocked.
