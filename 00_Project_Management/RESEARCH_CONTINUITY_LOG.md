@@ -362,3 +362,22 @@ A GitHub branch comparison returned status `diverged`, with the continuity branc
 7. Complete the permissive-`g` and intergreen review before any signal-stage selection or controller implementation.
 
 The Max-Pressure observer remains a read-only research gate. DQN and LLM implementation remain blocked until movement-level observer validation and corridor coordination are complete.
+
+
+### M. Independent review of v0.2 queue semantics and acceptance logic — 27 November 2026
+
+A further source-level review compared the v0.2 implementation with Varaiya (2013) and SUMO's official TraCI definition of halting vehicles.
+
+- v0.2 uses vehicles with speed <0.1 m/s for both upstream and downstream terms. SUMO defines this as a halting-vehicle count. Varaiya's (x(l,m)) is a movement-specific point-queue state; the paper does not define it as a halting-only count. The current output is therefore a halting-queue proxy weight, not validated canonical Varaiya movement weight.
+- The script also reports total route-intent vehicles but does not use them in its movement weight. Total route-intent count is a candidate queue approximation, not automatically accepted; lane serviceability and lane-incompatible vehicles remain open.
+- Current dynamic reconciliation compares aggregate counts by incoming edge. It does not compare exact lane vehicle-ID sets against assigned movement IDs, so count equality alone cannot prove correct one-to-one movement assignment.
+- The final console success condition omits sampled unmatched study vehicle events, sampled unmatched network vehicle events and sampled terminal-study vehicle events. Inspect all these counters in `run_summary.json`; do not rely on the final RESULT line for acceptance.
+- The runtime TLS pre-check verifies active program presence and phase-state width but does not compare the full loaded phase sequence/durations against XML or record current phase/state at each sample.
+
+**Decision:** preserve v0.1 and v0.2 unchanged. v0.2 may be used diagnostically after exact local path/hash checks, but its movement weights are not accepted as canonical Max-Pressure evidence. A future v0.3 should expose parallel route-intent and halting queue definitions, separate lane-serviceable and lane-incompatible vehicles, add lane-level vehicle-ID reconciliation, tighten the runtime acceptance gate, and compare loaded TLS program details exactly.
+
+Supporting technical review: `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md`.
+
+References:
+- Varaiya, P. (2013). Max pressure control of a network of signalized intersections. *Transportation Research Part C: Emerging Technologies, 36*, 177–195. https://doi.org/10.1016/j.trc.2013.08.014
+- Eclipse SUMO. (n.d.). *Lane value retrieval*. https://sumo.dlr.de/docs/TraCI/Lane_Value_Retrieval.html
