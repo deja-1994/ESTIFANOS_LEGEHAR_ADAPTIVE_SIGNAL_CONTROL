@@ -96,15 +96,21 @@ Detailed evidence: `Silence5_OSM_Rebuild/05_MaxPressure_Observer/Silence5_Moveme
 
 The separate 188 s / 140 s timing and GEH workbook has 48 GEH rows (maximum 0.90), but lacks network/route identity and count/simulation provenance and does not match the Silence5 FT90 90 s cycle. Do not treat it as validation of Silence5 FT90.
 
+## Observer v0.2 update — 27 November 2026
+
+A v0.2 observer candidate is now stored alongside v0.1. It adds explicit seed support (default 42), contiguous TLS linkIndex checks, phase-state width checks, active-program validation and exact runtime lane-tuple comparison for each linkIndex. Python compilation, CLI help, and static-only execution passed. The expected link tuples were cross-checked against the user's recorded runtime listing (49/49 groups, zero mismatches). The full live TraCI run on Windows remains NOT RUN.
+
+Use v0.2 for the next Silence5 dynamic observer run only if Silence5 is confirmed as the active study model. Preserve v0.1 unchanged.
+
 ## Next action
 
 1. Confirm whether Silence4 or Silence5 is the active study network.
 2. Verify the exact network, route and configuration paths and SHA-256 hashes.
-3. For the selected Silence5 candidate, resolve the missing explicit experiment horizon and run a multi-step SUMO 1.27.1 smoke test; do not infer 5,400 s from launcher text.
-4. Verify St.Joseph phase 7 against the loaded TLS mapping and junction conflict matrix without changing signal logic.
-5. Validate route intentions, lane-level movements, downstream/terminal links and live queue reconciliation.
-6. Continue the read-only movement-level Max Pressure observer.
+3. If Silence5 is selected, run the prepared v0.2 observer on Windows SUMO 1.27.1 with `--seed 42`; preserve all outputs and console logs.
+4. Review live TLS link identity checks, route assignment, lane compatibility, queue reconciliation, terminal/unmatched events, teleports, departures, arrivals and remaining vehicles.
+5. Resolve the St.Joseph phase-7 protected-green foe conflict through a separate operational signal/clearance review; do not edit signal logic from a static flag alone.
+6. If Silence4 is selected, inspect its current network, route and configuration and rerun the Legehar movement audit against that exact snapshot. Do not transfer Silence5 mappings.
 
-GitHub branch note (27 November 2026): continuity work remains on `research-continuity/2026-11-26`. The default branch has a separate `f2f769e` update; the branches diverged from `f188507`. The master-side update includes a 91-path cleanup. Do not merge/rebase automatically; review before reconciliation.
+GitHub branch note: continuity work remains on `research-continuity/2026-11-26`. The default branch has a separate `f2f769e` update; the branches diverged from `f188507` and must not be merged/rebased automatically.
 
 Research principle: **Validated models → Reliable comparisons → Credible results → Practical contribution.**
