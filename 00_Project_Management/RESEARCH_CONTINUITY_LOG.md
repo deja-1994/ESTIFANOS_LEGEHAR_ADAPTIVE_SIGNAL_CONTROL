@@ -239,3 +239,57 @@ The project-level working-model instruction identifies Silence4, while the 26 No
 6. Continue the route-intention, movement assignment, downstream/terminal-link and live-queue reconciliation needed for the read-only movement-level Max Pressure observer.
 
 The Max Pressure observer and corridor-coordination gates remain prerequisites for DQN and LLM work.
+
+
+### E. Independent static-only run of Silence5 observer v0.1 — 27 November 2026
+
+The user-uploaded observer script and README were preserved on this continuity branch under:
+
+`Silence5_OSM_Rebuild/05_MaxPressure_Observer/Silence5_MovementLevel_Observer_v01/`
+
+The script was syntax-compiled and executed in `--static-only` mode using temporary copies of the exact Silence5 network, route and configuration files. Original uploads were not modified.
+
+Static result:
+- 8,506 route vehicles; 81 distinct route sequences.
+- 60 external edges; 95 external edge-to-edge movement groups across the network.
+- Study movement groups: Legehar 15, St.Joseph 11, St.Stephen 11.
+- Study queue groups: Legehar 15, St.Joseph 11, St.Stephen 15.
+- 35,819 route-transition occurrences; 35,819 mapped; zero unmatched.
+- 8,506 route-terminal occurrences.
+- 37 study movement-mapping rows, 41 movement-queue rows and 41 downstream-movement rows.
+- Route-turn proportions plus terminal shares sum to 1.0 for every source edge with route departures; zero consistency failures.
+- No route-final edge terminates on an edge whose downstream node is one of the three study TLS junctions.
+- One protected-green conflict record.
+
+The exact input hashes are unchanged from Sections 3–4. The independent static report is stored at:
+`Silence5_OSM_Rebuild/05_MaxPressure_Observer/Silence5_MovementLevel_Observer_v01/STATIC_AUDIT_REPORT_2026-11-27.md`.
+
+**Interpretation:** static mapping partial pass only. No SUMO process was started in this static-only execution. The full TraCI observer run, dynamic movement queues and queue reconciliation remain NOT RUN.
+
+### F. More precise St.Joseph phase-7 finding
+
+The observer's static phase-conflict report groups parallel TLS links by junction request index:
+- St.Joseph phase 7, 6 s, state `rrrrrrrGGrrrrrGG`.
+- Request index 9: TLS links 7 and 8; Gotera-Incoming lanes 1 and 2 → Legehar-Outgoing lanes 2 and 3.
+- Request index 17: TLS links 14 and 15; Ghion-Incoming lanes 1 and 2 → St.Joseph-Outgoing lanes 2 and 3.
+- Both request directions are marked as foes in the network request matrix.
+
+This remains an unresolved static protected-green conflict flag. It is not evidence of an observed collision or unsafe runtime event. No signal change has been made.
+
+### G. Uploaded 188 s / 140 s timing and GEH workbook — separate candidate
+
+The uploaded `Fixed_Time_Signal_Timings_and_GEH_Validation.xlsx` contains:
+- Signal timing totals of 188 s for the original plan and 140 s for the optimized plan at Saint Estifanos, Saint Joseph and Legehar.
+- 48 movement-level GEH rows. Recalculation of the standard GEH statistic matched the stored values to rounding; maximum stored GEH was 0.90 and all 48 rows were below 5.
+
+However, the workbook does not identify the exact network/route SHA-256, count date/window, simulation run provenance, or whether the simulated volumes were independently produced from a separate calibrated model. Its 188 s / 140 s plans do not match the Silence5 FT90 network's 90 s cycle. Treat it as a separate timing/validation candidate until its model snapshot and data provenance are established. Do not use it as evidence that Silence5 FT90 is calibrated or validated.
+
+### H. Current observer code-review limitations
+
+Silence5 observer v0.1 is preserved unchanged. Before accepting its dynamic output:
+1. Add an explicit seed argument and record the seed.
+2. Add the 49/49 exact runtime controlled-link lane-tuple comparison to the script's own runtime pre-check. The 26 November runtime output was independently compared with the exact network XML and all 49 groups matched, but v0.1 itself currently checks only counts and phase-state widths.
+3. Treat the current phase-conflict checker as a protected-`G` review only; it is not a complete permissive-`g` or intergreen safety audit.
+4. Run the full TraCI observer on Windows SUMO 1.27.1 and inspect live queue reconciliation, unmatched events, lane compatibility, teleports, arrivals, departures and remaining vehicles.
+
+The active study model is still not confirmed: project-level instructions identify Silence4, while the current uploaded observer and runtime evidence are Silence5. Confirm the active model before applying any mappings or starting a full observer run.
