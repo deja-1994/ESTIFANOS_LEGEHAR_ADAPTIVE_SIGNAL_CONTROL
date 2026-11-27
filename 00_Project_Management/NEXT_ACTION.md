@@ -2,7 +2,7 @@
 
 ## Immediate task
 
-Confirm the active study network (Silence4 or Silence5). Then complete the next validation step for that exact network/route/configuration set. Do not reuse mappings across versions.
+The 26 November migration record places Silence5 FT90 under `EL_Research\\03_Fixed_Time_Baseline` and archives the older Silence4 material. Treat the migrated Silence5 pair as the current working candidate, subject to a fresh local SHA-256 check. Do not reuse Silence4 mappings or use the separate reorganized Silence5 copy whose hashes differ.
 
 ## Latest Silence5 observer evidence
 
@@ -24,10 +24,10 @@ This is a **static mapping partial pass**, not a validated dynamic observer. The
 
 ## Sequence
 
-1. Confirm active model: Silence4 or Silence5. Identify exact local network, route and SUMO config paths.
+1. Verify the migrated Silence5 model at `C:\\Users\\Administrator\\PyCharmMiscProject\\EL_Research\\03_Fixed_Time_Baseline\\Silence5_FT90_Visual_Editor_v01`. Confirm full network and route hashes match the expected values below. Do not use `EL_Research\\Silence5_OSM_Rebuild\\03_Traffic_Signals\\Silence5_FT90_Visual_Editor_v01`, whose recorded hashes differ.
 2. Compute SHA-256 for the selected network, route and config before using any mappings.
-3. If Silence5 is selected, use the prepared v0.2 observer (preserve v0.1) with explicit seed support and an internal runtime comparison of every TLS linkIndex's incoming/outgoing/via lane tuple against `traci.trafficlight.getControlledLinks`. The v0.2 static-only run passed; live TraCI checks remain unexecuted.
-4. Run the full read-only TraCI observer on Windows 11 with SUMO 1.27.1:
+3. Use the prepared v0.2 observer (preserve v0.1) with explicit seed support and an internal runtime comparison of every TLS linkIndex's incoming/outgoing/via lane tuple against `traci.trafficlight.getControlledLinks`. The v0.2 static-only run passed; live TraCI checks remain unexecuted. Verify that the v0.2 script is actually present in the active checkout; the migration rules shown in the supplied terminal record did not explicitly copy the Silence5 observer folder.
+4. Set the model, SUMO and output paths explicitly, then run the full read-only TraCI observer on Windows 11 with SUMO 1.27.1:
 
    ```powershell
    $script = Join-Path $PWD "Silence5_OSM_Rebuild\05_MaxPressure_Observer\Silence5_MovementLevel_Observer_v02\Silence5_MovementLevel_MP_Observer_v02.py"
@@ -35,7 +35,7 @@ This is a **static mapping partial pass**, not a validated dynamic observer. The
    ```
 
    The script uses 1-second simulation steps, 5-second observation sampling and a 7,200-second ceiling. Preserve all output files and the console log.
-5. Review edge queue reconciliation, route-assigned/unassigned vehicles, lane compatibility, duplicate assignment errors, terminal-link events, unmatched transitions, teleports, departures, arrivals and remaining vehicles. Do not accept the observer until all discrepancies are explained.
+5. Review edge queue reconciliation, route-assigned/unassigned vehicles, lane compatibility, duplicate assignment errors, terminal-link events, unmatched transitions, teleports, departures, arrivals and remaining vehicles. Specifically inspect `lane_incompatible_halting_vehicles`: v0.2 currently includes these vehicles in upstream and downstream halting queues and therefore in the movement weight. Treat weights as provisional until route-intent and lane-serviceable queues are distinguished and justified. Do not accept the observer until all discrepancies are explained.
 6. Recheck St.Joseph phase 7 against the loaded TLS mapping, junction foe matrix and clearance sequence. Do not edit signal logic during the audit.
 7. If Silence4 is selected instead, inspect its current network, route and config files and rerun the Legehar connection/movement audit against that exact snapshot. Do not apply Silence5 mappings to Silence4.
 8. Only after observer acceptance, proceed to corridor-level coordinated Max Pressure.
@@ -47,7 +47,7 @@ The uploaded workbook `Fixed_Time_Signal_Timings_and_GEH_Validation.xlsx` contai
 ## Repository handling
 
 - Continue documentation and candidate code work on `research-continuity/2026-11-26`.
-- Do not merge or rebase automatically against master. The branches have diverged from `f188507`; the master-side `f2f769e` update includes a 91-path cleanup. Review before reconciliation.
+- Do not merge or rebase automatically against master. The latest GitHub comparison reports the continuity branch as diverged, 26 commits ahead and 1 behind master, from common ancestor `f188507`. The master-side `f2f769e` update includes a 91-path cleanup. Review before reconciliation. The local `research/reorganized-2026-11-26` branch shown in the supplied terminal record was not found in remote branch search.
 - Do not force-push or overwrite user working files.
 - Preserve original network, route, config and result files.
 
@@ -58,3 +58,8 @@ The uploaded workbook `Fixed_Time_Signal_Timings_and_GEH_Validation.xlsx` contai
 - Do not claim a full simulation passed from the startup-time TLS audit or static-only observer run.
 - Do not change St.Joseph phase 7 based only on a static conflict flag.
 - Do not implement DQN or LLM before the movement-level Max Pressure observer and corridor coordination gates pass.
+
+
+## v0.2 technical review
+
+Read `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md` before interpreting the v0.2 output. It records the lane-compatibility issue, model-path mismatch, output-root mismatch and runtime-precheck limitations. Current decision: **static mapping PASS; dynamic observer NOT RUN; movement queue semantics OPEN.**
