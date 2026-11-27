@@ -26,8 +26,15 @@ This is a **static mapping partial pass**, not a validated dynamic observer. The
 
 1. Confirm active model: Silence4 or Silence5. Identify exact local network, route and SUMO config paths.
 2. Compute SHA-256 for the selected network, route and config before using any mappings.
-3. If Silence5 is selected, prepare a new versioned observer script (preserve v0.1) with an explicit seed argument and an internal runtime comparison of every TLS linkIndex's incoming/outgoing/via lane tuple against `traci.trafficlight.getControlledLinks`.
-4. Run the full read-only TraCI observer on Windows 11 with SUMO 1.27.1, using an explicit seed (initial validation seed 42), 1-second simulation steps, 5-second observation sampling and the 7,200-second ceiling. Preserve all output files.
+3. If Silence5 is selected, use the prepared v0.2 observer (preserve v0.1) with explicit seed support and an internal runtime comparison of every TLS linkIndex's incoming/outgoing/via lane tuple against `traci.trafficlight.getControlledLinks`. The v0.2 static-only run passed; live TraCI checks remain unexecuted.
+4. Run the full read-only TraCI observer on Windows 11 with SUMO 1.27.1:
+
+   ```powershell
+   $script = Join-Path $PWD "Silence5_OSM_Rebuild\\05_MaxPressure_Observer\\Silence5_MovementLevel_Observer_v02\\Silence5_MovementLevel_MP_Observer_v02.py"
+   & ".\\.venv\\Scripts\\python.exe" $script --seed 42
+   ```
+
+   The script uses 1-second simulation steps, 5-second observation sampling and a 7,200-second ceiling. Preserve all output files and the console log.
 5. Review edge queue reconciliation, route-assigned/unassigned vehicles, lane compatibility, duplicate assignment errors, terminal-link events, unmatched transitions, teleports, departures, arrivals and remaining vehicles. Do not accept the observer until all discrepancies are explained.
 6. Recheck St.Joseph phase 7 against the loaded TLS mapping, junction foe matrix and clearance sequence. Do not edit signal logic during the audit.
 7. If Silence4 is selected instead, inspect its current network, route and config files and rerun the Legehar connection/movement audit against that exact snapshot. Do not apply Silence5 mappings to Silence4.
