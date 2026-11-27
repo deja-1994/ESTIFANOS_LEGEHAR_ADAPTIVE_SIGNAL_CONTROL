@@ -1,7 +1,7 @@
 # Master Research State
 
 **Project:** Transition from Fixed-Time to Adaptive Traffic Signal Control: A Coordination Framework for the Estifanos–Legehar Corridor, Addis Ababa, Ethiopia.  
-**Last verified:** 26 November 2026 (UTC+08:00).  
+**Last documentation update:** 27 November 2026 (UTC+08:00).    
 **Repository:** https://github.com/deja-1994/ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL  
 **Default branch:** master  
 **Continuity branch:** research-continuity/2026-11-26
@@ -68,6 +68,19 @@ The uploaded `Silence5_FT90_Visual.sumocfg` references network and route files b
 ## Initialization pilot
 
 InitV2 uses warm-up durations 0, 15, 30 and 45 minutes, seeds 42–45, 60-minute measurement and 30-minute clearance. Synthetic warm-up trips are assumptions, not field observations. Earlier review reported no teleports in W15/W30 across four seeds, and one teleport-affected run each for W0/W45. This is pilot evidence, not proof of equivalence or final baseline acceptance.
+
+## Runtime TLS startup audit — 26 November 2026
+
+A user-supplied Windows PowerShell record documents a SUMO 1.27.1 / TraCI startup-time audit for the Silence5 visual-editor network and route pair (hashes listed above):
+- Runtime TLS IDs: Legehar, St.Joseph, St.Stephen.
+- Controlled-link groups: 16, 16 and 17 respectively; all matched the expected counts.
+- Each TLS returned 10 phases and a 90-second cycle.
+- Phase-state string lengths matched controlled-link group counts.
+- Script result: `PASSED: Runtime TLS mapping matches expected counts.`
+
+Scope is limited to startup-time TLS object queries with `--end 1`; it is not a full multi-step simulation, performance validation, route-intention audit, queue reconciliation, or safety/conflict validation. This result applies to Silence5 only.
+
+**Active model ambiguity:** project-level instructions identify Silence4 as the working model, while this branch contains a Silence5 diagnostic candidate and its startup-time audit. Confirm the active model and verify its local network/route/config hashes before further analysis. Never transfer mappings between the two.
 
 ## Max Pressure observer requirements
 
