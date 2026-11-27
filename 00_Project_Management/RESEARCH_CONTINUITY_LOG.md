@@ -195,3 +195,47 @@ At the start of a new ChatGPT conversation, ask it to read this file and the lat
 ---
 
 **Research principle:** Validated models → Reliable comparisons → Credible results → Practical contribution.
+
+
+## Addendum — 27 November 2026
+
+### A. Silence5 runtime TLS startup audit
+
+A later user-supplied Windows PowerShell record (26 November 2026, after the static-audit checkpoint) documents a SUMO 1.27.1 / TraCI startup-time audit against the exact Silence5 visual-editor pair:
+
+- Network: `Silence5_FT90_working.net.xml`
+- Network SHA-256: `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f`
+- Routes: `Silence5_8506_working.rou.xml`
+- Route SHA-256: `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba`
+- SUMO started through TraCI using the visual-editor config and `--end 1`.
+- Runtime TLS IDs returned: `Legehar`, `St.Joseph`, `St.Stephen`.
+- Controlled-link groups returned: Legehar 16, St.Joseph 16, St.Stephen 17; all matched the expected counts.
+- All three TLS programs returned 10 phases and 90-second cycles.
+- The audit checked phase-state string length against controlled-link group count and ended with: `PASSED: Runtime TLS mapping matches expected counts.`
+
+**Status interpretation:** PASS for SUMO startup/TraCI access and the tested controlled-link-count / phase-state-length assertions on this exact Silence5 network-route pair. This is not a full simulation validation. The captured script starts SUMO with `--end 1` and queries TLS objects; it does not demonstrate a multi-step traffic run, vehicle departures/arrivals, route connectivity, movement intention, queue reconciliation, phase-conflict safety, or the intended 5,400-second horizon.
+
+The St.Joseph phase-7 finding remains OPEN. The runtime listing shows the phase and link mapping, but the script does not evaluate the junction foe matrix or establish whether the apparent protected-green overlap is operationally conflicting. No signal edit is authorised by this result.
+
+This runtime audit is for Silence5 only. It must not be transferred to Silence4.
+
+### B. Repository branch state
+
+A current GitHub check found `f2f769e580462af7a28eeb18a6cb5f18d374747c` (`all`, 26 November 2026) as the latest repository commit. The default branch reflects this commit's changes, including deletion of 91 tracked paths and modifications to the `Silence` model/output files. A previously supplied local Git status showed this commit as one commit ahead of `origin/master`; the later GitHub state now exposes it as the latest repository commit.
+
+The continuity branch contains the Silence5 checkpoint and this continuity log. Comparing master `f2f769e580462af7a28eeb18a6cb5f18d374747c` with continuity head `d6031b88b38c51d5956007f42bbd49afa51919eb` showed divergence from common ancestor `f1885072c74560f8eee28ebf953bb03a708b110c`: at the time of comparison, the continuity branch was two commits ahead and one behind master. Do not merge, rebase, force-push, or cherry-pick automatically. Review the 91-path cleanup and decide which local working files must be retained before reconciling branches.
+
+### C. Active model remains to be confirmed
+
+The project-level working-model instruction identifies Silence4, while the 26 November continuity package and runtime TLS startup audit identify a Silence5 diagnostic candidate. Both are present in the broader local project context. They are not interchangeable. Before any new audit, observer execution, or file modification, identify the active network by its local path and SHA-256 and select the matching route/configuration pair.
+
+### D. Updated next action
+
+1. Confirm whether the active study model is Silence4 or Silence5.
+2. For the selected exact model, inspect the current network, route and configuration files and compute their hashes.
+3. If Silence5 is selected, resolve the missing explicit simulation horizon in `Silence5_FT90_Visual.sumocfg`; preserve the original and create a versioned run configuration.
+4. Run a multi-step SUMO 1.27.1 smoke test with explicit begin/end/step/seed and outputs; record warnings, teleports, collisions, departures, arrivals and unfinished vehicles.
+5. Recheck St.Joseph phase 7 against the loaded TLS links and junction conflict matrix without changing signal logic.
+6. Continue the route-intention, movement assignment, downstream/terminal-link and live-queue reconciliation needed for the read-only movement-level Max Pressure observer.
+
+The Max Pressure observer and corridor-coordination gates remain prerequisites for DQN and LLM work.
