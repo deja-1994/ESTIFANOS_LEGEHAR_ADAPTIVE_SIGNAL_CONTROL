@@ -40,9 +40,9 @@ The user-supplied TraCI output reports:
 
 ## Signal compatibility
 
-OPEN: St.Joseph phase index 7, 6 s, state `rrrrrrrGGrrrrrGG`, has an unresolved protected-green conflict between:
-- TLS link 7: Gotera-Incoming lane 1 → Legehar-Outgoing lane 2.
-- TLS link 14: Ghion-Incoming lane 1 → St.Joseph-Outgoing lane 2.
+OPEN: St.Joseph phase index 7, 6 s, state `rrrrrrrGGrrrrrGG`, has an unresolved protected-green foe conflict between junction request groups 9 and 17:
+- Request group 9: TLS links 7 and 8; Gotera-Incoming lanes 1 and 2 → Legehar-Outgoing lanes 2 and 3.
+- Request group 17: TLS links 14 and 15; Ghion-Incoming lanes 1 and 2 → St.Joseph-Outgoing lanes 2 and 3.
 
 No correction has been applied. Yellow-green foe overlaps are clearance-review flags, not proof of unsafe runtime behaviour.
 
@@ -60,6 +60,30 @@ InitV2 reconciled demand is a separate candidate; previous comparison reported 9
 ## Initialization pilot
 
 InitV2 design: warm-up 0/15/30/45 min, seeds 42–45, 60-min measurement and 30-min clearance. Synthetic warm-up traffic is assumed, not observed. Earlier review reported no teleports for W15/W30 across four runs and one teleport-affected run each for W0/W45. Pilot only; not proof of equivalence or final baseline acceptance.
+
+## Movement-level observer static validation — 27 November 2026
+
+**Status: PARTIAL PASS.** The uploaded Silence5 observer v0.1 was independently syntax-compiled and executed in `--static-only` mode against the exact network/route pair below. No SUMO runtime was started by this static-only execution.
+
+- Network SHA-256: `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f`.
+- Route SHA-256: `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba`.
+- Route vehicles: 8,506; distinct route sequences: 81.
+- External network edges: 60; external edge-to-edge movement groups: 95.
+- Study movement groups: Legehar 15, St.Joseph 11, St.Stephen 11.
+- Study queue groups: Legehar 15, St.Joseph 11, St.Stephen 15.
+- Route transition occurrences: 35,819; mapped: 35,819; unmatched: 0.
+- Route terminal occurrences: 8,506.
+- Protected-green conflict records: 1.
+
+Route turning proportions plus route-terminal shares sum to 1.0 for every source edge with route departures; zero consistency failures were found. No route-final edge terminates at a study TLS approach.
+
+The 26 November user-supplied runtime TLS listing was also cross-checked against the exact network XML: all 49 controlled-link groups (16 Legehar, 16 St.Joseph, 17 St.Stephen) matched their incoming-lane, outgoing-lane and `via` tuples; zero identity mismatches.
+
+**Not yet validated:** full TraCI observer run, dynamic movement queues, lane/edge queue reconciliation, terminal/unmatched runtime events, teleports/arrivals/departures, and repeatability across explicit seeds. The v0.1 code currently has no explicit seed argument and its own runtime pre-check compares link counts and phase-state widths rather than performing the full lane-tuple identity comparison. Its phase conflict report checks protected `G` indications, not the complete permissive-`g` and intergreen safety sequence.
+
+The route-derived turning proportions are from the assigned simulation route file, not field-observed turning proportions. Saturation flows remain NOT CALIBRATED; no saturation-flow-weighted phase pressure is computed. The script is an observer candidate, not a controller.
+
+See `Silence5_OSM_Rebuild/05_MaxPressure_Observer/Silence5_MovementLevel_Observer_v01/STATIC_AUDIT_REPORT_2026-11-27.md`.
 
 ## Controller readiness
 
