@@ -167,3 +167,40 @@ with the expected network and route hashes. A separate copy under `EL_Research\S
 The v0.2 script defaults `MODEL_DIR` to the original source project path and defaults `OUTPUT_ROOT` to a v0.1 folder. Set `EL_MODEL_DIR` and `EL_OBSERVER_OUTPUT_ROOT` explicitly for the migrated workspace. Verify the v0.2 script exists in the active checkout before execution.
 
 See `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md` for the full review and controlled run instructions.
+
+
+## Local PowerShell preflight — 27 November 2026
+
+The user supplied the output of the attempted migrated-workspace preflight:
+
+| Item | Observed result | Interpretation |
+|---|---|---|
+| Silence5 network SHA-256 | `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f` | MATCH to registered network candidate |
+| Visual-editor route SHA-256 | `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba` | MATCH to registered route candidate |
+| Local SUMO config SHA-256 | `d991f62bec8049493593d83b18c54168ac6acce6e7498f8105fbe6036a06aad9` | MISMATCH to registered config hash `333c952bb697b558e9e5bb50cf5888d2f03c938cab70c00af4d65b3d78263fb`; inspect local config content before use |
+| v0.2 observer script at expected repository path | NOT FOUND | Python returned `can't open file`; observer was not executed |
+| Python | 3.14.0 detected | Version detected; TraCI compatibility for this environment not yet demonstrated |
+| SUMO | 1.27.1 detected | Version detected |
+
+The user continued entering commands after the preflight threw an error. Therefore the later printed text `Preflight checks passed` is not a valid preflight result. The static-only observer did not run. No new dynamic or static observer result was produced by this terminal session.
+
+### Fixed-time baseline status
+
+**E1 remains PARTIAL / NOT ACCEPTED AS VALIDATED.**
+
+The current Silence5 FT90 XML contains three static TLS programs (Legehar, St.Joseph, St.Stephen), each with ten phases, 90-second cycle and offset 0. This establishes the configured program structure only. It does not establish timing calibration, runtime performance, corridor progression, or a safe and legal phase plan.
+
+Open items include:
+- local SUMO config differs from the registered configuration and its content/effective settings have not been inspected;
+- no full, reproducible multi-step E1 baseline performance run has been accepted;
+- the St.Joseph phase-7 protected-green foe conflict remains unresolved;
+- corridor offsets/progression have not been calibrated or evaluated;
+- route coverage and demand provenance still need to be tied to the selected baseline run.
+
+The separate 188 s / 140 s timing and GEH workbook is not validation of the Silence5 FT90 model: it lacks a verified network/route identity and adequate count/simulation provenance, and its cycles differ from 90 seconds.
+
+### Corridor-level interpretation
+
+The network is a **three-intersection corridor study network** because it contains all three study TLSs in one SUMO model. It is not yet a validated **coordinated fixed-time corridor plan**. All three offsets are zero; equal cycle lengths and common zero offsets alone do not demonstrate progression or bandwidth optimisation. The current candidate should be described as a three-intersection fixed-time network with zero offsets until corridor progression is analysed.
+
+Do not advance to adaptive-controller comparisons or accept E1 until the selected config/demand, effective simulation horizon, phase compatibility, runtime behaviour and baseline performance outputs are verified.
