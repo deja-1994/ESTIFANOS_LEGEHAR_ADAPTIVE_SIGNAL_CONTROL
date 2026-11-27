@@ -405,3 +405,79 @@ The current Silence5 FT90 network contains the three study TLS programs (Legehar
 The 188 s / 140 s timing and GEH workbook remains a separate candidate because its network/route identity and field/simulation provenance are not established and its cycle lengths differ from the FT90 network.
 
 Next work must prioritise inspection of the local config, confirmation of the demand source, explicit run horizon and measurement windows, signal conflict/clearance review, and a reproducible full E1 run. Do not proceed to adaptive-controller comparison until E1 acceptance criteria are met.
+
+
+### O. Legehar route coverage and downstream-link audit — 27 November 2026
+
+The user executed the read-only audit_legehar_routes_downstream_v01.py in Windows PowerShell against the exact Silence5 FT90 pair in Silence5_OSM_Rebuild/03_Traffic_Signals/Silence5_FT90_Visual_Editor_v01.
+
+Input identity:
+- Network: Silence5_FT90_working.net.xml; SHA-256 b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f.
+- Routes: Silence5_8506_working.rou.xml; SHA-256 45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba.
+
+Both hashes matched the script's expected values. The script reported that source files were not modified.
+
+#### O.1 Static route and movement audit
+
+- 4 incoming edges and 4 outgoing edges at Legehar.
+- 23 lane-level connections: 16 controlled and 7 uncontrolled.
+- 8,506 vehicle route elements; 0 unresolved vehicle routes.
+- 15 edge-to-edge movement groups; all 15 have route demand.
+- 0 unmapped route movement pairs.
+- Sum of route_vehicle_count across movement groups: 4,174. This is a movement-group sum, not yet a proven globally unique count of vehicles passing Legehar. Cross-group ID uniqueness and repeated intersection traversals remain OPEN.
+
+Route-derived approach assignment totals and shares:
+- Bherawi: 1,299 (31.12%).
+- Cherkos: 749 (17.94%).
+- Mexico: 1,260 (30.19%).
+- Stadium: 866 (20.75%).
+
+Within-approach route-derived movement proportions (SUMO connection dir classifications):
+- Bherawi: straight 25.33%, left 55.43%, right 17.40%, U-turn 1.85%.
+- Cherkos: straight 71.03%, left 22.16%, right 4.27%, U-turn 2.54%.
+- Mexico: straight 75.63%, left 16.19%, right 5.48%, U-turn 2.70%.
+- Stadium: straight 51.27%, left 42.61%, right 0.00%, U-turn 6.12%.
+
+These are simulated route-derived proportions, not field-observed turning proportions. SUMO dir labels do not establish the physical or legal permissibility of a turn in the real intersection.
+
+#### O.2 Full downstream connection findings from network XML
+
+The v01 downstream CSV was checked against the exact network XML. Its one-level look-ahead is insufficient for corridor analysis.
+
+- Bherawi-Outgoing has three lane connections to E11. E11 has three lanes of 142.83 m and no further external-edge connection in this network.
+- Cherkos-Outgoing has three lanes of 113.62 m and no outgoing external-edge connection represented.
+- Mexico-Outgoing has three lanes of 273.97 m and no outgoing external-edge connection represented.
+- Stadium-Outgoing has three lanes of 94.77 m. It connects straight to 1176305611#0 on all three lanes and has a left branch from lane 2 to E12 lane 1.
+- 1176305611#0 has three lanes of 84.89 m. It connects straight to Legehar-Incoming on lanes 0, 1 and 2 and has a left branch to -163598660#1.
+- Legehar-Incoming has three lanes of 400.33 m. Its straight connections to St.Joseph-Outgoing lanes 0, 1 and 2 are controlled by TLS St.Joseph, link indices 9, 10 and 11 respectively.
+- E12 has two lanes of 255.05 m and no further external-edge connection represented.
+
+The main straight continuation from Legehar's Stadium-Outgoing approach reaches the next controlled junction, St.Joseph, through:
+Stadium-Outgoing → 1176305611#0 → Legehar-Incoming → St.Joseph-Outgoing.
+
+This is direct network-XML evidence of a movement-specific Legehar-to-St.Joseph corridor connection.
+
+The blank downstream_TLS field for 1176305611#0 in the v01 CSV is a limitation of the one-level look-ahead. It is not evidence that no downstream signal exists. The v01 route_destination_vehicles field counts routes by global final route edge and is not conditioned on the specific Legehar outgoing path; do not use it as a Legehar-specific flow count. Repeated Bherawi and Stadium rows are lane-level records, not distinct road links.
+
+"Terminal" here means terminal in the current network representation only; it does not prove physical termination in the real world. Downstream queue/storage treatment must be explicitly validated and must not be set to zero solely because an edge has no continuation in the current network.
+
+#### O.3 Status and next action
+
+PASS: exact input hash checks; Legehar approach identification; 23 lane-level connections; 16 controlled and 7 uncontrolled connections; 15/15 movement groups with route demand; zero unresolved vehicle routes; zero unmapped Legehar route pairs.
+
+OPEN: global unique vehicle IDs across movement groups; repeated Legehar traversals; route-conditioned downstream path counts; full downstream graph trace to next TLS or terminal network boundary; St.Joseph phase validation for links 9–11; dynamic queue observation and vehicle-ID reconciliation; terminal-link queue/storage treatment; real-world validation of uncontrolled right turns and U-turns.
+
+Next task: prepare a versioned read-only downstream and route audit v02. It must trace lane-level paths to the first downstream TLS, terminal network edge, loop or depth limit; identify St.Joseph links 9–11; calculate route-conditioned path counts; distinguish globally unique vehicles from movement-transition occurrences; and preserve v01 unchanged. Then validate St.Joseph links 9–11 against its phase program before continuing the passive movement-level Max Pressure observer.
+
+No controller was developed or run. DQN and LLM remain blocked pending observer validation and corridor coordination.
+
+Supporting conversation checkpoint: chat_backups/2026-11-27_LEGEHAR_ROUTE_DOWNSTREAM_AUDIT_v01.md.
+
+#### O.4 Windows PowerShell session preservation
+
+The user requested that research continuity and Windows PowerShell sessions be preserved. A PowerShell transcript captures terminal commands and output only from the time Start-Transcript is invoked; it does not capture the ChatGPT conversation or recover prior terminal commands.
+
+Recommended session transcript directory:
+00_Project_Management/PowerShell_Transcripts
+
+Use a timestamped, no-overwrite transcript file and call Stop-Transcript at session end. Keep the ChatGPT continuity checkpoint, PowerShell transcript, scripts, inputs, and audit CSVs as separate evidence artifacts.
