@@ -114,7 +114,8 @@ Get-FileHash (Join-Path $env:EL_MODEL_DIR "Silence5_FT90_working.net.xml") -Algo
 Get-FileHash (Join-Path $env:EL_MODEL_DIR "Silence5_8506_working.rou.xml") -Algorithm SHA256
 
 # Run only after the script path and hashes are confirmed.
-& ".\.venv\Scripts\python.exe" $script --seed 42
+$python = "C:\Users\Administrator\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\.venv\Scripts\python.exe"
+& $python $script --seed 42
 ```
 
 If the script or virtual environment is not present in the migrated workspace, stop and resolve the file location first. Do not run against the `9D671F...` / `9A9EC2...` reorganized branch copy.
