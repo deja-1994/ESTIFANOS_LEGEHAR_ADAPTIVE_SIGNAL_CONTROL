@@ -80,7 +80,7 @@ A user-supplied Windows PowerShell record documents a SUMO 1.27.1 / TraCI startu
 
 Scope is limited to startup-time TLS object queries with `--end 1`; it is not a full multi-step simulation, performance validation, route-intention audit, queue reconciliation, or safety/conflict validation. This result applies to Silence5 only.
 
-**Current working candidate after local reorganisation:** the 26 November migration record moves legacy Silence4 material under `archive\\Silence4` and places the Silence5 FT90 visual-editor model under `03_Fixed_Time_Baseline`. Treat Silence5 as the current working candidate, subject to a fresh local network/route/config hash check. Do not apply Silence5 mappings to archived Silence4.
+**Current working candidate after local reorganisation:** the 26 November migration record moves legacy Silence4 material under `archive\Silence4` and places the Silence5 FT90 visual-editor model under `03_Fixed_Time_Baseline`. Treat Silence5 as the current working candidate, subject to a fresh local network/route/config hash check. Do not apply Silence5 mappings to archived Silence4.
 
 ## Max Pressure observer requirements
 
@@ -100,7 +100,7 @@ The separate 188 s / 140 s timing and GEH workbook has 48 GEH rows (maximum 0.90
 
 A v0.2 observer candidate is now stored alongside v0.1. It adds explicit seed support (default 42), contiguous TLS linkIndex checks, phase-state width checks, active-program validation and exact runtime lane-tuple comparison for each linkIndex. Python compilation, CLI help, and static-only execution passed. The expected link tuples were cross-checked against the user's recorded runtime listing (49/49 groups, zero mismatches). The full live TraCI run on Windows remains NOT RUN.
 
-Use v0.2 for the next Silence5 dynamic observer run against the migrated fixed-time copy at `EL_Research\\03_Fixed_Time_Baseline\\Silence5_FT90_Visual_Editor_v01`, after verifying the full network and route hashes. Preserve v0.1 unchanged. The separate reorganized copy under `EL_Research\\Silence5_OSM_Rebuild\\03_Traffic_Signals` has different hashes and must not be used with v0.2.
+Use v0.2 for the next Silence5 dynamic observer run against the migrated fixed-time copy at `EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01`, after verifying the full network and route hashes. Preserve v0.1 unchanged. The separate reorganized copy under `EL_Research\Silence5_OSM_Rebuild\03_Traffic_Signals` has different hashes and must not be used with v0.2.
 
 ## Next action
 
