@@ -88,6 +88,13 @@ Immediate priority: build a read-only movement-level observer grounded in Varaiy
 
 ## Next action
 
-Resolve the FT90 simulation horizon/configuration discrepancy. Then run a controlled SUMO 1.27.1 runtime smoke test on the exact current network and explicitly selected route candidate. Verify St.Joseph phase 7 in the loaded model without changing it. Then validate route-based lane-level movements and the read-only Max Pressure observer.
+1. Confirm whether Silence4 or Silence5 is the active study network.
+2. Verify the exact network, route and configuration paths and SHA-256 hashes.
+3. For the selected Silence5 candidate, resolve the missing explicit experiment horizon and run a multi-step SUMO 1.27.1 smoke test; do not infer 5,400 s from launcher text.
+4. Verify St.Joseph phase 7 against the loaded TLS mapping and junction conflict matrix without changing signal logic.
+5. Validate route intentions, lane-level movements, downstream/terminal links and live queue reconciliation.
+6. Continue the read-only movement-level Max Pressure observer.
+
+GitHub branch note (27 November 2026): continuity work remains on `research-continuity/2026-11-26`. The default branch has a separate `f2f769e` update; the branches diverged from `f188507`. The master-side update includes a 91-path cleanup. Do not merge/rebase automatically; review before reconciliation.
 
 Research principle: **Validated models → Reliable comparisons → Credible results → Practical contribution.**
