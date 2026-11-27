@@ -1,0 +1,128 @@
+# Technical Review — Silence5 Movement-Level Observer v0.2
+
+**Review date:** 27 November 2026  
+**Scope:** static code review of `Silence5_MovementLevel_MP_Observer_v02.py`, its README and static audit report.  
+**Review status:** static mapping PASS; dynamic observer NOT RUN. This review does not claim a controller or canonical Max-Pressure implementation has been validated.
+
+## 1. Exact model identity and local-copy selection
+
+The v0.2 README fixes the expected inputs:
+
+- Network SHA-256: `b8dfda8432b11abab81877df2dcf36fe0e37af45ad1588f138efb4314203220f`.
+- Route SHA-256: `45ca1486f15efc5991bf679d35fc132adc5391bc145c866882f846605a3b29ba`.
+
+A user-supplied PowerShell hash comparison on 26 November identified three local package copies:
+
+| Copy | Network hash (prefix) | Route hash (prefix) | Assessment |
+|---|---|---|---|
+| Original source: `ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\Silence5_OSM_Rebuild\03_Traffic_Signals\Silence5_FT90_Visual_Editor_v01` | `B8DFDA8432B1...` | `45CA1486F15E...` | Matches v0.2 expected pair |
+| Reorganized branch copy: `EL_Research\Silence5_OSM_Rebuild\03_Traffic_Signals\Silence5_FT90_Visual_Editor_v01` | `9D671F1CF6B5...` | `9A9EC27DFCA7...` | Does not match v0.2 expected pair; do not use with this observer |
+| Migrated fixed-time copy: `EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01` | `B8DFDA8432B1...` | `45CA1486F15E...` | Matches v0.2 expected pair |
+
+**Use the migrated fixed-time copy** only after recomputing the full hashes on the user's machine. Do not use the reorganized branch copy with the v0.2 script; the script should stop on its hash guard.
+
+The v0.2 script's default `MODEL_DIR` still points to the original source tree. For the migrated workspace, set `EL_MODEL_DIR` explicitly to:
+
+`C:\Users\Administrator\PyCharmMiscProject\EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01`
+
+The script's default `OUTPUT_ROOT` points to the v0.1 output folder. Set `EL_OBSERVER_OUTPUT_ROOT` to a v0.2-specific output directory, or correct the default in a future version. The migration instructions shown in the supplied terminal record did not include an explicit rule for copying `Silence5_OSM_Rebuild\05_MaxPressure_Observer`; verify that the v0.2 script is present in the active local workspace before running it.
+
+## 2. v0.2 static verification evidence
+
+The committed static report records:
+
+- 8,506 route vehicles and 81 distinct route sequences.
+- Study movement groups: Legehar 15, St.Joseph 11, St.Stephen 11.
+- Study queue groups: Legehar 15, St.Joseph 11, St.Stephen 15.
+- 35,819 route-transition occurrences; 35,819 mapped; zero unmatched.
+- One protected-green conflict record.
+- Python syntax compilation, CLI help and static-only execution: PASS.
+- The expected XML lane-tuple mapping was compared against the user's recorded SUMO/TraCI output: 49/49 groups matched, zero mismatches.
+
+The 49/49 comparison is based on the user's recorded runtime output. The v0.2 script's own live TraCI pre-check has not yet been executed on Windows SUMO 1.27.1.
+
+## 3. Queue-definition issue: route intention versus lane serviceability
+
+The current script builds movement groups from actual external-edge connections and uses the vehicle's current external edge plus next route edge to infer movement intention. It also records lane compatibility.
+
+However, the current queue implementation requires careful interpretation:
+
+- `build_queue_specs()` splits a movement into per-lane queues when the same edge-to-edge movement has both controlled and uncontrolled connection records.
+- It does not split a fully controlled movement merely because only some incoming lanes have a connection to that outgoing edge.
+- For each movement queue, the dynamic code sets `upstream_queue = current["halting"]`.
+- The movement weight therefore includes all halting vehicles with that route intention, including vehicles whose current lane has no legal connection to the intended outgoing edge.
+- The downstream term similarly uses `counts[downstream_key]["halting"]`, not a lane-compatible halting count.
+- The script reports `lane_incompatible_halting_vehicles`, but does not exclude these vehicles from the weight.
+- `eligible_for_signal_pressure` is true for a movement with controlled connections even when its current queue may contain lane-incompatible vehicles.
+
+An independent parse of the exact network XML identified the following lane-coverage pattern:
+
+| Study TLS | Movement groups | Fully controlled | Uncontrolled | Partially controlled | Controlled-containing groups with at least one incoming lane not represented in that movement's connection set |
+|---|---:|---:|---:|---:|---:|
+| Legehar | 15 | 8 | 7 | 0 | 8 of 8 |
+| St.Joseph | 11 | 7 | 4 | 0 | 6 of 7 |
+| St.Stephen | 11 | 8 | 2 | 1 | 9 of 9 |
+
+The unconnected lanes are not, by themselves, evidence of a defective network. They may be lanes assigned to other turning movements. The methodological issue is that route-intent vehicles from those lanes are included in the same halting queue and movement weight as vehicles currently on a lane that can execute the movement.
+
+### Required treatment before accepting pressure weights
+
+Keep two separately reported quantities:
+
+1. **Route-intent queue:** all vehicles on the current external edge whose next route edge identifies the movement.
+2. **Lane-serviceable queue:** vehicles with that route intention whose current lane has a legal connection to the intended outgoing edge.
+
+Also report lane-incompatible route-intent vehicles separately. Apply the same queue definition consistently to both the upstream and downstream terms of the movement weight. Do not silently substitute one queue definition for the other.
+
+The v0.2 dynamic run can be used diagnostically to quantify lane-incompatible halting vehicles. Its movement weights should remain provisional until the queue definition is explicitly selected and justified. A future version should make the distinction visible in the output schema and should not label a movement queue signal-serviceable solely because at least one controlled connection exists.
+
+## 4. Runtime pre-check coverage
+
+The v0.2 runtime pre-check is an improvement over v0.1:
+
+- Compares every runtime controlled-link group with the exact XML incoming lane, outgoing lane and `via` lane tuple for its linkIndex.
+- Checks contiguous XML linkIndex sets and phase-state widths.
+- Checks that the active program ID exists among loaded runtime program logics.
+
+Remaining limitation: the active program check establishes program presence, not that the loaded phase sequence and phase states match the intended XML program. The dynamic audit should record the active program ID, current phase index, current red-yellow-green state and simulation time for each TLS, and compare the loaded program's phase states/durations with the selected network program.
+
+The phase conflict routine checks protected `G` indications only. It is not a complete permissive-`g`, yellow-clearance or intergreen safety audit. The St.Joseph phase-7 flag remains unresolved; no signal change is authorised by this observer.
+
+## 5. Other interpretation limits
+
+- Turning proportions are derived from the assigned route file. They are simulated-demand route proportions, not field-observed turning proportions.
+- Saturation flows are deliberately blank and marked `NOT_CALIBRATED`. The script does not calculate saturation-flow-weighted phase pressure or select signal stages.
+- The script is read-only and is an observer, not a controller.
+- The dynamic run is capped at 7,200 seconds and samples every 5 seconds using a 1-second SUMO step. Record whether all expected vehicles depart and arrive before the cap.
+- Static route-transition coverage does not prove dynamic queue reconciliation or correct vehicle-to-movement assignment at runtime.
+
+## 6. Controlled next execution
+
+Only run this against the migrated fixed-time copy after checking the script exists and the full input hashes match:
+
+```powershell
+$env:EL_MODEL_DIR = "C:\Users\Administrator\PyCharmMiscProject\EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01"
+$env:SUMO_HOME = "C:\Program Files (x86)\Eclipse\Sumo"
+$env:EL_OBSERVER_OUTPUT_ROOT = "C:\Users\Administrator\PyCharmMiscProject\EL_Research\05_Max_Pressure_Observer\Silence5_MovementLevel_Observer_v02\outputs"
+
+# First confirm the observer script exists in the active checkout.
+$script = Join-Path $PWD "Silence5_OSM_Rebuild\05_MaxPressure_Observer\Silence5_MovementLevel_Observer_v02\Silence5_MovementLevel_MP_Observer_v02.py"
+Test-Path -LiteralPath $script
+
+# Confirm model identities before execution.
+Get-FileHash (Join-Path $env:EL_MODEL_DIR "Silence5_FT90_working.net.xml") -Algorithm SHA256
+Get-FileHash (Join-Path $env:EL_MODEL_DIR "Silence5_8506_working.rou.xml") -Algorithm SHA256
+
+# Run only after the script path and hashes are confirmed.
+& ".\.venv\Scripts\python.exe" $script --seed 42
+```
+
+If the script or virtual environment is not present in the migrated workspace, stop and resolve the file location first. Do not run against the `9D671F...` / `9A9EC2...` reorganized branch copy.
+
+Required outputs for review: `run_summary.json`, `movement_queue_timeseries.csv`, `edge_queue_reconciliation_timeseries.csv`, the console log and the exact input hashes.
+
+## 7. Acceptance decision
+
+Current decision: **STATIC MAPPING PASS; DYNAMIC OBSERVER NOT RUN; MOVEMENT QUEUE SEMANTICS OPEN.**
+
+Do not use v0.2 weights as validated canonical Max-Pressure evidence yet. First execute the read-only dynamic observer against the hash-matched input pair, inspect reconciliation and lane-incompatible halting counts, resolve the queue definition, and rerun the observer after any versioned correction. Preserve v0.1 and v0.2 unchanged.
