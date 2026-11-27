@@ -797,7 +797,6 @@ def main():
     network_path, route_path = read_config_inputs()
     network_hash = sha256_file(network_path)
     route_hash = sha256_file(route_path)
-
     if network_hash.lower() != EXPECTED_NETWORK_SHA256:
         raise RuntimeError(
             "NETWORK HASH MISMATCH. Observer stopped without running.\n"
@@ -998,3 +997,377 @@ def main():
             edge_actual = defaultdict(lambda: {
                 "vehicle_count": 0,
                 "halting_count": 0,
+            })
+
+            # Independent lane-level SUMO counts for all study incoming edges.
+            for tls_id, incoming_edges in incoming_edges_by_tls.items():
+                for edge_id in incoming_edges:
+                    for lane_id in model["lanes_by_edge"].get(edge_id, []):
+                        edge_actual[(tls_id, edge_id)]["vehicle_count"] += (
+                            traci.lane.getLastStepVehicleNumber(lane_id)
+                        )
+                        edge_actual[(tls_id, edge_id)]["halting_count"] += (
+                            traci.lane.getLastStepHaltingNumber(lane_id)
+                        )
+
+            # Route-intent assignment: each active vehicle can enter only one
+            # current-edge -> next-edge movement queue at a time.
+            assigned_study_vehicle_ids = set()
+            duplicate_assignment_count = 0
+            unmatched_study_vehicle_count = 0
+            terminal_study_vehicle_count = 0
+            unmatched_network_vehicle_count = 0
+
+            for vehicle_id in traci.vehicle.getIDList():
+                current_edge = traci.vehicle.getRoadID(vehicle_id)
+                if not current_edge or current_edge.startswith(":"):
+                    continue
+                if current_edge not in model["edge_info"]:
+                    continue
+
+                route = traci.vehicle.getRoute(vehicle_id)
+                route_index = traci.vehicle.getRouteIndex(vehicle_id)
+                if route_index < 0 or route_index >= len(route):
+                    continue
+
+                if route_index + 1 >= len(route):
+                    if model["edge_info"][current_edge]["to_node"] in STUDY_TLS:
+                        terminal_study_vehicle_count += 1
+                    continue
+
+                next_edge = route[route_index + 1]
+                movement_key = pair_to_key.get((current_edge, next_edge))
+                if movement_key is None:
+                    unmatched_network_vehicle_count += 1
+                    if model["edge_info"][current_edge]["to_node"] in STUDY_TLS:
+                        unmatched_study_vehicle_count += 1
+                    continue
+
+                lane_index = traci.vehicle.getLaneIndex(vehicle_id)
+                speed = traci.vehicle.getSpeed(vehicle_id)
+                is_halting = speed < HALTING_SPEED_MPS
+
+                movement_connections = model["movement_connections"][movement_key]
+                compatible_lanes = {
+                    int(connection["fromLane"])
+                    for connection in movement_connections
+                }
+                lane_compatible = lane_index in compatible_lanes
+
+                entry = counts[movement_key]
+                entry["total"] += 1
+                if is_halting:
+                    entry["halting"] += 1
+                else:
+                    entry["moving"] += 1
+
+                if lane_compatible:
+                    entry["lane_compatible"] += 1
+                else:
+                    entry["lane_incompatible"] += 1
+                    if is_halting:
+                        entry["lane_incompatible_halting"] += 1
+
+                if movement_key[0] in STUDY_TLS:
+                    matched_specs = []
+                    for spec in queue_specs_by_movement.get(movement_key, []):
+                        lane_filter = spec["from_lane_filter"]
+                        if lane_filter == "" or lane_index == lane_filter:
+                            matched_specs.append(spec)
+
+                    if len(matched_specs) != 1:
+                        unmatched_study_vehicle_count += 1
+                    else:
+                        spec = matched_specs[0]
+                        qentry = queue_counts[spec["queue_id"]]
+                        qentry["total"] += 1
+                        if is_halting:
+                            qentry["halting"] += 1
+                        else:
+                            qentry["moving"] += 1
+
+                        if spec["control_class"] == "lane_unresolved":
+                            qentry["lane_incompatible"] += 1
+                            if is_halting:
+                                qentry["lane_incompatible_halting"] += 1
+                        elif lane_compatible:
+                            qentry["lane_compatible"] += 1
+                        else:
+                            qentry["lane_incompatible"] += 1
+                            if is_halting:
+                                qentry["lane_incompatible_halting"] += 1
+
+                    if vehicle_id in assigned_study_vehicle_ids:
+                        duplicate_assignment_count += 1
+                    assigned_study_vehicle_ids.add(vehicle_id)
+
+            # Movement queues and Varaiya movement weights for each study TLS.
+            for spec in queue_specs:
+                movement_key = spec["movement_key"]
+                props = movement_key_to_props[movement_key]
+                current = queue_counts[spec["queue_id"]]
+                upstream_queue = current["halting"]
+
+                downstream_edge = movement_key[2]
+                downstream_keys = downstream_by_study_movement[movement_key]
+
+                downstream_queue_total = 0
+                downstream_route_intent_total = 0
+                weighted_downstream_queue = 0.0
+                ratio_sum = 0.0
+                missing_ratio = False
+
+                for downstream_key, ratio in downstream_keys:
+                    downstream_count = counts[downstream_key]
+                    downstream_queue_total += downstream_count["halting"]
+                    downstream_route_intent_total += downstream_count["total"]
+
+                    if ratio is None:
+                        missing_ratio = True
+                    else:
+                        ratio_sum += ratio
+                        weighted_downstream_queue += (
+                            ratio * downstream_count["halting"]
+                        )
+
+                downstream_route_total = model["route_departures_by_edge"].get(
+                    downstream_edge, 0
+                )
+                downstream_terminal_count = model["route_terminal_counts"].get(
+                    downstream_edge, 0
+                )
+                downstream_unmatched_count = sum(
+                    count for (from_edge, _to_edge), count
+                    in model["unmatched_route_pairs"].items()
+                    if from_edge == downstream_edge
+                )
+                downstream_terminal_share = (
+                    downstream_terminal_count / downstream_route_total
+                    if downstream_route_total else None
+                )
+                downstream_unmatched_share = (
+                    downstream_unmatched_count / downstream_route_total
+                    if downstream_route_total else None
+                )
+
+                # A complete weight requires route data for the downstream link
+                # and no unmapped route transitions from that link.
+                weight_valid = (
+                    spec["lane_resolved"]
+                    and downstream_route_total > 0
+                    and not missing_ratio
+                    and (downstream_unmatched_count == 0)
+                )
+                movement_weight = (
+                    upstream_queue - weighted_downstream_queue
+                    if weight_valid else ""
+                )
+
+                movement_rows.append({
+                    "time_s": sim_time,
+                    "tls_id": movement_key[0],
+                    "movement_id": spec["queue_id"],
+                    "base_movement_id": spec["base_movement_id"],
+                    "queue_control_class": spec["control_class"],
+                    "from_lane_filter": spec["from_lane_filter"],
+                    "eligible_for_signal_pressure": spec["eligible_for_signal_pressure"],
+                    "from_edge": movement_key[1],
+                    "to_edge": movement_key[2],
+                    "tls_link_indices": ";".join(
+                        map(str, spec["tls_link_indices"])
+                    ),
+                    "controlled": spec["control_class"] == "controlled",
+                    "partially_controlled": props["partially_controlled"],
+                    "route_intent_vehicles": current["total"],
+                    "halting_movement_queue_vehicles": upstream_queue,
+                    "moving_route_intent_vehicles": current["moving"],
+                    "lane_compatible_vehicles": current["lane_compatible"],
+                    "lane_incompatible_vehicles": current["lane_incompatible"],
+                    "lane_incompatible_halting_vehicles": current[
+                        "lane_incompatible_halting"
+                    ],
+                    "downstream_edge": downstream_edge,
+                    "downstream_movement_count": len(downstream_keys),
+                    "downstream_route_intent_vehicles": downstream_route_intent_total,
+                    "downstream_halting_movement_queues": downstream_queue_total,
+                    "turn_weighted_downstream_queue": round(
+                        weighted_downstream_queue, 6
+                    ),
+                    "downstream_turn_ratio_sum": round(ratio_sum, 8),
+                    "downstream_route_terminal_share": (
+                        downstream_terminal_share
+                        if downstream_terminal_share is not None else ""
+                    ),
+                    "downstream_unmatched_route_share": (
+                        downstream_unmatched_share
+                        if downstream_unmatched_share is not None else ""
+                    ),
+                    "downstream_network_terminal": len(downstream_keys) == 0,
+                    "varaiya_movement_weight_veh": movement_weight,
+                    "weight_valid": weight_valid,
+                    "saturation_flow_veh_h": "",
+                    "saturation_flow_status": "NOT_CALIBRATED",
+                    "queue_speed_threshold_mps": HALTING_SPEED_MPS,
+                })
+
+            # Reconcile route-intent assignment against actual SUMO lane states.
+            for tls_id, incoming_edges in incoming_edges_by_tls.items():
+                for edge_id in incoming_edges:
+                    movement_keys = [
+                        key for key in all_movement_keys if key[1] == edge_id
+                    ]
+                    assigned_total = sum(counts[key]["total"] for key in movement_keys)
+                    assigned_halting = sum(
+                        counts[key]["halting"] for key in movement_keys
+                    )
+                    actual = edge_actual[(tls_id, edge_id)]
+
+                    reconciliation_rows.append({
+                        "time_s": sim_time,
+                        "tls_id": tls_id,
+                        "incoming_edge": edge_id,
+                        "sumo_lane_vehicle_count": actual["vehicle_count"],
+                        "route_assigned_vehicle_count": assigned_total,
+                        "unassigned_vehicle_count": (
+                            actual["vehicle_count"] - assigned_total
+                        ),
+                        "sumo_lane_halting_count": actual["halting_count"],
+                        "route_assigned_halting_count": assigned_halting,
+                        "unassigned_halting_count": (
+                            actual["halting_count"] - assigned_halting
+                        ),
+                        "reconciliation_pass": (
+                            actual["vehicle_count"] == assigned_total
+                            and actual["halting_count"] == assigned_halting
+                        ),
+                    })
+
+            sampled_unmatched_study_vehicle_events += unmatched_study_vehicle_count
+            sampled_unmatched_network_vehicle_events += unmatched_network_vehicle_count
+            sampled_terminal_study_vehicle_events += terminal_study_vehicle_count
+
+            if duplicate_assignment_count:
+                errors.append(
+                    f"Duplicate vehicle movement assignments at {sim_time}s: "
+                    f"{duplicate_assignment_count}"
+                )
+
+            if int(sim_time) % 300 == 0:
+                print(
+                    f"Observed {sim_time:.0f}s | active={len(traci.vehicle.getIDList())} "
+                    f"| arrived={len(arrived_ids)} "
+                    f"| route-assigned study vehicles={len(assigned_study_vehicle_ids)}"
+                )
+
+        final_time = float(traci.simulation.getTime())
+        remaining = int(traci.simulation.getMinExpectedNumber())
+
+    finally:
+        if started:
+            traci.close()
+
+    write_csv(
+        output_dir / "movement_queue_timeseries.csv",
+        movement_rows,
+        [
+            "time_s", "tls_id", "movement_id", "base_movement_id",
+            "queue_control_class", "from_lane_filter",
+            "eligible_for_signal_pressure", "from_edge", "to_edge",
+            "tls_link_indices", "controlled", "partially_controlled",
+            "route_intent_vehicles", "halting_movement_queue_vehicles",
+            "moving_route_intent_vehicles", "lane_compatible_vehicles",
+            "lane_incompatible_vehicles", "lane_incompatible_halting_vehicles",
+            "downstream_edge", "downstream_movement_count",
+            "downstream_route_intent_vehicles",
+            "downstream_halting_movement_queues",
+            "turn_weighted_downstream_queue", "downstream_turn_ratio_sum",
+            "downstream_route_terminal_share",
+            "downstream_unmatched_route_share",
+            "downstream_network_terminal", "varaiya_movement_weight_veh",
+            "weight_valid", "saturation_flow_veh_h",
+            "saturation_flow_status", "queue_speed_threshold_mps",
+        ],
+    )
+
+    write_csv(
+        output_dir / "edge_queue_reconciliation_timeseries.csv",
+        reconciliation_rows,
+        [
+            "time_s", "tls_id", "incoming_edge",
+            "sumo_lane_vehicle_count", "route_assigned_vehicle_count",
+            "unassigned_vehicle_count", "sumo_lane_halting_count",
+            "route_assigned_halting_count", "unassigned_halting_count",
+            "reconciliation_pass",
+        ],
+    )
+
+    reconciliation_failures = sum(
+        1 for row in reconciliation_rows
+        if not row["reconciliation_pass"]
+    )
+    weights_invalid = sum(
+        1 for row in movement_rows if not row["weight_valid"]
+    )
+
+    run_summary = {
+        **static_summary,
+        "runtime_tls": tls_runtime,
+        "simulation_end_time_s": final_time,
+        "simulation_time_limit_s": MAX_SIMULATION_TIME_S,
+        "departed_vehicle_count": len(departed_ids),
+        "arrived_vehicle_count": len(arrived_ids),
+        "remaining_expected_vehicle_count": remaining,
+        "teleport_started_vehicle_count": len(teleport_started_ids),
+        "sample_interval_s": SAMPLE_INTERVAL_S,
+        "sample_count": len({
+            row["time_s"] for row in movement_rows
+        }),
+        "movement_timeseries_rows": len(movement_rows),
+        "edge_reconciliation_rows": len(reconciliation_rows),
+        "edge_reconciliation_failures": reconciliation_failures,
+        "invalid_varaiya_weight_rows": weights_invalid,
+        "duplicate_vehicle_assignment_errors": errors,
+        "sampled_unmatched_study_vehicle_events": sampled_unmatched_study_vehicle_events,
+        "sampled_unmatched_network_vehicle_events": sampled_unmatched_network_vehicle_events,
+        "sampled_terminal_study_vehicle_events": sampled_terminal_study_vehicle_events,
+        "observer_only": True,
+        "controller_enabled": False,
+        "saturation_flow_status": "NOT_CALIBRATED",
+        "interpretation": (
+            "Movement queues are route-intent vehicles on the current external "
+            "edge with speed < 0.1 m/s. Turning proportions are derived from "
+            "the assigned route file, not observed field turning counts. "
+            "Varaiya movement weights are reported only where downstream "
+            "route proportions are complete. Saturation-flow-weighted phase "
+            "pressure is intentionally not computed."
+        ),
+    }
+
+    (output_dir / "run_summary.json").write_text(
+        json.dumps(run_summary, indent=2), encoding="utf-8"
+    )
+
+    print("\n========== OBSERVER SUMMARY ==========")
+    print("Output directory:", output_dir)
+    print("Simulation end:", final_time, "s")
+    print("Departed:", len(departed_ids))
+    print("Arrived:", len(arrived_ids))
+    print("Remaining expected:", remaining)
+    print("Reconciliation rows:", len(reconciliation_rows))
+    print("Reconciliation failures:", reconciliation_failures)
+    print("Invalid movement-weight rows:", weights_invalid)
+
+    if (
+        reconciliation_failures == 0
+        and not errors
+        and remaining == 0
+        and len(teleport_started_ids) == 0
+        and static_summary["unmatched_route_transition_occurrences"] == 0
+    ):
+        print("RESULT: OBSERVER RUN COMPLETED; EDGE COUNTS RECONCILED; NO TELEPORTS.")
+    else:
+        print("RESULT: REVIEW REQUIRED. Do not use as validated MP evidence yet.")
+
+
+if __name__ == "__main__":
+    main()
