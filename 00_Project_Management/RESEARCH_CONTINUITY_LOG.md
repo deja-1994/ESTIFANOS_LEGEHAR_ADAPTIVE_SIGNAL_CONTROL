@@ -543,3 +543,16 @@ Verify the script exists and recheck both input SHA-256 hashes before execution.
 The v02 script passed syntax compilation in the assistant environment but remains NOT RUN on the user's Windows model.
 
 The next research sequence remains: Legehar downstream audit v02 → St.Joseph TLS link 9–11 validation → dynamic movement queue and vehicle-ID reconciliation → Max Pressure observer acceptance. DQN and LLM remain blocked.
+### Q. Legehar downstream audit v02 Windows execution — 27 November 2026
+
+The user successfully installed and executed `audit_legehar_routes_downstream_v02.py` in Windows PowerShell. Windows py_compile passed. Both input SHA-256 hashes matched the checkpoint.
+
+Execution summary: 172 network edge elements; 60 external edges; 393 connection records; 185 external-to-external lane connections; 4 Legehar incoming and 4 outgoing edges; 23 lane-level Legehar movement connections; 15 movement groups; 8,506 vehicle route elements; 0 flow elements; 0 unresolved routes; 4,174 Legehar transition occurrences; 4,174 unique vehicle IDs; 0 vehicles with multiple Legehar transitions; all 15 movement groups have route demand; 0 unmapped Legehar movement pairs; 0 unmapped downstream route pairs; 29 downstream lane-path records; 23 route downstream outcome groups.
+
+The script reports no input network, route or signal files were modified. Output directory exists at `03_Traffic_Signals/Silence5_FT90_Visual_Editor_v01/01_Audit_Outputs/Legehar_RouteDownstream_v02` and contains seven files: summary TXT; lane path trace CSV; movement route coverage CSV; route downstream outcomes CSV; unmapped downstream pairs CSV; unmapped movement pairs CSV; vehicle traversal audit CSV.
+
+The 4,174 unique vehicle IDs agree with 4,174 Legehar route transition occurrences in this route file; zero vehicles have multiple Legehar transitions. This is route-file evidence, not observed traffic or dynamic SUMO queue evidence.
+
+ZIP status: NOT YET CREATED. The latest user transcript stops after `Get-ChildItem $Output`; no successful Compress-Archive command appears. The previous ZIP attempt occurred before the v02 output folder existed. Now run Compress-Archive to create `01_Audit_Outputs/Legehar_RouteDownstream_v02.zip`, verify with Test-Path/Get-Item, then stop the active PowerShell transcript.
+
+The seven v02 output files have not yet been uploaded for independent content inspection. Next: receive ZIP, inspect all CSV/TXT contents, validate route-conditioned downstream paths and St.Joseph TLS links 9–11, examine lane ambiguity/branch handling, then reconcile dynamic SUMO vehicle states and develop the passive movement-level Max Pressure observer. No controller, DQN or LLM has been implemented.
