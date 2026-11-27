@@ -80,7 +80,7 @@ A user-supplied Windows PowerShell record documents a SUMO 1.27.1 / TraCI startu
 
 Scope is limited to startup-time TLS object queries with `--end 1`; it is not a full multi-step simulation, performance validation, route-intention audit, queue reconciliation, or safety/conflict validation. This result applies to Silence5 only.
 
-**Active model ambiguity:** project-level instructions identify Silence4 as the working model, while this branch contains a Silence5 diagnostic candidate and its startup-time audit. Confirm the active model and verify its local network/route/config hashes before further analysis. Never transfer mappings between the two.
+**Current working candidate after local reorganisation:** the 26 November migration record moves legacy Silence4 material under `archive\\Silence4` and places the Silence5 FT90 visual-editor model under `03_Fixed_Time_Baseline`. Treat Silence5 as the current working candidate, subject to a fresh local network/route/config hash check. Do not apply Silence5 mappings to archived Silence4.
 
 ## Max Pressure observer requirements
 
@@ -100,7 +100,7 @@ The separate 188 s / 140 s timing and GEH workbook has 48 GEH rows (maximum 0.90
 
 A v0.2 observer candidate is now stored alongside v0.1. It adds explicit seed support (default 42), contiguous TLS linkIndex checks, phase-state width checks, active-program validation and exact runtime lane-tuple comparison for each linkIndex. Python compilation, CLI help, and static-only execution passed. The expected link tuples were cross-checked against the user's recorded runtime listing (49/49 groups, zero mismatches). The full live TraCI run on Windows remains NOT RUN.
 
-Use v0.2 for the next Silence5 dynamic observer run only if Silence5 is confirmed as the active study model. Preserve v0.1 unchanged.
+Use v0.2 for the next Silence5 dynamic observer run against the migrated fixed-time copy at `EL_Research\\03_Fixed_Time_Baseline\\Silence5_FT90_Visual_Editor_v01`, after verifying the full network and route hashes. Preserve v0.1 unchanged. The separate reorganized copy under `EL_Research\\Silence5_OSM_Rebuild\\03_Traffic_Signals` has different hashes and must not be used with v0.2.
 
 ## Next action
 
@@ -114,3 +114,14 @@ Use v0.2 for the next Silence5 dynamic observer run only if Silence5 is confirme
 GitHub branch note: continuity work remains on `research-continuity/2026-11-26`. The default branch has a separate `f2f769e` update; the branches diverged from `f188507` and must not be merged/rebased automatically.
 
 Research principle: **Validated models → Reliable comparisons → Credible results → Practical contribution.**
+
+
+## v0.2 technical review — 27 November 2026
+
+The source-level review is stored at `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md`.
+
+Important open methodological issue: v0.2 currently includes all halting route-intent vehicles in the movement weight, including vehicles on lanes without a legal connection to the intended outgoing movement. Lane-incompatible halting counts are reported but not excluded. Keep route-intent queues and lane-serviceable queues distinct, and do not accept the current weights as canonical movement pressure until the queue definition is justified and applied consistently to upstream and downstream terms.
+
+The v0.2 script defaults to the original source model path and a v0.1 output directory. Set `EL_MODEL_DIR` and `EL_OBSERVER_OUTPUT_ROOT` explicitly for the migrated workspace. Verify the script is present in the active checkout; the migration rules shown in the user's terminal record did not explicitly include the Silence5 observer directory.
+
+Current readiness: static mapping PASS; live v0.2 TraCI pre-check NOT RUN; dynamic queues and edge reconciliation NOT RUN; queue semantics OPEN; saturation flows NOT CALIBRATED; protected-green and permissive-g/intergreen reviews remain OPEN.
