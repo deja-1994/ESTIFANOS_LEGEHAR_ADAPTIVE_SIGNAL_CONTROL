@@ -136,7 +136,7 @@ Before controller implementation, demonstrate:
 | Route-intent versus lane-serviceable queue definition | OPEN | Current v0.2 weights include lane-incompatible halting vehicles. |
 | Saturation-flow calibration | NOT CALIBRATED | No saturation-flow values are used or invented. |
 | Protected-green conflict review | OPEN | One St.Joseph phase-7 protected-green foe conflict remains. |
-| Permissive-g / intergreen safety review | NOT RUN | Current conflict checker is limited to protected \`G\` indications. |
+| Permissive-g / intergreen safety review | NOT RUN | Current conflict checker is limited to protected `G` indications. |
 
 ### Lane-compatibility review finding
 
@@ -160,10 +160,10 @@ Use a consistent, explicitly justified definition for upstream and downstream qu
 
 The user's 26 November hash comparison identifies the migrated candidate under:
 
-\`EL_Research\\03_Fixed_Time_Baseline\\Silence5_FT90_Visual_Editor_v01\`
+`EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01`
 
-with the expected network and route hashes. A separate copy under \`EL_Research\\Silence5_OSM_Rebuild\\03_Traffic_Signals\\Silence5_FT90_Visual_Editor_v01\` has different hashes and must not be used with v0.2.
+with the expected network and route hashes. A separate copy under `EL_Research\Silence5_OSM_Rebuild\03_Traffic_Signals\Silence5_FT90_Visual_Editor_v01` has different hashes and must not be used with v0.2.
 
-The v0.2 script defaults \`MODEL_DIR\` to the original source project path and defaults \`OUTPUT_ROOT\` to a v0.1 folder. Set \`EL_MODEL_DIR\` and \`EL_OBSERVER_OUTPUT_ROOT\` explicitly for the migrated workspace. Verify the v0.2 script exists in the active checkout before execution.
+The v0.2 script defaults `MODEL_DIR` to the original source project path and defaults `OUTPUT_ROOT` to a v0.1 folder. Set `EL_MODEL_DIR` and `EL_OBSERVER_OUTPUT_ROOT` explicitly for the migrated workspace. Verify the v0.2 script exists in the active checkout before execution.
 
-See \`00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md\` for the full review and controlled run instructions.
+See `00_Project_Management/OBSERVER_V02_TECHNICAL_REVIEW_2026-11-27.md` for the full review and controlled run instructions.
