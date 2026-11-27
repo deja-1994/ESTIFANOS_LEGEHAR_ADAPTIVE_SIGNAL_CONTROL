@@ -30,7 +30,12 @@ This is a **static mapping partial pass**, not a validated dynamic observer. The
 4. Set the model, SUMO and output paths explicitly, then run the full read-only TraCI observer on Windows 11 with SUMO 1.27.1:
 
    ```powershell
+   $env:EL_MODEL_DIR = "C:\Users\Administrator\PyCharmMiscProject\EL_Research\03_Fixed_Time_Baseline\Silence5_FT90_Visual_Editor_v01"
+   $env:SUMO_HOME = "C:\Program Files (x86)\Eclipse\Sumo"
+   $env:EL_OBSERVER_OUTPUT_ROOT = "C:\Users\Administrator\PyCharmMiscProject\EL_Research\05_Max_Pressure_Observer\Silence5_MovementLevel_Observer_v02\outputs"
+
    $script = Join-Path $PWD "Silence5_OSM_Rebuild\05_MaxPressure_Observer\Silence5_MovementLevel_Observer_v02\Silence5_MovementLevel_MP_Observer_v02.py"
+   if (!(Test-Path -LiteralPath $script)) { throw "v0.2 observer script is not present in this checkout. Stop and fetch/copy the versioned file first." }
    $python = "C:\Users\Administrator\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\.venv\Scripts\python.exe"
    if (!(Test-Path -LiteralPath $python)) { throw "Project Python environment not found. Stop and verify the active venv." }
    & $python $script --seed 42
