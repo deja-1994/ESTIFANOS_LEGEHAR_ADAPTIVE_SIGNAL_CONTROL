@@ -1,0 +1,29 @@
+E22.15A v03 - SINGLE-SCENARIO PASSAGE-TIME RECONCILIATION
+========================================================================
+Scenario processed: E22_11 only
+E22_13: excluded
+Network: ${USER_HOME}\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\Silence5_OSM_Rebuild\03_Traffic_Signals\Silence5_v01\Silence5.net.xml
+Network SHA-256: ca417cb3d8191b7bd568231b133d21e34d3321c60142d97c13847caf46b19e3f
+Original routes: ${USER_HOME}\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\Silence5_OSM_Rebuild\03_Traffic_Signals\Silence5_v01\Silence5.rou.xml
+Original route SHA-256: aefa3bf08ac48f4f3424be1a0998701b8f2b9a75c3c9331354bbad55ec03792b
+E22.11 output directory: ${USER_HOME}\PyCharmMiscProject\ESTIFANOS_LEGEHAR_ADAPTIVE_SIGNAL_CONTROL\Silence5_OSM_Rebuild\03_Traffic_Signals\Silence5_v01\E22_11_Redistribution_Package_20261211\E22_11_Route_Redistribution_20261211
+Original external vehicle records: 8506
+Observed external entries: 8506
+Observed internal passages: 7760
+Aggregate observed approach counts: 16266 (not unique trips)
+E22.11 vehroute records: 8506
+E22.11 tripinfo records: 8506
+E22.11 summary steps: 7200 (0.0 to 7199.0)
+Extracted edge passage events: 9618
+
+IMPORTANT INTERPRETATION LIMITATIONS
+- The E22.10 workbook edge and candidate TLS incoming edge are both audited.
+- Neither is declared to be the physical field counter line.
+- SUMO movement direction labels are provisional relative to field labels.
+- Entry, midpoint and exit are edge-time proxies, not detector crossings.
+- Field-to-SUMO clock offset is not independently established.
+- No warm-up vehicles were generated.
+- No 253-vehicle redistribution was performed.
+- No route, network or signal files were modified.
+
+Output workbook: E22_15A_v03_Summary.xlsx
