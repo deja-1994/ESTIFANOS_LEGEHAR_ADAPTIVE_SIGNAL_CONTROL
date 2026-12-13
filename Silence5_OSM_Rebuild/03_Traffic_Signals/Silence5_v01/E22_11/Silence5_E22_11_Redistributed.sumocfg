@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="../Silence5.net.xml" />
+        <route-files value="Silence5_E22_11_Redistributed.rou.xml" />
+    </input>
+    <time>
+        <begin value="0" />
+        <end value="7200.0" />
+        <step-length value="1.0" />
+    </time>
+    <processing>
+        <time-to-teleport value="-1" />
+    </processing>
+    <random_number>
+        <seed value="42" />
+    </random_number>
+    <report>
+        <duration-log.disable value="true" />
+        <no-step-log value="true" />
+    </report>
+    <output>
+        <summary-output value="E22_11_summary.xml" />
+        <summary-output.period value="1" />
+        <tripinfo-output value="E22_11_tripinfo.xml" />
+        <tripinfo-output.write-unfinished value="true" />
+        <tripinfo-output.write-undeparted value="true" />
+        <vehroute-output value="E22_11_vehroute.xml" />
+        <vehroute-output.exit-times value="true" />
+        <vehroute-output.sorted value="true" />
+        <vehroute-output.route-length value="true" />
+        <vehroute-output.write-unfinished value="true" />
+        <vehroute-output.internal value="true" />
+    </output>
+</sumoConfiguration>
