@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-17T16:49:32.187552+08:00 by Eclipse SUMO netedit 1.27.1
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Routes -->
+    <route id="4kilo-E12" edges="151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 E12"/>
+    <route id="4kilo-bherawi" edges="151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11"/>
+    <route id="4kilo-bole" edges="151430192#0 4Kilo-Incoming Bole-Outgoing"/>
+    <route id="4kilo-cherkos" edges="151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="4kilo-ghion" edges="151430192#0 4kilo-R St.Stephen-Incoming E4 E3"/>
+    <route id="4kilo-gotera" edges="151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing"/>
+    <route id="4kilo-megenagna" edges="151430192#0 4Kilo-Incoming Megenagna-Outgoing"/>
+    <route id="4kilo-mexico" edges="151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="4kilo-unsignalized" edges="151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 -163598660#1"/>
+    <route id="E12-bherawi" edges="-E12 1175387137#1 Stadium-R E11"/>
+    <route id="E12-cherkos" edges="-E12 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="E12-mexico" edges="-E12 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="Mexico-4kilo" edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="Mexico-Bherawi" edges="Mexico-Incoming Bherawi-Outgoing E11"/>
+    <route id="Mexico-Bole" edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="Mexico-Cherkos" edges="Mexico-Incoming Cherkos-Outgoing"/>
+    <route id="Mexico-Gotera" edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing"/>
+    <route id="Mexico-Megenagana" edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="Mexico-U-turn" edges="Mexico-Incoming Mexico-Outgoing"/>
+    <route id="Stadium-4kilo" edges="Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="Stadium-bole" edges="Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="Stadium-gotera" edges="Legehar-Incoming Gotera-Outgoing"/>
+    <route id="Stadium-megenagna" edges="Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="Stadium-uturnestifanos" edges="Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="bheraw-cherkos" edges="1173008679#0 Bherawi-Incoming Cherkos-Outgoing"/>
+    <route id="bheraw-u-turn" edges="1173008679#0 Bherawi-Incoming Bherawi-Outgoing E11"/>
+    <route id="bherawi-4kilo" edges="1173008679#0 Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="bherawi-bole" edges="1173008679#0 Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="bherawi-gotera" edges="1173008679#0 Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing"/>
+    <route id="bherawi-megenagna" edges="1173008679#0 Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="bherawi-mexico" edges="1173008679#0 Bherawi-Incoming Mexico-Outgoing"/>
+    <route id="bherawi-uturnestifanos" edges="1173008679#0 Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="bole-4kilo" edges="E1 Bole-Incoming.57 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="bole-E12" edges="E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 E12"/>
+    <route id="bole-bherawi" edges="E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11"/>
+    <route id="bole-cherkos" edges="E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="bole-ghion" edges="E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="bole-gotera" edges="E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing"/>
+    <route id="bole-megenagna" edges="E1 Bole-Incoming.57 Megenagna-Outgoing"/>
+    <route id="bole-mexico" edges="E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="bole-unsignalized" edges="E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 -163598660#1"/>
+    <route id="cherko-uturn" edges="Cherkos-Incoming Cherkos-Outgoing"/>
+    <route id="cherkos-4kilo" edges="Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="cherkos-bherawi" edges="Cherkos-Incoming Bherawi-Outgoing E11"/>
+    <route id="cherkos-bole" edges="Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="cherkos-gotera" edges="Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing"/>
+    <route id="cherkos-megenagna" edges="Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="cherkos-mexico" edges="Cherkos-Incoming Mexico-Outgoing"/>
+    <route id="cherkos-uturnestifanos" edges="Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="estifanos-E12" edges="St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 E12"/>
+    <route id="estifanos-bherawi" edges="St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11"/>
+    <route id="estifanos-cherkos" edges="St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="estifanos-gotera" edges="St.Stephen-incoming Gotera-Outgoing"/>
+    <route id="estifanos-mexico" edges="St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="estifanos-u4kilo" edges="St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="estifanos-ubole" edges="St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="estifanos-umegenagna" edges="St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="estifanos-unsignalizedjunction" edges="St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 -163598660#1"/>
+    <route id="ghion-4kilo" edges="E5 E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="ghion-E12" edges="Ghion-R 717920971#1 717920971#2 1176305612#2 E12"/>
+    <route id="ghion-bherawi" edges="Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11"/>
+    <route id="ghion-bole" edges="E5 E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="ghion-cherkos" edges="Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="ghion-gotera" edges="E5 E0 Ghion-Incoming Gotera-Outgoing"/>
+    <route id="ghion-megenagna" edges="E5 E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="ghion-mexico" edges="Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="ghion-unsignalizedjunction" edges="Ghion-R 717920971#1 717920971#2 -163598660#1"/>
+    <route id="ghion-uturn" edges="E5 E0 Ghion-Incoming Ghion-Outgoing E3"/>
+    <route id="gotera-4kilo" edges="1231041677 Gotera-R St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="gotera-E12" edges="1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 E12"/>
+    <route id="gotera-bherawi" edges="1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11"/>
+    <route id="gotera-bole" edges="1231041677 Gotera-R St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="gotera-cherkos" edges="1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="gotera-ghion" edges="1231041677 Gotera-Incoming Ghion-Outgoing E3"/>
+    <route id="gotera-megenagna" edges="1231041677 Gotera-R St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="gotera-mexico" edges="1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="gotera-unsignalized" edges="1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 -163598660#1"/>
+    <route id="megenagna-4kilo" edges="678126832 Megenagna-R 224859359#1 221437408"/>
+    <route id="megenagna-E12" edges="678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 E12"/>
+    <route id="megenagna-bherawi" edges="678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11"/>
+    <route id="megenagna-bole" edges="678126832 Megenagna-Incoming Bole-Outgoing"/>
+    <route id="megenagna-cherkos" edges="678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="megenagna-ghion" edges="678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="megenagna-gotera" edges="678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing"/>
+    <route id="megenagna-mexico" edges="678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="megenagna-unsignalized" edges="678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 -163598660#1"/>
+    <route id="mexico-uturnestifanos" edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="stadium-4kilo" edges="Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408"/>
+    <route id="stadium-bole" edges="Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing"/>
+    <route id="stadium-cherkos" edges="Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="stadium-gotera" edges="Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing"/>
+    <route id="stadium-megenagana" edges="Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing"/>
+    <route id="stadium-mexico" edges="Stadium-Incoming Mexico-Outgoing"/>
+    <route id="stadium-uturn" edges="Stadium-Incoming Stadium-Outgoing"/>
+    <route id="stadium-uturnestifanos" edges="Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="stadiumwest-uE12" edges="St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 E12"/>
+    <route id="stadiumwest-ubherawi" edges="St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11"/>
+    <route id="stadiumwest-ucherkos" edges="St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing"/>
+    <route id="stadiumwest-ughion" edges="St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3"/>
+    <route id="stadiumwest-ugotera" edges="St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing"/>
+    <route id="stadiumwest-umexico" edges="St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing"/>
+    <route id="stadiumwest-uunsignalized" edges="St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 -163598660#1"/>
+    <route id="unsignalized-E12" edges="163598660#0 1176305612#2 E12"/>
+    <route id="unsignalized-bherawi" edges="163598660#0 1176305612#2 1175387137#1 Stadium-R E11"/>
+</routes>

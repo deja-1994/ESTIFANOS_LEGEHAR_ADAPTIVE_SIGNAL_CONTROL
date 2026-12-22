@@ -1,0 +1,4 @@
+case,seed,scheduled,inserted,arrived,running,waiting,collisions,teleports
+authoritative_e1,42,8506,6710,5622,1088,1796,8,0
+authoritative_original_boundary,42,8506,7280,6385,895,1226,5,0
+b55_e1,42,8506,8506,8506,0,0,0,0

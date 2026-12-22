@@ -1,0 +1,961 @@
+case,seed,site,approach,interval,observed,passed
+current,23117,Saint Estifanos,STADIUM West,08:00-08:15,405,422
+current,23117,Saint Estifanos,STADIUM West,08:15-08:30,516,569
+current,23117,Saint Estifanos,STADIUM West,08:30-08:45,546,471
+current,23117,Saint Estifanos,STADIUM West,08:45-09:00,604,496
+current,23117,Saint Estifanos,4 KILO North,08:00-08:15,276,265
+current,23117,Saint Estifanos,4 KILO North,08:15-08:30,253,224
+current,23117,Saint Estifanos,4 KILO North,08:30-08:45,245,259
+current,23117,Saint Estifanos,4 KILO North,08:45-09:00,310,291
+current,23117,Saint Estifanos,Megenagna East,08:00-08:15,276,243
+current,23117,Saint Estifanos,Megenagna East,08:15-08:30,270,261
+current,23117,Saint Estifanos,Megenagna East,08:30-08:45,294,304
+current,23117,Saint Estifanos,Megenagna East,08:45-09:00,277,264
+current,23117,Saint Estifanos,BOLE South,08:00-08:15,312,262
+current,23117,Saint Estifanos,BOLE South,08:15-08:30,387,222
+current,23117,Saint Estifanos,BOLE South,08:30-08:45,290,257
+current,23117,Saint Estifanos,BOLE South,08:45-09:00,312,241
+current,23117,Saint Joseph,STADIUM From West,08:00-08:15,271,331
+current,23117,Saint Joseph,STADIUM From West,08:15-08:30,322,406
+current,23117,Saint Joseph,STADIUM From West,08:30-08:45,335,345
+current,23117,Saint Joseph,STADIUM From West,08:45-09:00,314,375
+current,23117,Saint Joseph,GION From North,08:00-08:15,209,171
+current,23117,Saint Joseph,GION From North,08:15-08:30,252,264
+current,23117,Saint Joseph,GION From North,08:30-08:45,209,217
+current,23117,Saint Joseph,GION From North,08:45-09:00,207,217
+current,23117,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,400
+current,23117,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,436
+current,23117,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,464
+current,23117,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,455
+current,23117,Saint Joseph,GOTERA From South,08:00-08:15,237,204
+current,23117,Saint Joseph,GOTERA From South,08:15-08:30,231,167
+current,23117,Saint Joseph,GOTERA From South,08:30-08:45,166,174
+current,23117,Saint Joseph,GOTERA From South,08:45-09:00,185,189
+current,23117,Legehar,mexico From West,08:00-08:15,337,290
+current,23117,Legehar,mexico From West,08:15-08:30,295,321
+current,23117,Legehar,mexico From West,08:30-08:45,305,309
+current,23117,Legehar,mexico From West,08:45-09:00,323,308
+current,23117,Legehar,beharaw From North,08:00-08:15,265,238
+current,23117,Legehar,beharaw From North,08:15-08:30,370,265
+current,23117,Legehar,beharaw From North,08:30-08:45,307,280
+current,23117,Legehar,beharaw From North,08:45-09:00,357,286
+current,23117,Legehar,stadium East,08:00-08:15,527,213
+current,23117,Legehar,stadium East,08:15-08:30,384,238
+current,23117,Legehar,stadium East,08:30-08:45,522,241
+current,23117,Legehar,stadium East,08:45-09:00,472,284
+current,23117,Legehar,cherkos From south,08:00-08:15,175,165
+current,23117,Legehar,cherkos From south,08:15-08:30,166,151
+current,23117,Legehar,cherkos From south,08:30-08:45,171,175
+current,23117,Legehar,cherkos From south,08:45-09:00,237,233
+current,24121,Saint Estifanos,STADIUM West,08:00-08:15,405,431
+current,24121,Saint Estifanos,STADIUM West,08:15-08:30,516,573
+current,24121,Saint Estifanos,STADIUM West,08:30-08:45,546,466
+current,24121,Saint Estifanos,STADIUM West,08:45-09:00,604,489
+current,24121,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+current,24121,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+current,24121,Saint Estifanos,4 KILO North,08:30-08:45,245,258
+current,24121,Saint Estifanos,4 KILO North,08:45-09:00,310,291
+current,24121,Saint Estifanos,Megenagna East,08:00-08:15,276,242
+current,24121,Saint Estifanos,Megenagna East,08:15-08:30,270,279
+current,24121,Saint Estifanos,Megenagna East,08:30-08:45,294,281
+current,24121,Saint Estifanos,Megenagna East,08:45-09:00,277,245
+current,24121,Saint Estifanos,BOLE South,08:00-08:15,312,259
+current,24121,Saint Estifanos,BOLE South,08:15-08:30,387,242
+current,24121,Saint Estifanos,BOLE South,08:30-08:45,290,329
+current,24121,Saint Estifanos,BOLE South,08:45-09:00,312,213
+current,24121,Saint Joseph,STADIUM From West,08:00-08:15,271,343
+current,24121,Saint Joseph,STADIUM From West,08:15-08:30,322,410
+current,24121,Saint Joseph,STADIUM From West,08:30-08:45,335,345
+current,24121,Saint Joseph,STADIUM From West,08:45-09:00,314,373
+current,24121,Saint Joseph,GION From North,08:00-08:15,209,171
+current,24121,Saint Joseph,GION From North,08:15-08:30,252,264
+current,24121,Saint Joseph,GION From North,08:30-08:45,209,217
+current,24121,Saint Joseph,GION From North,08:45-09:00,207,217
+current,24121,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,393
+current,24121,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,489
+current,24121,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,454
+current,24121,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,433
+current,24121,Saint Joseph,GOTERA From South,08:00-08:15,237,201
+current,24121,Saint Joseph,GOTERA From South,08:15-08:30,231,171
+current,24121,Saint Joseph,GOTERA From South,08:30-08:45,166,173
+current,24121,Saint Joseph,GOTERA From South,08:45-09:00,185,188
+current,24121,Legehar,mexico From West,08:00-08:15,337,291
+current,24121,Legehar,mexico From West,08:15-08:30,295,321
+current,24121,Legehar,mexico From West,08:30-08:45,305,309
+current,24121,Legehar,mexico From West,08:45-09:00,323,307
+current,24121,Legehar,beharaw From North,08:00-08:15,265,238
+current,24121,Legehar,beharaw From North,08:15-08:30,370,294
+current,24121,Legehar,beharaw From North,08:30-08:45,307,271
+current,24121,Legehar,beharaw From North,08:45-09:00,357,276
+current,24121,Legehar,stadium East,08:00-08:15,527,205
+current,24121,Legehar,stadium East,08:15-08:30,384,262
+current,24121,Legehar,stadium East,08:30-08:45,522,241
+current,24121,Legehar,stadium East,08:45-09:00,472,271
+current,24121,Legehar,cherkos From south,08:00-08:15,175,166
+current,24121,Legehar,cherkos From south,08:15-08:30,166,149
+current,24121,Legehar,cherkos From south,08:30-08:45,171,176
+current,24121,Legehar,cherkos From south,08:45-09:00,237,233
+current,25127,Saint Estifanos,STADIUM West,08:00-08:15,405,424
+current,25127,Saint Estifanos,STADIUM West,08:15-08:30,516,572
+current,25127,Saint Estifanos,STADIUM West,08:30-08:45,546,467
+current,25127,Saint Estifanos,STADIUM West,08:45-09:00,604,486
+current,25127,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+current,25127,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+current,25127,Saint Estifanos,4 KILO North,08:30-08:45,245,257
+current,25127,Saint Estifanos,4 KILO North,08:45-09:00,310,292
+current,25127,Saint Estifanos,Megenagna East,08:00-08:15,276,241
+current,25127,Saint Estifanos,Megenagna East,08:15-08:30,270,267
+current,25127,Saint Estifanos,Megenagna East,08:30-08:45,294,292
+current,25127,Saint Estifanos,Megenagna East,08:45-09:00,277,243
+current,25127,Saint Estifanos,BOLE South,08:00-08:15,312,259
+current,25127,Saint Estifanos,BOLE South,08:15-08:30,387,252
+current,25127,Saint Estifanos,BOLE South,08:30-08:45,290,272
+current,25127,Saint Estifanos,BOLE South,08:45-09:00,312,220
+current,25127,Saint Joseph,STADIUM From West,08:00-08:15,271,339
+current,25127,Saint Joseph,STADIUM From West,08:15-08:30,322,408
+current,25127,Saint Joseph,STADIUM From West,08:30-08:45,335,339
+current,25127,Saint Joseph,STADIUM From West,08:45-09:00,314,393
+current,25127,Saint Joseph,GION From North,08:00-08:15,209,172
+current,25127,Saint Joseph,GION From North,08:15-08:30,252,261
+current,25127,Saint Joseph,GION From North,08:30-08:45,209,219
+current,25127,Saint Joseph,GION From North,08:45-09:00,207,216
+current,25127,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,401
+current,25127,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,460
+current,25127,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,448
+current,25127,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,436
+current,25127,Saint Joseph,GOTERA From South,08:00-08:15,237,201
+current,25127,Saint Joseph,GOTERA From South,08:15-08:30,231,170
+current,25127,Saint Joseph,GOTERA From South,08:30-08:45,166,174
+current,25127,Saint Joseph,GOTERA From South,08:45-09:00,185,186
+current,25127,Legehar,mexico From West,08:00-08:15,337,291
+current,25127,Legehar,mexico From West,08:15-08:30,295,320
+current,25127,Legehar,mexico From West,08:30-08:45,305,310
+current,25127,Legehar,mexico From West,08:45-09:00,323,306
+current,25127,Legehar,beharaw From North,08:00-08:15,265,239
+current,25127,Legehar,beharaw From North,08:15-08:30,370,277
+current,25127,Legehar,beharaw From North,08:30-08:45,307,273
+current,25127,Legehar,beharaw From North,08:45-09:00,357,313
+current,25127,Legehar,stadium East,08:00-08:15,527,205
+current,25127,Legehar,stadium East,08:15-08:30,384,247
+current,25127,Legehar,stadium East,08:30-08:45,522,248
+current,25127,Legehar,stadium East,08:45-09:00,472,268
+current,25127,Legehar,cherkos From south,08:00-08:15,175,166
+current,25127,Legehar,cherkos From south,08:15-08:30,166,151
+current,25127,Legehar,cherkos From south,08:30-08:45,171,174
+current,25127,Legehar,cherkos From south,08:45-09:00,237,235
+current,26141,Saint Estifanos,STADIUM West,08:00-08:15,405,427
+current,26141,Saint Estifanos,STADIUM West,08:15-08:30,516,570
+current,26141,Saint Estifanos,STADIUM West,08:30-08:45,546,473
+current,26141,Saint Estifanos,STADIUM West,08:45-09:00,604,497
+current,26141,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+current,26141,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+current,26141,Saint Estifanos,4 KILO North,08:30-08:45,245,260
+current,26141,Saint Estifanos,4 KILO North,08:45-09:00,310,292
+current,26141,Saint Estifanos,Megenagna East,08:00-08:15,276,218
+current,26141,Saint Estifanos,Megenagna East,08:15-08:30,270,288
+current,26141,Saint Estifanos,Megenagna East,08:30-08:45,294,285
+current,26141,Saint Estifanos,Megenagna East,08:45-09:00,277,222
+current,26141,Saint Estifanos,BOLE South,08:00-08:15,312,251
+current,26141,Saint Estifanos,BOLE South,08:15-08:30,387,205
+current,26141,Saint Estifanos,BOLE South,08:30-08:45,290,271
+current,26141,Saint Estifanos,BOLE South,08:45-09:00,312,196
+current,26141,Saint Joseph,STADIUM From West,08:00-08:15,271,340
+current,26141,Saint Joseph,STADIUM From West,08:15-08:30,322,412
+current,26141,Saint Joseph,STADIUM From West,08:30-08:45,335,346
+current,26141,Saint Joseph,STADIUM From West,08:45-09:00,314,379
+current,26141,Saint Joseph,GION From North,08:00-08:15,209,171
+current,26141,Saint Joseph,GION From North,08:15-08:30,252,263
+current,26141,Saint Joseph,GION From North,08:30-08:45,209,218
+current,26141,Saint Joseph,GION From North,08:45-09:00,207,217
+current,26141,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,352
+current,26141,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,472
+current,26141,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,439
+current,26141,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,396
+current,26141,Saint Joseph,GOTERA From South,08:00-08:15,237,201
+current,26141,Saint Joseph,GOTERA From South,08:15-08:30,231,171
+current,26141,Saint Joseph,GOTERA From South,08:30-08:45,166,177
+current,26141,Saint Joseph,GOTERA From South,08:45-09:00,185,188
+current,26141,Legehar,mexico From West,08:00-08:15,337,290
+current,26141,Legehar,mexico From West,08:15-08:30,295,322
+current,26141,Legehar,mexico From West,08:30-08:45,305,309
+current,26141,Legehar,mexico From West,08:45-09:00,323,306
+current,26141,Legehar,beharaw From North,08:00-08:15,265,239
+current,26141,Legehar,beharaw From North,08:15-08:30,370,284
+current,26141,Legehar,beharaw From North,08:30-08:45,307,279
+current,26141,Legehar,beharaw From North,08:45-09:00,357,289
+current,26141,Legehar,stadium East,08:00-08:15,527,198
+current,26141,Legehar,stadium East,08:15-08:30,384,246
+current,26141,Legehar,stadium East,08:30-08:45,522,239
+current,26141,Legehar,stadium East,08:45-09:00,472,252
+current,26141,Legehar,cherkos From south,08:00-08:15,175,166
+current,26141,Legehar,cherkos From south,08:15-08:30,166,150
+current,26141,Legehar,cherkos From south,08:30-08:45,171,175
+current,26141,Legehar,cherkos From south,08:45-09:00,237,236
+current,27143,Saint Estifanos,STADIUM West,08:00-08:15,405,424
+current,27143,Saint Estifanos,STADIUM West,08:15-08:30,516,571
+current,27143,Saint Estifanos,STADIUM West,08:30-08:45,546,485
+current,27143,Saint Estifanos,STADIUM West,08:45-09:00,604,497
+current,27143,Saint Estifanos,4 KILO North,08:00-08:15,276,265
+current,27143,Saint Estifanos,4 KILO North,08:15-08:30,253,225
+current,27143,Saint Estifanos,4 KILO North,08:30-08:45,245,257
+current,27143,Saint Estifanos,4 KILO North,08:45-09:00,310,289
+current,27143,Saint Estifanos,Megenagna East,08:00-08:15,276,233
+current,27143,Saint Estifanos,Megenagna East,08:15-08:30,270,275
+current,27143,Saint Estifanos,Megenagna East,08:30-08:45,294,300
+current,27143,Saint Estifanos,Megenagna East,08:45-09:00,277,263
+current,27143,Saint Estifanos,BOLE South,08:00-08:15,312,257
+current,27143,Saint Estifanos,BOLE South,08:15-08:30,387,199
+current,27143,Saint Estifanos,BOLE South,08:30-08:45,290,266
+current,27143,Saint Estifanos,BOLE South,08:45-09:00,312,255
+current,27143,Saint Joseph,STADIUM From West,08:00-08:15,271,335
+current,27143,Saint Joseph,STADIUM From West,08:15-08:30,322,404
+current,27143,Saint Joseph,STADIUM From West,08:30-08:45,335,369
+current,27143,Saint Joseph,STADIUM From West,08:45-09:00,314,405
+current,27143,Saint Joseph,GION From North,08:00-08:15,209,171
+current,27143,Saint Joseph,GION From North,08:15-08:30,252,266
+current,27143,Saint Joseph,GION From North,08:30-08:45,209,215
+current,27143,Saint Joseph,GION From North,08:45-09:00,207,216
+current,27143,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,389
+current,27143,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,446
+current,27143,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,454
+current,27143,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,452
+current,27143,Saint Joseph,GOTERA From South,08:00-08:15,237,204
+current,27143,Saint Joseph,GOTERA From South,08:15-08:30,231,167
+current,27143,Saint Joseph,GOTERA From South,08:30-08:45,166,179
+current,27143,Saint Joseph,GOTERA From South,08:45-09:00,185,190
+current,27143,Legehar,mexico From West,08:00-08:15,337,292
+current,27143,Legehar,mexico From West,08:15-08:30,295,318
+current,27143,Legehar,mexico From West,08:30-08:45,305,311
+current,27143,Legehar,mexico From West,08:45-09:00,323,306
+current,27143,Legehar,beharaw From North,08:00-08:15,265,239
+current,27143,Legehar,beharaw From North,08:15-08:30,370,273
+current,27143,Legehar,beharaw From North,08:30-08:45,307,302
+current,27143,Legehar,beharaw From North,08:45-09:00,357,322
+current,27143,Legehar,stadium East,08:00-08:15,527,212
+current,27143,Legehar,stadium East,08:15-08:30,384,228
+current,27143,Legehar,stadium East,08:30-08:45,522,251
+current,27143,Legehar,stadium East,08:45-09:00,472,289
+current,27143,Legehar,cherkos From south,08:00-08:15,175,166
+current,27143,Legehar,cherkos From south,08:15-08:30,166,149
+current,27143,Legehar,cherkos From south,08:30-08:45,171,176
+current,27143,Legehar,cherkos From south,08:45-09:00,237,236
+proportional,23117,Saint Estifanos,STADIUM West,08:00-08:15,405,451
+proportional,23117,Saint Estifanos,STADIUM West,08:15-08:30,516,605
+proportional,23117,Saint Estifanos,STADIUM West,08:30-08:45,546,503
+proportional,23117,Saint Estifanos,STADIUM West,08:45-09:00,604,522
+proportional,23117,Saint Estifanos,4 KILO North,08:00-08:15,276,268
+proportional,23117,Saint Estifanos,4 KILO North,08:15-08:30,253,229
+proportional,23117,Saint Estifanos,4 KILO North,08:30-08:45,245,244
+proportional,23117,Saint Estifanos,4 KILO North,08:45-09:00,310,302
+proportional,23117,Saint Estifanos,Megenagna East,08:00-08:15,276,252
+proportional,23117,Saint Estifanos,Megenagna East,08:15-08:30,270,274
+proportional,23117,Saint Estifanos,Megenagna East,08:30-08:45,294,296
+proportional,23117,Saint Estifanos,Megenagna East,08:45-09:00,277,275
+proportional,23117,Saint Estifanos,BOLE South,08:00-08:15,312,273
+proportional,23117,Saint Estifanos,BOLE South,08:15-08:30,387,351
+proportional,23117,Saint Estifanos,BOLE South,08:30-08:45,290,313
+proportional,23117,Saint Estifanos,BOLE South,08:45-09:00,312,334
+proportional,23117,Saint Joseph,STADIUM From West,08:00-08:15,271,334
+proportional,23117,Saint Joseph,STADIUM From West,08:15-08:30,322,415
+proportional,23117,Saint Joseph,STADIUM From West,08:30-08:45,335,343
+proportional,23117,Saint Joseph,STADIUM From West,08:45-09:00,314,381
+proportional,23117,Saint Joseph,GION From North,08:00-08:15,209,171
+proportional,23117,Saint Joseph,GION From North,08:15-08:30,252,265
+proportional,23117,Saint Joseph,GION From North,08:30-08:45,209,217
+proportional,23117,Saint Joseph,GION From North,08:45-09:00,207,216
+proportional,23117,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,428
+proportional,23117,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,518
+proportional,23117,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,510
+proportional,23117,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,484
+proportional,23117,Saint Joseph,GOTERA From South,08:00-08:15,237,202
+proportional,23117,Saint Joseph,GOTERA From South,08:15-08:30,231,167
+proportional,23117,Saint Joseph,GOTERA From South,08:30-08:45,166,185
+proportional,23117,Saint Joseph,GOTERA From South,08:45-09:00,185,188
+proportional,23117,Legehar,mexico From West,08:00-08:15,337,292
+proportional,23117,Legehar,mexico From West,08:15-08:30,295,321
+proportional,23117,Legehar,mexico From West,08:30-08:45,305,303
+proportional,23117,Legehar,mexico From West,08:45-09:00,323,311
+proportional,23117,Legehar,beharaw From North,08:00-08:15,265,237
+proportional,23117,Legehar,beharaw From North,08:15-08:30,370,275
+proportional,23117,Legehar,beharaw From North,08:30-08:45,307,273
+proportional,23117,Legehar,beharaw From North,08:45-09:00,357,287
+proportional,23117,Legehar,stadium East,08:00-08:15,527,195
+proportional,23117,Legehar,stadium East,08:15-08:30,384,242
+proportional,23117,Legehar,stadium East,08:30-08:45,522,220
+proportional,23117,Legehar,stadium East,08:45-09:00,472,241
+proportional,23117,Legehar,cherkos From south,08:00-08:15,175,164
+proportional,23117,Legehar,cherkos From south,08:15-08:30,166,151
+proportional,23117,Legehar,cherkos From south,08:30-08:45,171,173
+proportional,23117,Legehar,cherkos From south,08:45-09:00,237,240
+proportional,24121,Saint Estifanos,STADIUM West,08:00-08:15,405,453
+proportional,24121,Saint Estifanos,STADIUM West,08:15-08:30,516,613
+proportional,24121,Saint Estifanos,STADIUM West,08:30-08:45,546,516
+proportional,24121,Saint Estifanos,STADIUM West,08:45-09:00,604,526
+proportional,24121,Saint Estifanos,4 KILO North,08:00-08:15,276,267
+proportional,24121,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+proportional,24121,Saint Estifanos,4 KILO North,08:30-08:45,245,249
+proportional,24121,Saint Estifanos,4 KILO North,08:45-09:00,310,289
+proportional,24121,Saint Estifanos,Megenagna East,08:00-08:15,276,242
+proportional,24121,Saint Estifanos,Megenagna East,08:15-08:30,270,277
+proportional,24121,Saint Estifanos,Megenagna East,08:30-08:45,294,271
+proportional,24121,Saint Estifanos,Megenagna East,08:45-09:00,277,274
+proportional,24121,Saint Estifanos,BOLE South,08:00-08:15,312,260
+proportional,24121,Saint Estifanos,BOLE South,08:15-08:30,387,338
+proportional,24121,Saint Estifanos,BOLE South,08:30-08:45,290,302
+proportional,24121,Saint Estifanos,BOLE South,08:45-09:00,312,320
+proportional,24121,Saint Joseph,STADIUM From West,08:00-08:15,271,337
+proportional,24121,Saint Joseph,STADIUM From West,08:15-08:30,322,428
+proportional,24121,Saint Joseph,STADIUM From West,08:30-08:45,335,361
+proportional,24121,Saint Joseph,STADIUM From West,08:45-09:00,314,385
+proportional,24121,Saint Joseph,GION From North,08:00-08:15,209,171
+proportional,24121,Saint Joseph,GION From North,08:15-08:30,252,265
+proportional,24121,Saint Joseph,GION From North,08:30-08:45,209,217
+proportional,24121,Saint Joseph,GION From North,08:45-09:00,207,216
+proportional,24121,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,392
+proportional,24121,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,505
+proportional,24121,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,463
+proportional,24121,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,490
+proportional,24121,Saint Joseph,GOTERA From South,08:00-08:15,237,203
+proportional,24121,Saint Joseph,GOTERA From South,08:15-08:30,231,166
+proportional,24121,Saint Joseph,GOTERA From South,08:30-08:45,166,185
+proportional,24121,Saint Joseph,GOTERA From South,08:45-09:00,185,185
+proportional,24121,Legehar,mexico From West,08:00-08:15,337,292
+proportional,24121,Legehar,mexico From West,08:15-08:30,295,322
+proportional,24121,Legehar,mexico From West,08:30-08:45,305,305
+proportional,24121,Legehar,mexico From West,08:45-09:00,323,312
+proportional,24121,Legehar,beharaw From North,08:00-08:15,265,239
+proportional,24121,Legehar,beharaw From North,08:15-08:30,370,290
+proportional,24121,Legehar,beharaw From North,08:30-08:45,307,299
+proportional,24121,Legehar,beharaw From North,08:45-09:00,357,293
+proportional,24121,Legehar,stadium East,08:00-08:15,527,164
+proportional,24121,Legehar,stadium East,08:15-08:30,384,237
+proportional,24121,Legehar,stadium East,08:30-08:45,522,224
+proportional,24121,Legehar,stadium East,08:45-09:00,472,234
+proportional,24121,Legehar,cherkos From south,08:00-08:15,175,163
+proportional,24121,Legehar,cherkos From south,08:15-08:30,166,153
+proportional,24121,Legehar,cherkos From south,08:30-08:45,171,172
+proportional,24121,Legehar,cherkos From south,08:45-09:00,237,237
+proportional,25127,Saint Estifanos,STADIUM West,08:00-08:15,405,453
+proportional,25127,Saint Estifanos,STADIUM West,08:15-08:30,516,576
+proportional,25127,Saint Estifanos,STADIUM West,08:30-08:45,546,503
+proportional,25127,Saint Estifanos,STADIUM West,08:45-09:00,604,524
+proportional,25127,Saint Estifanos,4 KILO North,08:00-08:15,276,267
+proportional,25127,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+proportional,25127,Saint Estifanos,4 KILO North,08:30-08:45,245,249
+proportional,25127,Saint Estifanos,4 KILO North,08:45-09:00,310,298
+proportional,25127,Saint Estifanos,Megenagna East,08:00-08:15,276,253
+proportional,25127,Saint Estifanos,Megenagna East,08:15-08:30,270,273
+proportional,25127,Saint Estifanos,Megenagna East,08:30-08:45,294,297
+proportional,25127,Saint Estifanos,Megenagna East,08:45-09:00,277,276
+proportional,25127,Saint Estifanos,BOLE South,08:00-08:15,312,276
+proportional,25127,Saint Estifanos,BOLE South,08:15-08:30,387,342
+proportional,25127,Saint Estifanos,BOLE South,08:30-08:45,290,324
+proportional,25127,Saint Estifanos,BOLE South,08:45-09:00,312,331
+proportional,25127,Saint Joseph,STADIUM From West,08:00-08:15,271,336
+proportional,25127,Saint Joseph,STADIUM From West,08:15-08:30,322,398
+proportional,25127,Saint Joseph,STADIUM From West,08:30-08:45,335,331
+proportional,25127,Saint Joseph,STADIUM From West,08:45-09:00,314,379
+proportional,25127,Saint Joseph,GION From North,08:00-08:15,209,171
+proportional,25127,Saint Joseph,GION From North,08:15-08:30,252,263
+proportional,25127,Saint Joseph,GION From North,08:30-08:45,209,218
+proportional,25127,Saint Joseph,GION From North,08:45-09:00,207,215
+proportional,25127,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,423
+proportional,25127,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,524
+proportional,25127,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,517
+proportional,25127,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,487
+proportional,25127,Saint Joseph,GOTERA From South,08:00-08:15,237,200
+proportional,25127,Saint Joseph,GOTERA From South,08:15-08:30,231,166
+proportional,25127,Saint Joseph,GOTERA From South,08:30-08:45,166,187
+proportional,25127,Saint Joseph,GOTERA From South,08:45-09:00,185,186
+proportional,25127,Legehar,mexico From West,08:00-08:15,337,292
+proportional,25127,Legehar,mexico From West,08:15-08:30,295,320
+proportional,25127,Legehar,mexico From West,08:30-08:45,305,305
+proportional,25127,Legehar,mexico From West,08:45-09:00,323,311
+proportional,25127,Legehar,beharaw From North,08:00-08:15,265,235
+proportional,25127,Legehar,beharaw From North,08:15-08:30,370,254
+proportional,25127,Legehar,beharaw From North,08:30-08:45,307,267
+proportional,25127,Legehar,beharaw From North,08:45-09:00,357,282
+proportional,25127,Legehar,stadium East,08:00-08:15,527,189
+proportional,25127,Legehar,stadium East,08:15-08:30,384,252
+proportional,25127,Legehar,stadium East,08:30-08:45,522,227
+proportional,25127,Legehar,stadium East,08:45-09:00,472,239
+proportional,25127,Legehar,cherkos From south,08:00-08:15,175,163
+proportional,25127,Legehar,cherkos From south,08:15-08:30,166,154
+proportional,25127,Legehar,cherkos From south,08:30-08:45,171,171
+proportional,25127,Legehar,cherkos From south,08:45-09:00,237,240
+proportional,26141,Saint Estifanos,STADIUM West,08:00-08:15,405,454
+proportional,26141,Saint Estifanos,STADIUM West,08:15-08:30,516,595
+proportional,26141,Saint Estifanos,STADIUM West,08:30-08:45,546,511
+proportional,26141,Saint Estifanos,STADIUM West,08:45-09:00,604,514
+proportional,26141,Saint Estifanos,4 KILO North,08:00-08:15,276,266
+proportional,26141,Saint Estifanos,4 KILO North,08:15-08:30,253,227
+proportional,26141,Saint Estifanos,4 KILO North,08:30-08:45,245,249
+proportional,26141,Saint Estifanos,4 KILO North,08:45-09:00,310,289
+proportional,26141,Saint Estifanos,Megenagna East,08:00-08:15,276,253
+proportional,26141,Saint Estifanos,Megenagna East,08:15-08:30,270,273
+proportional,26141,Saint Estifanos,Megenagna East,08:30-08:45,294,299
+proportional,26141,Saint Estifanos,Megenagna East,08:45-09:00,277,264
+proportional,26141,Saint Estifanos,BOLE South,08:00-08:15,312,269
+proportional,26141,Saint Estifanos,BOLE South,08:15-08:30,387,349
+proportional,26141,Saint Estifanos,BOLE South,08:30-08:45,290,321
+proportional,26141,Saint Estifanos,BOLE South,08:45-09:00,312,331
+proportional,26141,Saint Joseph,STADIUM From West,08:00-08:15,271,338
+proportional,26141,Saint Joseph,STADIUM From West,08:15-08:30,322,408
+proportional,26141,Saint Joseph,STADIUM From West,08:30-08:45,335,346
+proportional,26141,Saint Joseph,STADIUM From West,08:45-09:00,314,376
+proportional,26141,Saint Joseph,GION From North,08:00-08:15,209,171
+proportional,26141,Saint Joseph,GION From North,08:15-08:30,252,265
+proportional,26141,Saint Joseph,GION From North,08:30-08:45,209,217
+proportional,26141,Saint Joseph,GION From North,08:45-09:00,207,215
+proportional,26141,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,430
+proportional,26141,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,516
+proportional,26141,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,503
+proportional,26141,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,476
+proportional,26141,Saint Joseph,GOTERA From South,08:00-08:15,237,200
+proportional,26141,Saint Joseph,GOTERA From South,08:15-08:30,231,167
+proportional,26141,Saint Joseph,GOTERA From South,08:30-08:45,166,183
+proportional,26141,Saint Joseph,GOTERA From South,08:45-09:00,185,186
+proportional,26141,Legehar,mexico From West,08:00-08:15,337,291
+proportional,26141,Legehar,mexico From West,08:15-08:30,295,323
+proportional,26141,Legehar,mexico From West,08:30-08:45,305,304
+proportional,26141,Legehar,mexico From West,08:45-09:00,323,310
+proportional,26141,Legehar,beharaw From North,08:00-08:15,265,237
+proportional,26141,Legehar,beharaw From North,08:15-08:30,370,266
+proportional,26141,Legehar,beharaw From North,08:30-08:45,307,277
+proportional,26141,Legehar,beharaw From North,08:45-09:00,357,286
+proportional,26141,Legehar,stadium East,08:00-08:15,527,193
+proportional,26141,Legehar,stadium East,08:15-08:30,384,246
+proportional,26141,Legehar,stadium East,08:30-08:45,522,220
+proportional,26141,Legehar,stadium East,08:45-09:00,472,232
+proportional,26141,Legehar,cherkos From south,08:00-08:15,175,164
+proportional,26141,Legehar,cherkos From south,08:15-08:30,166,152
+proportional,26141,Legehar,cherkos From south,08:30-08:45,171,172
+proportional,26141,Legehar,cherkos From south,08:45-09:00,237,240
+proportional,27143,Saint Estifanos,STADIUM West,08:00-08:15,405,449
+proportional,27143,Saint Estifanos,STADIUM West,08:15-08:30,516,598
+proportional,27143,Saint Estifanos,STADIUM West,08:30-08:45,546,509
+proportional,27143,Saint Estifanos,STADIUM West,08:45-09:00,604,524
+proportional,27143,Saint Estifanos,4 KILO North,08:00-08:15,276,267
+proportional,27143,Saint Estifanos,4 KILO North,08:15-08:30,253,228
+proportional,27143,Saint Estifanos,4 KILO North,08:30-08:45,245,246
+proportional,27143,Saint Estifanos,4 KILO North,08:45-09:00,310,300
+proportional,27143,Saint Estifanos,Megenagna East,08:00-08:15,276,253
+proportional,27143,Saint Estifanos,Megenagna East,08:15-08:30,270,273
+proportional,27143,Saint Estifanos,Megenagna East,08:30-08:45,294,297
+proportional,27143,Saint Estifanos,Megenagna East,08:45-09:00,277,278
+proportional,27143,Saint Estifanos,BOLE South,08:00-08:15,312,272
+proportional,27143,Saint Estifanos,BOLE South,08:15-08:30,387,337
+proportional,27143,Saint Estifanos,BOLE South,08:30-08:45,290,318
+proportional,27143,Saint Estifanos,BOLE South,08:45-09:00,312,339
+proportional,27143,Saint Joseph,STADIUM From West,08:00-08:15,271,333
+proportional,27143,Saint Joseph,STADIUM From West,08:15-08:30,322,412
+proportional,27143,Saint Joseph,STADIUM From West,08:30-08:45,335,340
+proportional,27143,Saint Joseph,STADIUM From West,08:45-09:00,314,386
+proportional,27143,Saint Joseph,GION From North,08:00-08:15,209,171
+proportional,27143,Saint Joseph,GION From North,08:15-08:30,252,265
+proportional,27143,Saint Joseph,GION From North,08:30-08:45,209,217
+proportional,27143,Saint Joseph,GION From North,08:45-09:00,207,215
+proportional,27143,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,430
+proportional,27143,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,501
+proportional,27143,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,506
+proportional,27143,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,502
+proportional,27143,Saint Joseph,GOTERA From South,08:00-08:15,237,204
+proportional,27143,Saint Joseph,GOTERA From South,08:15-08:30,231,165
+proportional,27143,Saint Joseph,GOTERA From South,08:30-08:45,166,184
+proportional,27143,Saint Joseph,GOTERA From South,08:45-09:00,185,183
+proportional,27143,Legehar,mexico From West,08:00-08:15,337,292
+proportional,27143,Legehar,mexico From West,08:15-08:30,295,321
+proportional,27143,Legehar,mexico From West,08:30-08:45,305,305
+proportional,27143,Legehar,mexico From West,08:45-09:00,323,311
+proportional,27143,Legehar,beharaw From North,08:00-08:15,265,235
+proportional,27143,Legehar,beharaw From North,08:15-08:30,370,273
+proportional,27143,Legehar,beharaw From North,08:30-08:45,307,269
+proportional,27143,Legehar,beharaw From North,08:45-09:00,357,288
+proportional,27143,Legehar,stadium East,08:00-08:15,527,189
+proportional,27143,Legehar,stadium East,08:15-08:30,384,232
+proportional,27143,Legehar,stadium East,08:30-08:45,522,241
+proportional,27143,Legehar,stadium East,08:45-09:00,472,236
+proportional,27143,Legehar,cherkos From south,08:00-08:15,175,164
+proportional,27143,Legehar,cherkos From south,08:15-08:30,166,152
+proportional,27143,Legehar,cherkos From south,08:30-08:45,171,172
+proportional,27143,Legehar,cherkos From south,08:45-09:00,237,240
+reconciled,23117,Saint Estifanos,STADIUM West,08:00-08:15,405,379
+reconciled,23117,Saint Estifanos,STADIUM West,08:15-08:30,516,515
+reconciled,23117,Saint Estifanos,STADIUM West,08:30-08:45,546,457
+reconciled,23117,Saint Estifanos,STADIUM West,08:45-09:00,604,498
+reconciled,23117,Saint Estifanos,4 KILO North,08:00-08:15,276,265
+reconciled,23117,Saint Estifanos,4 KILO North,08:15-08:30,253,225
+reconciled,23117,Saint Estifanos,4 KILO North,08:30-08:45,245,258
+reconciled,23117,Saint Estifanos,4 KILO North,08:45-09:00,310,294
+reconciled,23117,Saint Estifanos,Megenagna East,08:00-08:15,276,234
+reconciled,23117,Saint Estifanos,Megenagna East,08:15-08:30,270,292
+reconciled,23117,Saint Estifanos,Megenagna East,08:30-08:45,294,282
+reconciled,23117,Saint Estifanos,Megenagna East,08:45-09:00,277,257
+reconciled,23117,Saint Estifanos,BOLE South,08:00-08:15,312,266
+reconciled,23117,Saint Estifanos,BOLE South,08:15-08:30,387,227
+reconciled,23117,Saint Estifanos,BOLE South,08:30-08:45,290,264
+reconciled,23117,Saint Estifanos,BOLE South,08:45-09:00,312,212
+reconciled,23117,Saint Joseph,STADIUM From West,08:00-08:15,271,241
+reconciled,23117,Saint Joseph,STADIUM From West,08:15-08:30,322,312
+reconciled,23117,Saint Joseph,STADIUM From West,08:30-08:45,335,295
+reconciled,23117,Saint Joseph,STADIUM From West,08:45-09:00,314,352
+reconciled,23117,Saint Joseph,GION From North,08:00-08:15,209,171
+reconciled,23117,Saint Joseph,GION From North,08:15-08:30,252,266
+reconciled,23117,Saint Joseph,GION From North,08:30-08:45,209,215
+reconciled,23117,Saint Joseph,GION From North,08:45-09:00,207,217
+reconciled,23117,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,399
+reconciled,23117,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,493
+reconciled,23117,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,422
+reconciled,23117,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,435
+reconciled,23117,Saint Joseph,GOTERA From South,08:00-08:15,237,208
+reconciled,23117,Saint Joseph,GOTERA From South,08:15-08:30,231,174
+reconciled,23117,Saint Joseph,GOTERA From South,08:30-08:45,166,187
+reconciled,23117,Saint Joseph,GOTERA From South,08:45-09:00,185,189
+reconciled,23117,Legehar,mexico From West,08:00-08:15,337,289
+reconciled,23117,Legehar,mexico From West,08:15-08:30,295,322
+reconciled,23117,Legehar,mexico From West,08:30-08:45,305,309
+reconciled,23117,Legehar,mexico From West,08:45-09:00,323,306
+reconciled,23117,Legehar,beharaw From North,08:00-08:15,265,234
+reconciled,23117,Legehar,beharaw From North,08:15-08:30,370,262
+reconciled,23117,Legehar,beharaw From North,08:30-08:45,307,285
+reconciled,23117,Legehar,beharaw From North,08:45-09:00,357,321
+reconciled,23117,Legehar,stadium East,08:00-08:15,527,257
+reconciled,23117,Legehar,stadium East,08:15-08:30,384,365
+reconciled,23117,Legehar,stadium East,08:30-08:45,522,326
+reconciled,23117,Legehar,stadium East,08:45-09:00,472,355
+reconciled,23117,Legehar,cherkos From south,08:00-08:15,175,165
+reconciled,23117,Legehar,cherkos From south,08:15-08:30,166,151
+reconciled,23117,Legehar,cherkos From south,08:30-08:45,171,175
+reconciled,23117,Legehar,cherkos From south,08:45-09:00,237,234
+reconciled,24121,Saint Estifanos,STADIUM West,08:00-08:15,405,382
+reconciled,24121,Saint Estifanos,STADIUM West,08:15-08:30,516,512
+reconciled,24121,Saint Estifanos,STADIUM West,08:30-08:45,546,455
+reconciled,24121,Saint Estifanos,STADIUM West,08:45-09:00,604,504
+reconciled,24121,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+reconciled,24121,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+reconciled,24121,Saint Estifanos,4 KILO North,08:30-08:45,245,258
+reconciled,24121,Saint Estifanos,4 KILO North,08:45-09:00,310,293
+reconciled,24121,Saint Estifanos,Megenagna East,08:00-08:15,276,238
+reconciled,24121,Saint Estifanos,Megenagna East,08:15-08:30,270,287
+reconciled,24121,Saint Estifanos,Megenagna East,08:30-08:45,294,279
+reconciled,24121,Saint Estifanos,Megenagna East,08:45-09:00,277,248
+reconciled,24121,Saint Estifanos,BOLE South,08:00-08:15,312,255
+reconciled,24121,Saint Estifanos,BOLE South,08:15-08:30,387,232
+reconciled,24121,Saint Estifanos,BOLE South,08:30-08:45,290,284
+reconciled,24121,Saint Estifanos,BOLE South,08:45-09:00,312,193
+reconciled,24121,Saint Joseph,STADIUM From West,08:00-08:15,271,252
+reconciled,24121,Saint Joseph,STADIUM From West,08:15-08:30,322,301
+reconciled,24121,Saint Joseph,STADIUM From West,08:30-08:45,335,297
+reconciled,24121,Saint Joseph,STADIUM From West,08:45-09:00,314,349
+reconciled,24121,Saint Joseph,GION From North,08:00-08:15,209,171
+reconciled,24121,Saint Joseph,GION From North,08:15-08:30,252,264
+reconciled,24121,Saint Joseph,GION From North,08:30-08:45,209,217
+reconciled,24121,Saint Joseph,GION From North,08:45-09:00,207,216
+reconciled,24121,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,400
+reconciled,24121,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,486
+reconciled,24121,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,421
+reconciled,24121,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,436
+reconciled,24121,Saint Joseph,GOTERA From South,08:00-08:15,237,204
+reconciled,24121,Saint Joseph,GOTERA From South,08:15-08:30,231,170
+reconciled,24121,Saint Joseph,GOTERA From South,08:30-08:45,166,188
+reconciled,24121,Saint Joseph,GOTERA From South,08:45-09:00,185,192
+reconciled,24121,Legehar,mexico From West,08:00-08:15,337,292
+reconciled,24121,Legehar,mexico From West,08:15-08:30,295,320
+reconciled,24121,Legehar,mexico From West,08:30-08:45,305,309
+reconciled,24121,Legehar,mexico From West,08:45-09:00,323,307
+reconciled,24121,Legehar,beharaw From North,08:00-08:15,265,227
+reconciled,24121,Legehar,beharaw From North,08:15-08:30,370,270
+reconciled,24121,Legehar,beharaw From North,08:30-08:45,307,277
+reconciled,24121,Legehar,beharaw From North,08:45-09:00,357,310
+reconciled,24121,Legehar,stadium East,08:00-08:15,527,251
+reconciled,24121,Legehar,stadium East,08:15-08:30,384,368
+reconciled,24121,Legehar,stadium East,08:30-08:45,522,327
+reconciled,24121,Legehar,stadium East,08:45-09:00,472,348
+reconciled,24121,Legehar,cherkos From south,08:00-08:15,175,166
+reconciled,24121,Legehar,cherkos From south,08:15-08:30,166,150
+reconciled,24121,Legehar,cherkos From south,08:30-08:45,171,175
+reconciled,24121,Legehar,cherkos From south,08:45-09:00,237,235
+reconciled,25127,Saint Estifanos,STADIUM West,08:00-08:15,405,382
+reconciled,25127,Saint Estifanos,STADIUM West,08:15-08:30,516,501
+reconciled,25127,Saint Estifanos,STADIUM West,08:30-08:45,546,469
+reconciled,25127,Saint Estifanos,STADIUM West,08:45-09:00,604,493
+reconciled,25127,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+reconciled,25127,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+reconciled,25127,Saint Estifanos,4 KILO North,08:30-08:45,245,257
+reconciled,25127,Saint Estifanos,4 KILO North,08:45-09:00,310,303
+reconciled,25127,Saint Estifanos,Megenagna East,08:00-08:15,276,235
+reconciled,25127,Saint Estifanos,Megenagna East,08:15-08:30,270,291
+reconciled,25127,Saint Estifanos,Megenagna East,08:30-08:45,294,293
+reconciled,25127,Saint Estifanos,Megenagna East,08:45-09:00,277,267
+reconciled,25127,Saint Estifanos,BOLE South,08:00-08:15,312,259
+reconciled,25127,Saint Estifanos,BOLE South,08:15-08:30,387,236
+reconciled,25127,Saint Estifanos,BOLE South,08:30-08:45,290,260
+reconciled,25127,Saint Estifanos,BOLE South,08:45-09:00,312,221
+reconciled,25127,Saint Joseph,STADIUM From West,08:00-08:15,271,248
+reconciled,25127,Saint Joseph,STADIUM From West,08:15-08:30,322,299
+reconciled,25127,Saint Joseph,STADIUM From West,08:30-08:45,335,302
+reconciled,25127,Saint Joseph,STADIUM From West,08:45-09:00,314,344
+reconciled,25127,Saint Joseph,GION From North,08:00-08:15,209,172
+reconciled,25127,Saint Joseph,GION From North,08:15-08:30,252,263
+reconciled,25127,Saint Joseph,GION From North,08:30-08:45,209,217
+reconciled,25127,Saint Joseph,GION From North,08:45-09:00,207,215
+reconciled,25127,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,384
+reconciled,25127,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,492
+reconciled,25127,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,454
+reconciled,25127,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,445
+reconciled,25127,Saint Joseph,GOTERA From South,08:00-08:15,237,200
+reconciled,25127,Saint Joseph,GOTERA From South,08:15-08:30,231,176
+reconciled,25127,Saint Joseph,GOTERA From South,08:30-08:45,166,190
+reconciled,25127,Saint Joseph,GOTERA From South,08:45-09:00,185,187
+reconciled,25127,Legehar,mexico From West,08:00-08:15,337,291
+reconciled,25127,Legehar,mexico From West,08:15-08:30,295,320
+reconciled,25127,Legehar,mexico From West,08:30-08:45,305,310
+reconciled,25127,Legehar,mexico From West,08:45-09:00,323,306
+reconciled,25127,Legehar,beharaw From North,08:00-08:15,265,225
+reconciled,25127,Legehar,beharaw From North,08:15-08:30,370,255
+reconciled,25127,Legehar,beharaw From North,08:30-08:45,307,307
+reconciled,25127,Legehar,beharaw From North,08:45-09:00,357,292
+reconciled,25127,Legehar,stadium East,08:00-08:15,527,254
+reconciled,25127,Legehar,stadium East,08:15-08:30,384,358
+reconciled,25127,Legehar,stadium East,08:30-08:45,522,343
+reconciled,25127,Legehar,stadium East,08:45-09:00,472,349
+reconciled,25127,Legehar,cherkos From south,08:00-08:15,175,165
+reconciled,25127,Legehar,cherkos From south,08:15-08:30,166,152
+reconciled,25127,Legehar,cherkos From south,08:30-08:45,171,174
+reconciled,25127,Legehar,cherkos From south,08:45-09:00,237,236
+reconciled,26141,Saint Estifanos,STADIUM West,08:00-08:15,405,383
+reconciled,26141,Saint Estifanos,STADIUM West,08:15-08:30,516,517
+reconciled,26141,Saint Estifanos,STADIUM West,08:30-08:45,546,455
+reconciled,26141,Saint Estifanos,STADIUM West,08:45-09:00,604,498
+reconciled,26141,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+reconciled,26141,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+reconciled,26141,Saint Estifanos,4 KILO North,08:30-08:45,245,259
+reconciled,26141,Saint Estifanos,4 KILO North,08:45-09:00,310,298
+reconciled,26141,Saint Estifanos,Megenagna East,08:00-08:15,276,235
+reconciled,26141,Saint Estifanos,Megenagna East,08:15-08:30,270,280
+reconciled,26141,Saint Estifanos,Megenagna East,08:30-08:45,294,272
+reconciled,26141,Saint Estifanos,Megenagna East,08:45-09:00,277,265
+reconciled,26141,Saint Estifanos,BOLE South,08:00-08:15,312,261
+reconciled,26141,Saint Estifanos,BOLE South,08:15-08:30,387,257
+reconciled,26141,Saint Estifanos,BOLE South,08:30-08:45,290,265
+reconciled,26141,Saint Estifanos,BOLE South,08:45-09:00,312,205
+reconciled,26141,Saint Joseph,STADIUM From West,08:00-08:15,271,250
+reconciled,26141,Saint Joseph,STADIUM From West,08:15-08:30,322,319
+reconciled,26141,Saint Joseph,STADIUM From West,08:30-08:45,335,288
+reconciled,26141,Saint Joseph,STADIUM From West,08:45-09:00,314,339
+reconciled,26141,Saint Joseph,GION From North,08:00-08:15,209,171
+reconciled,26141,Saint Joseph,GION From North,08:15-08:30,252,263
+reconciled,26141,Saint Joseph,GION From North,08:30-08:45,209,218
+reconciled,26141,Saint Joseph,GION From North,08:45-09:00,207,217
+reconciled,26141,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,398
+reconciled,26141,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,476
+reconciled,26141,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,427
+reconciled,26141,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,456
+reconciled,26141,Saint Joseph,GOTERA From South,08:00-08:15,237,207
+reconciled,26141,Saint Joseph,GOTERA From South,08:15-08:30,231,176
+reconciled,26141,Saint Joseph,GOTERA From South,08:30-08:45,166,187
+reconciled,26141,Saint Joseph,GOTERA From South,08:45-09:00,185,186
+reconciled,26141,Legehar,mexico From West,08:00-08:15,337,290
+reconciled,26141,Legehar,mexico From West,08:15-08:30,295,322
+reconciled,26141,Legehar,mexico From West,08:30-08:45,305,309
+reconciled,26141,Legehar,mexico From West,08:45-09:00,323,307
+reconciled,26141,Legehar,beharaw From North,08:00-08:15,265,235
+reconciled,26141,Legehar,beharaw From North,08:15-08:30,370,287
+reconciled,26141,Legehar,beharaw From North,08:30-08:45,307,284
+reconciled,26141,Legehar,beharaw From North,08:45-09:00,357,289
+reconciled,26141,Legehar,stadium East,08:00-08:15,527,261
+reconciled,26141,Legehar,stadium East,08:15-08:30,384,356
+reconciled,26141,Legehar,stadium East,08:30-08:45,522,326
+reconciled,26141,Legehar,stadium East,08:45-09:00,472,360
+reconciled,26141,Legehar,cherkos From south,08:00-08:15,175,166
+reconciled,26141,Legehar,cherkos From south,08:15-08:30,166,149
+reconciled,26141,Legehar,cherkos From south,08:30-08:45,171,176
+reconciled,26141,Legehar,cherkos From south,08:45-09:00,237,235
+reconciled,27143,Saint Estifanos,STADIUM West,08:00-08:15,405,378
+reconciled,27143,Saint Estifanos,STADIUM West,08:15-08:30,516,518
+reconciled,27143,Saint Estifanos,STADIUM West,08:30-08:45,546,462
+reconciled,27143,Saint Estifanos,STADIUM West,08:45-09:00,604,496
+reconciled,27143,Saint Estifanos,4 KILO North,08:00-08:15,276,265
+reconciled,27143,Saint Estifanos,4 KILO North,08:15-08:30,253,225
+reconciled,27143,Saint Estifanos,4 KILO North,08:30-08:45,245,258
+reconciled,27143,Saint Estifanos,4 KILO North,08:45-09:00,310,292
+reconciled,27143,Saint Estifanos,Megenagna East,08:00-08:15,276,242
+reconciled,27143,Saint Estifanos,Megenagna East,08:15-08:30,270,279
+reconciled,27143,Saint Estifanos,Megenagna East,08:30-08:45,294,290
+reconciled,27143,Saint Estifanos,Megenagna East,08:45-09:00,277,270
+reconciled,27143,Saint Estifanos,BOLE South,08:00-08:15,312,267
+reconciled,27143,Saint Estifanos,BOLE South,08:15-08:30,387,251
+reconciled,27143,Saint Estifanos,BOLE South,08:30-08:45,290,263
+reconciled,27143,Saint Estifanos,BOLE South,08:45-09:00,312,169
+reconciled,27143,Saint Joseph,STADIUM From West,08:00-08:15,271,245
+reconciled,27143,Saint Joseph,STADIUM From West,08:15-08:30,322,311
+reconciled,27143,Saint Joseph,STADIUM From West,08:30-08:45,335,301
+reconciled,27143,Saint Joseph,STADIUM From West,08:45-09:00,314,343
+reconciled,27143,Saint Joseph,GION From North,08:00-08:15,209,171
+reconciled,27143,Saint Joseph,GION From North,08:15-08:30,252,265
+reconciled,27143,Saint Joseph,GION From North,08:30-08:45,209,216
+reconciled,27143,Saint Joseph,GION From North,08:45-09:00,207,214
+reconciled,27143,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,410
+reconciled,27143,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,484
+reconciled,27143,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,424
+reconciled,27143,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,426
+reconciled,27143,Saint Joseph,GOTERA From South,08:00-08:15,237,205
+reconciled,27143,Saint Joseph,GOTERA From South,08:15-08:30,231,175
+reconciled,27143,Saint Joseph,GOTERA From South,08:30-08:45,166,187
+reconciled,27143,Saint Joseph,GOTERA From South,08:45-09:00,185,189
+reconciled,27143,Legehar,mexico From West,08:00-08:15,337,291
+reconciled,27143,Legehar,mexico From West,08:15-08:30,295,319
+reconciled,27143,Legehar,mexico From West,08:30-08:45,305,311
+reconciled,27143,Legehar,mexico From West,08:45-09:00,323,307
+reconciled,27143,Legehar,beharaw From North,08:00-08:15,265,233
+reconciled,27143,Legehar,beharaw From North,08:15-08:30,370,270
+reconciled,27143,Legehar,beharaw From North,08:30-08:45,307,301
+reconciled,27143,Legehar,beharaw From North,08:45-09:00,357,307
+reconciled,27143,Legehar,stadium East,08:00-08:15,527,258
+reconciled,27143,Legehar,stadium East,08:15-08:30,384,359
+reconciled,27143,Legehar,stadium East,08:30-08:45,522,347
+reconciled,27143,Legehar,stadium East,08:45-09:00,472,336
+reconciled,27143,Legehar,cherkos From south,08:00-08:15,175,165
+reconciled,27143,Legehar,cherkos From south,08:15-08:30,166,151
+reconciled,27143,Legehar,cherkos From south,08:30-08:45,171,175
+reconciled,27143,Legehar,cherkos From south,08:45-09:00,237,233
+sensitivity,23117,Saint Estifanos,STADIUM West,08:00-08:15,405,385
+sensitivity,23117,Saint Estifanos,STADIUM West,08:15-08:30,516,528
+sensitivity,23117,Saint Estifanos,STADIUM West,08:30-08:45,546,445
+sensitivity,23117,Saint Estifanos,STADIUM West,08:45-09:00,604,494
+sensitivity,23117,Saint Estifanos,4 KILO North,08:00-08:15,276,265
+sensitivity,23117,Saint Estifanos,4 KILO North,08:15-08:30,253,225
+sensitivity,23117,Saint Estifanos,4 KILO North,08:30-08:45,245,258
+sensitivity,23117,Saint Estifanos,4 KILO North,08:45-09:00,310,293
+sensitivity,23117,Saint Estifanos,Megenagna East,08:00-08:15,276,234
+sensitivity,23117,Saint Estifanos,Megenagna East,08:15-08:30,270,280
+sensitivity,23117,Saint Estifanos,Megenagna East,08:30-08:45,294,271
+sensitivity,23117,Saint Estifanos,Megenagna East,08:45-09:00,277,270
+sensitivity,23117,Saint Estifanos,BOLE South,08:00-08:15,312,257
+sensitivity,23117,Saint Estifanos,BOLE South,08:15-08:30,387,195
+sensitivity,23117,Saint Estifanos,BOLE South,08:30-08:45,290,223
+sensitivity,23117,Saint Estifanos,BOLE South,08:45-09:00,312,212
+sensitivity,23117,Saint Joseph,STADIUM From West,08:00-08:15,271,251
+sensitivity,23117,Saint Joseph,STADIUM From West,08:15-08:30,322,327
+sensitivity,23117,Saint Joseph,STADIUM From West,08:30-08:45,335,285
+sensitivity,23117,Saint Joseph,STADIUM From West,08:45-09:00,314,333
+sensitivity,23117,Saint Joseph,GION From North,08:00-08:15,209,171
+sensitivity,23117,Saint Joseph,GION From North,08:15-08:30,252,266
+sensitivity,23117,Saint Joseph,GION From North,08:30-08:45,209,215
+sensitivity,23117,Saint Joseph,GION From North,08:45-09:00,207,217
+sensitivity,23117,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,393
+sensitivity,23117,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,439
+sensitivity,23117,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,415
+sensitivity,23117,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,429
+sensitivity,23117,Saint Joseph,GOTERA From South,08:00-08:15,237,207
+sensitivity,23117,Saint Joseph,GOTERA From South,08:15-08:30,231,178
+sensitivity,23117,Saint Joseph,GOTERA From South,08:30-08:45,166,180
+sensitivity,23117,Saint Joseph,GOTERA From South,08:45-09:00,185,194
+sensitivity,23117,Legehar,mexico From West,08:00-08:15,337,289
+sensitivity,23117,Legehar,mexico From West,08:15-08:30,295,322
+sensitivity,23117,Legehar,mexico From West,08:30-08:45,305,309
+sensitivity,23117,Legehar,mexico From West,08:45-09:00,323,307
+sensitivity,23117,Legehar,beharaw From North,08:00-08:15,265,238
+sensitivity,23117,Legehar,beharaw From North,08:15-08:30,370,263
+sensitivity,23117,Legehar,beharaw From North,08:30-08:45,307,300
+sensitivity,23117,Legehar,beharaw From North,08:45-09:00,357,296
+sensitivity,23117,Legehar,stadium East,08:00-08:15,527,256
+sensitivity,23117,Legehar,stadium East,08:15-08:30,384,359
+sensitivity,23117,Legehar,stadium East,08:30-08:45,522,309
+sensitivity,23117,Legehar,stadium East,08:45-09:00,472,358
+sensitivity,23117,Legehar,cherkos From south,08:00-08:15,175,165
+sensitivity,23117,Legehar,cherkos From south,08:15-08:30,166,150
+sensitivity,23117,Legehar,cherkos From south,08:30-08:45,171,176
+sensitivity,23117,Legehar,cherkos From south,08:45-09:00,237,233
+sensitivity,24121,Saint Estifanos,STADIUM West,08:00-08:15,405,393
+sensitivity,24121,Saint Estifanos,STADIUM West,08:15-08:30,516,514
+sensitivity,24121,Saint Estifanos,STADIUM West,08:30-08:45,546,447
+sensitivity,24121,Saint Estifanos,STADIUM West,08:45-09:00,604,491
+sensitivity,24121,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+sensitivity,24121,Saint Estifanos,4 KILO North,08:15-08:30,253,227
+sensitivity,24121,Saint Estifanos,4 KILO North,08:30-08:45,245,257
+sensitivity,24121,Saint Estifanos,4 KILO North,08:45-09:00,310,293
+sensitivity,24121,Saint Estifanos,Megenagna East,08:00-08:15,276,242
+sensitivity,24121,Saint Estifanos,Megenagna East,08:15-08:30,270,279
+sensitivity,24121,Saint Estifanos,Megenagna East,08:30-08:45,294,288
+sensitivity,24121,Saint Estifanos,Megenagna East,08:45-09:00,277,258
+sensitivity,24121,Saint Estifanos,BOLE South,08:00-08:15,312,253
+sensitivity,24121,Saint Estifanos,BOLE South,08:15-08:30,387,190
+sensitivity,24121,Saint Estifanos,BOLE South,08:30-08:45,290,261
+sensitivity,24121,Saint Estifanos,BOLE South,08:45-09:00,312,217
+sensitivity,24121,Saint Joseph,STADIUM From West,08:00-08:15,271,263
+sensitivity,24121,Saint Joseph,STADIUM From West,08:15-08:30,322,306
+sensitivity,24121,Saint Joseph,STADIUM From West,08:30-08:45,335,288
+sensitivity,24121,Saint Joseph,STADIUM From West,08:45-09:00,314,333
+sensitivity,24121,Saint Joseph,GION From North,08:00-08:15,209,171
+sensitivity,24121,Saint Joseph,GION From North,08:15-08:30,252,267
+sensitivity,24121,Saint Joseph,GION From North,08:30-08:45,209,214
+sensitivity,24121,Saint Joseph,GION From North,08:45-09:00,207,216
+sensitivity,24121,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,400
+sensitivity,24121,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,449
+sensitivity,24121,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,438
+sensitivity,24121,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,432
+sensitivity,24121,Saint Joseph,GOTERA From South,08:00-08:15,237,204
+sensitivity,24121,Saint Joseph,GOTERA From South,08:15-08:30,231,175
+sensitivity,24121,Saint Joseph,GOTERA From South,08:30-08:45,166,186
+sensitivity,24121,Saint Joseph,GOTERA From South,08:45-09:00,185,194
+sensitivity,24121,Legehar,mexico From West,08:00-08:15,337,291
+sensitivity,24121,Legehar,mexico From West,08:15-08:30,295,321
+sensitivity,24121,Legehar,mexico From West,08:30-08:45,305,309
+sensitivity,24121,Legehar,mexico From West,08:45-09:00,323,307
+sensitivity,24121,Legehar,beharaw From North,08:00-08:15,265,237
+sensitivity,24121,Legehar,beharaw From North,08:15-08:30,370,254
+sensitivity,24121,Legehar,beharaw From North,08:30-08:45,307,296
+sensitivity,24121,Legehar,beharaw From North,08:45-09:00,357,288
+sensitivity,24121,Legehar,stadium East,08:00-08:15,527,261
+sensitivity,24121,Legehar,stadium East,08:15-08:30,384,360
+sensitivity,24121,Legehar,stadium East,08:30-08:45,522,336
+sensitivity,24121,Legehar,stadium East,08:45-09:00,472,346
+sensitivity,24121,Legehar,cherkos From south,08:00-08:15,175,165
+sensitivity,24121,Legehar,cherkos From south,08:15-08:30,166,150
+sensitivity,24121,Legehar,cherkos From south,08:30-08:45,171,176
+sensitivity,24121,Legehar,cherkos From south,08:45-09:00,237,235
+sensitivity,25127,Saint Estifanos,STADIUM West,08:00-08:15,405,387
+sensitivity,25127,Saint Estifanos,STADIUM West,08:15-08:30,516,526
+sensitivity,25127,Saint Estifanos,STADIUM West,08:30-08:45,546,447
+sensitivity,25127,Saint Estifanos,STADIUM West,08:45-09:00,604,493
+sensitivity,25127,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+sensitivity,25127,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+sensitivity,25127,Saint Estifanos,4 KILO North,08:30-08:45,245,257
+sensitivity,25127,Saint Estifanos,4 KILO North,08:45-09:00,310,292
+sensitivity,25127,Saint Estifanos,Megenagna East,08:00-08:15,276,238
+sensitivity,25127,Saint Estifanos,Megenagna East,08:15-08:30,270,279
+sensitivity,25127,Saint Estifanos,Megenagna East,08:30-08:45,294,288
+sensitivity,25127,Saint Estifanos,Megenagna East,08:45-09:00,277,265
+sensitivity,25127,Saint Estifanos,BOLE South,08:00-08:15,312,260
+sensitivity,25127,Saint Estifanos,BOLE South,08:15-08:30,387,220
+sensitivity,25127,Saint Estifanos,BOLE South,08:30-08:45,290,252
+sensitivity,25127,Saint Estifanos,BOLE South,08:45-09:00,312,178
+sensitivity,25127,Saint Joseph,STADIUM From West,08:00-08:15,271,257
+sensitivity,25127,Saint Joseph,STADIUM From West,08:15-08:30,322,324
+sensitivity,25127,Saint Joseph,STADIUM From West,08:30-08:45,335,285
+sensitivity,25127,Saint Joseph,STADIUM From West,08:45-09:00,314,334
+sensitivity,25127,Saint Joseph,GION From North,08:00-08:15,209,172
+sensitivity,25127,Saint Joseph,GION From North,08:15-08:30,252,262
+sensitivity,25127,Saint Joseph,GION From North,08:30-08:45,209,218
+sensitivity,25127,Saint Joseph,GION From North,08:45-09:00,207,217
+sensitivity,25127,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,398
+sensitivity,25127,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,464
+sensitivity,25127,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,432
+sensitivity,25127,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,417
+sensitivity,25127,Saint Joseph,GOTERA From South,08:00-08:15,237,202
+sensitivity,25127,Saint Joseph,GOTERA From South,08:15-08:30,231,173
+sensitivity,25127,Saint Joseph,GOTERA From South,08:30-08:45,166,193
+sensitivity,25127,Saint Joseph,GOTERA From South,08:45-09:00,185,184
+sensitivity,25127,Legehar,mexico From West,08:00-08:15,337,291
+sensitivity,25127,Legehar,mexico From West,08:15-08:30,295,320
+sensitivity,25127,Legehar,mexico From West,08:30-08:45,305,310
+sensitivity,25127,Legehar,mexico From West,08:45-09:00,323,305
+sensitivity,25127,Legehar,beharaw From North,08:00-08:15,265,236
+sensitivity,25127,Legehar,beharaw From North,08:15-08:30,370,275
+sensitivity,25127,Legehar,beharaw From North,08:30-08:45,307,280
+sensitivity,25127,Legehar,beharaw From North,08:45-09:00,357,296
+sensitivity,25127,Legehar,stadium East,08:00-08:15,527,262
+sensitivity,25127,Legehar,stadium East,08:15-08:30,384,355
+sensitivity,25127,Legehar,stadium East,08:30-08:45,522,338
+sensitivity,25127,Legehar,stadium East,08:45-09:00,472,341
+sensitivity,25127,Legehar,cherkos From south,08:00-08:15,175,166
+sensitivity,25127,Legehar,cherkos From south,08:15-08:30,166,150
+sensitivity,25127,Legehar,cherkos From south,08:30-08:45,171,175
+sensitivity,25127,Legehar,cherkos From south,08:45-09:00,237,236
+sensitivity,26141,Saint Estifanos,STADIUM West,08:00-08:15,405,390
+sensitivity,26141,Saint Estifanos,STADIUM West,08:15-08:30,516,517
+sensitivity,26141,Saint Estifanos,STADIUM West,08:30-08:45,546,453
+sensitivity,26141,Saint Estifanos,STADIUM West,08:45-09:00,604,490
+sensitivity,26141,Saint Estifanos,4 KILO North,08:00-08:15,276,264
+sensitivity,26141,Saint Estifanos,4 KILO North,08:15-08:30,253,226
+sensitivity,26141,Saint Estifanos,4 KILO North,08:30-08:45,245,259
+sensitivity,26141,Saint Estifanos,4 KILO North,08:45-09:00,310,299
+sensitivity,26141,Saint Estifanos,Megenagna East,08:00-08:15,276,242
+sensitivity,26141,Saint Estifanos,Megenagna East,08:15-08:30,270,284
+sensitivity,26141,Saint Estifanos,Megenagna East,08:30-08:45,294,284
+sensitivity,26141,Saint Estifanos,Megenagna East,08:45-09:00,277,280
+sensitivity,26141,Saint Estifanos,BOLE South,08:00-08:15,312,265
+sensitivity,26141,Saint Estifanos,BOLE South,08:15-08:30,387,217
+sensitivity,26141,Saint Estifanos,BOLE South,08:30-08:45,290,290
+sensitivity,26141,Saint Estifanos,BOLE South,08:45-09:00,312,193
+sensitivity,26141,Saint Joseph,STADIUM From West,08:00-08:15,271,260
+sensitivity,26141,Saint Joseph,STADIUM From West,08:15-08:30,322,318
+sensitivity,26141,Saint Joseph,STADIUM From West,08:30-08:45,335,287
+sensitivity,26141,Saint Joseph,STADIUM From West,08:45-09:00,314,331
+sensitivity,26141,Saint Joseph,GION From North,08:00-08:15,209,171
+sensitivity,26141,Saint Joseph,GION From North,08:15-08:30,252,263
+sensitivity,26141,Saint Joseph,GION From North,08:30-08:45,209,218
+sensitivity,26141,Saint Joseph,GION From North,08:45-09:00,207,217
+sensitivity,26141,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,406
+sensitivity,26141,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,468
+sensitivity,26141,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,453
+sensitivity,26141,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,447
+sensitivity,26141,Saint Joseph,GOTERA From South,08:00-08:15,237,207
+sensitivity,26141,Saint Joseph,GOTERA From South,08:15-08:30,231,176
+sensitivity,26141,Saint Joseph,GOTERA From South,08:30-08:45,166,185
+sensitivity,26141,Saint Joseph,GOTERA From South,08:45-09:00,185,189
+sensitivity,26141,Legehar,mexico From West,08:00-08:15,337,290
+sensitivity,26141,Legehar,mexico From West,08:15-08:30,295,322
+sensitivity,26141,Legehar,mexico From West,08:30-08:45,305,309
+sensitivity,26141,Legehar,mexico From West,08:45-09:00,323,307
+sensitivity,26141,Legehar,beharaw From North,08:00-08:15,265,238
+sensitivity,26141,Legehar,beharaw From North,08:15-08:30,370,270
+sensitivity,26141,Legehar,beharaw From North,08:30-08:45,307,287
+sensitivity,26141,Legehar,beharaw From North,08:45-09:00,357,280
+sensitivity,26141,Legehar,stadium East,08:00-08:15,527,267
+sensitivity,26141,Legehar,stadium East,08:15-08:30,384,371
+sensitivity,26141,Legehar,stadium East,08:30-08:45,522,347
+sensitivity,26141,Legehar,stadium East,08:45-09:00,472,356
+sensitivity,26141,Legehar,cherkos From south,08:00-08:15,175,166
+sensitivity,26141,Legehar,cherkos From south,08:15-08:30,166,149
+sensitivity,26141,Legehar,cherkos From south,08:30-08:45,171,176
+sensitivity,26141,Legehar,cherkos From south,08:45-09:00,237,236
+sensitivity,27143,Saint Estifanos,STADIUM West,08:00-08:15,405,385
+sensitivity,27143,Saint Estifanos,STADIUM West,08:15-08:30,516,513
+sensitivity,27143,Saint Estifanos,STADIUM West,08:30-08:45,546,459
+sensitivity,27143,Saint Estifanos,STADIUM West,08:45-09:00,604,485
+sensitivity,27143,Saint Estifanos,4 KILO North,08:00-08:15,276,265
+sensitivity,27143,Saint Estifanos,4 KILO North,08:15-08:30,253,225
+sensitivity,27143,Saint Estifanos,4 KILO North,08:30-08:45,245,257
+sensitivity,27143,Saint Estifanos,4 KILO North,08:45-09:00,310,290
+sensitivity,27143,Saint Estifanos,Megenagna East,08:00-08:15,276,242
+sensitivity,27143,Saint Estifanos,Megenagna East,08:15-08:30,270,276
+sensitivity,27143,Saint Estifanos,Megenagna East,08:30-08:45,294,280
+sensitivity,27143,Saint Estifanos,Megenagna East,08:45-09:00,277,267
+sensitivity,27143,Saint Estifanos,BOLE South,08:00-08:15,312,230
+sensitivity,27143,Saint Estifanos,BOLE South,08:15-08:30,387,210
+sensitivity,27143,Saint Estifanos,BOLE South,08:30-08:45,290,257
+sensitivity,27143,Saint Estifanos,BOLE South,08:45-09:00,312,183
+sensitivity,27143,Saint Joseph,STADIUM From West,08:00-08:15,271,255
+sensitivity,27143,Saint Joseph,STADIUM From West,08:15-08:30,322,312
+sensitivity,27143,Saint Joseph,STADIUM From West,08:30-08:45,335,291
+sensitivity,27143,Saint Joseph,STADIUM From West,08:45-09:00,314,330
+sensitivity,27143,Saint Joseph,GION From North,08:00-08:15,209,172
+sensitivity,27143,Saint Joseph,GION From North,08:15-08:30,252,263
+sensitivity,27143,Saint Joseph,GION From North,08:30-08:45,209,217
+sensitivity,27143,Saint Joseph,GION From North,08:45-09:00,207,217
+sensitivity,27143,Saint Joseph,ESTIFANOS From East,08:00-08:15,619,382
+sensitivity,27143,Saint Joseph,ESTIFANOS From East,08:15-08:30,726,447
+sensitivity,27143,Saint Joseph,ESTIFANOS From East,08:30-08:45,630,441
+sensitivity,27143,Saint Joseph,ESTIFANOS From East,08:45-09:00,567,427
+sensitivity,27143,Saint Joseph,GOTERA From South,08:00-08:15,237,206
+sensitivity,27143,Saint Joseph,GOTERA From South,08:15-08:30,231,178
+sensitivity,27143,Saint Joseph,GOTERA From South,08:30-08:45,166,187
+sensitivity,27143,Saint Joseph,GOTERA From South,08:45-09:00,185,193
+sensitivity,27143,Legehar,mexico From West,08:00-08:15,337,291
+sensitivity,27143,Legehar,mexico From West,08:15-08:30,295,319
+sensitivity,27143,Legehar,mexico From West,08:30-08:45,305,311
+sensitivity,27143,Legehar,mexico From West,08:45-09:00,323,306
+sensitivity,27143,Legehar,beharaw From North,08:00-08:15,265,237
+sensitivity,27143,Legehar,beharaw From North,08:15-08:30,370,262
+sensitivity,27143,Legehar,beharaw From North,08:30-08:45,307,283
+sensitivity,27143,Legehar,beharaw From North,08:45-09:00,357,279
+sensitivity,27143,Legehar,stadium East,08:00-08:15,527,258
+sensitivity,27143,Legehar,stadium East,08:15-08:30,384,349
+sensitivity,27143,Legehar,stadium East,08:30-08:45,522,334
+sensitivity,27143,Legehar,stadium East,08:45-09:00,472,354
+sensitivity,27143,Legehar,cherkos From south,08:00-08:15,175,165
+sensitivity,27143,Legehar,cherkos From south,08:15-08:30,166,151
+sensitivity,27143,Legehar,cherkos From south,08:30-08:45,171,175
+sensitivity,27143,Legehar,cherkos From south,08:45-09:00,237,235

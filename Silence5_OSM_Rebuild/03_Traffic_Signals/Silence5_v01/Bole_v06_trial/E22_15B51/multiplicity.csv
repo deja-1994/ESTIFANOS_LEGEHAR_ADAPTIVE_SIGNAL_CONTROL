@@ -1,0 +1,17 @@
+case,passages_per_trip,main_trips,scheduled_passages
+closed,1,3620,3620
+closed,2,2320,4640
+closed,3,2586,7758
+closed,4,62,248
+anchor,1,3586,3586
+anchor,2,2288,4576
+anchor,3,2620,7860
+anchor,4,61,244
+entry,1,3586,3586
+entry,2,2288,4576
+entry,3,2620,7860
+entry,4,61,244
+free,1,3584,3584
+free,2,2283,4566
+free,3,2623,7869
+free,4,58,232

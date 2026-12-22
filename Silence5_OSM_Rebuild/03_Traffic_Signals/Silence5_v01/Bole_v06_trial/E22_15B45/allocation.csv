@@ -1,0 +1,5 @@
+case,vehicles,routes,new_paths,changed_ID_paths,changed_ID_destinations,scheduled,gap,abs_turn_error,ceiling
+current,8506,77,0,0,0,15658,608,1800,10
+proportional,8506,82,10,6663,6652,15630,636,2124,10
+balanced,8506,76,14,6791,6777,15199,1067,1067,10
+priority,8506,74,12,6711,6700,15710,556,830,10

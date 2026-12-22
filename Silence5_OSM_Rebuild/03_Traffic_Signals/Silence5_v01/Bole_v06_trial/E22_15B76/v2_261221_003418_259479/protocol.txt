@@ -1,0 +1,1 @@
+Fresh paired seeds. Fixed B72 and B75 route sets, same zero-offset network. Primary count metric is 168-cell MAE. Check St Joseph and matched unchanged routes separately. No optimisation or field validation.

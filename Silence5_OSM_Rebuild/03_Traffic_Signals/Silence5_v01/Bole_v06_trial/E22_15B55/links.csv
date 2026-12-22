@@ -1,0 +1,25 @@
+link,case,feeder_indices,first_receiver_index,feeders,receiving,receiving_minus_feeders
+SJ_from_Estifanos,survey,0 5 10 15,24,2076,2542,466
+SJ_from_Estifanos,outer,0 5 10 15,24,2354,2354,0
+SJ_from_Estifanos,closed,0 5 10 15,24,2399,2399,0
+SJ_from_Estifanos,partial,0 5 10 15,24,2273,2273,0
+SJ_from_Estifanos,open,0 5 10 15,24,2284,2284,0
+SJ_from_Estifanos,balanced,0 5 10 15,24,2285,2285,0
+Estifanos_from_Stadium,survey,18 23 24 29,0,1934,2071,137
+Estifanos_from_Stadium,outer,18 23 24 29,0,2149,2149,0
+Estifanos_from_Stadium,closed,18 23 24 29,0,2091,2091,0
+Estifanos_from_Stadium,partial,18 23 24 29,0,2078,2078,0
+Estifanos_from_Stadium,open,18 23 24 29,0,2027,2027,0
+Estifanos_from_Stadium,balanced,18 23 24 29,0,2027,2027,0
+Legehar_from_Stadium,survey,21 26 31,40,1678,1905,227
+Legehar_from_Stadium,outer,21 26 31,40,1695,1695,0
+Legehar_from_Stadium,closed,21 26 31,40,1716,1716,0
+Legehar_from_Stadium,partial,21 26 31,40,1702,1853,151
+Legehar_from_Stadium,open,21 26 31,40,1545,1905,360
+Legehar_from_Stadium,balanced,21 26 31,40,1545,1905,360
+SJ_from_Stadium,survey,34 39 40 45,16,1758,1242,-516
+SJ_from_Stadium,outer,34 39 40 45,16,1513,1513,0
+SJ_from_Stadium,closed,34 39 40 45,16,1459,1459,0
+SJ_from_Stadium,partial,34 39 40 45,16,1634,1414,-220
+SJ_from_Stadium,open,34 39 40 45,16,1758,1336,-422
+SJ_from_Stadium,balanced,34 39 40 45,16,1758,1336,-422

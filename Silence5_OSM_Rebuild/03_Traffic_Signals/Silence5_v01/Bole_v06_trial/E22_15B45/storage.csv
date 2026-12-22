@@ -1,0 +1,13 @@
+section,spacing_m,lane_metres,lanes,illustrative_slots,min_opening,opening_shortfall,closing_shortfall
+Joseph_E,5,2203.57,37,461,466,5,0
+Joseph_E,6,2203.57,37,384,466,82,0
+Joseph_E,7.5,2203.57,37,309,466,157,0
+Estifanos_W,5,1975.75,28,407,137,0,0
+Estifanos_W,6,1975.75,28,346,137,0,0
+Estifanos_W,7.5,1975.75,28,277,137,0,0
+Legehar_E,5,2555.8,53,535,227,0,0
+Legehar_E,6,2555.8,53,450,227,0,0
+Legehar_E,7.5,2555.8,53,370,227,0,0
+Joseph_W,5,2271.93,27,468,0,0,48
+Joseph_W,6,2271.93,27,392,0,0,124
+Joseph_W,7.5,2271.93,27,317,0,0,199

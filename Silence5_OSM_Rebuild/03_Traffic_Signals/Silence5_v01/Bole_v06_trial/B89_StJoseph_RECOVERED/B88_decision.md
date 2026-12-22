@@ -1,0 +1,11 @@
+# B88 decision record
+
+Retain Base as the provisional simulation reference. None of the four alternatives resolves the target delay without significant trade-offs. Hold demand and signal durations fixed for a finer offset search with explicit opposing-direction constraints. This is a simulation experiment. It does not establish field validation or an optimal plan.
+
+Across eight paired seeds J94 reduced mean stopped time on the final approach for 308 scheduled Bole to Gotera trips from 70.03 to 30.27 seconds. This improved in every seed. The corresponding whole journey including insertion was 54.72 seconds shorter on average. The mean across all 8,969 main trips improved by 8.94 seconds, with six favourable seeds. The simultaneous halt indicator fell from 155.06 to 1.63 seconds per hour. It does not measure uninterrupted physical spillback.
+
+Under J94, whole journeys that included Bherawi to Stadium were 128.85 seconds longer on average (723 vehicles). Journeys including St Joseph to Megenagna were 60.87 seconds longer (771 vehicles). These are overlapping route-defined groups. Delay cannot be attributed solely to a junction. The final approach for Bole to Legehar worsened by 8.81 seconds even though its mean whole journey improved. J94 had one emergency braking warning at 1447 seconds in seed 84004 on the internal connection from 4kilo-R to St.Stephen-Incoming.
+
+J20 gave the lowest network mean but worsened the target stop metric. In seed 84002 at 3723 seconds, main8391 and main8294 collided at Estifanos. Their approach exits were at 3718 and 3672.5 seconds under separate greens. Investigate residual occupancy in the junction before inferring any signal conflict. EJ20 had a side collision at 2641 seconds in the same seed. The recorded strategic lane change by main5629 was on an internal connection to Gotera-Incoming. Neither incident establishes a real-world crash risk. E alone worsened the network mean and target stopped time.
+
+See events for the warning text and collision extracts. Run python events.py with the same output path after summary.py to regenerate these extracts. The primary sample differs from B87's hour of upstream releases. B88 also reproduces B87's vehicle-level stops in the baseline hour cohort.

@@ -1,0 +1,1345 @@
+site,approach,movement,method,start_s,observed,simulated,error,incoming,outgoing,group,seed,plan
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,11,6,St.Joseph-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,17,11,St.Joseph-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,5,1,St.Joseph-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2,St.Joseph-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,228,28,St.Joseph-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,265,10,St.Joseph-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,227,-44,St.Joseph-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,227,-73,St.Joseph-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,203,34,St.Joseph-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,216,6,St.Joseph-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,188,-30,St.Joseph-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,184,-63,St.Joseph-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,47,16,St.Joseph-Incoming,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,47,2,St.Joseph-Incoming,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,36,-17,St.Joseph-Incoming,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,42,-10,St.Joseph-Incoming,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,121,13,151430192#0,4kilo-R,original,76001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9,151430192#0,4kilo-R,original,76001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14,151430192#0,4kilo-R,original,76001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,136,15,151430192#0,4kilo-R,original,76001,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11,4Kilo-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,126,1,4Kilo-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,157,2,4Kilo-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,25,1,4Kilo-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,35,1,4Kilo-Incoming,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,original,76001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,original,76001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,31,1,678126832,Megenagna-R,original,76001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,27,-2,678126832,Megenagna-R,original,76001,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,267,42,Megenagna-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,229,24,Megenagna-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,235,7,Megenagna-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,238,24,Megenagna-Incoming,Stephen-outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2,Megenagna-Incoming,Bole-Outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,131,8,Bole-Incoming.57,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18,Bole-Incoming.57,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,137,7,Bole-Incoming.57,4Kilo-outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,169,-18,Bole-Incoming.57,Stephen-outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,224,4,Bole-Incoming.57,Stephen-outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,193,17,Bole-Incoming.57,Stephen-outgoing,original,76001,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,213,36,Bole-Incoming.57,Stephen-outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,31,3,Legehar-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,32,0,Legehar-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,20,-5,Legehar-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,33,5,Legehar-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,307,64,Legehar-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,313,23,Legehar-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,261,-49,Legehar-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,274,-12,Legehar-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,original,76001,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,original,76001,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,original,76001,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,original,76001,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,41,2,Ghion-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,38,3,Ghion-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,37,2,Ghion-Incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17,Ghion-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,199,-12,St.Stephen-Incoming,E4,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,176,-78,St.Stephen-Incoming,E4,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,180,-35,St.Stephen-Incoming,E4,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,208,15,St.Stephen-Incoming,E4,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,316,-20,St.Stephen-incoming,Legehar-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,298,-54,St.Stephen-incoming,Legehar-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,278,-47,St.Stephen-incoming,Legehar-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,285,-14,St.Stephen-incoming,Legehar-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,68,-2,St.Stephen-incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,88,-29,St.Stephen-incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,57,-30,St.Stephen-incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,86,13,St.Stephen-incoming,Gotera-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,original,76001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,original,76001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,original,76001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,original,76001,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,97,-12,Gotera-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,77,-33,Gotera-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,98,21,Gotera-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,99,15,Gotera-Incoming,Ghion-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,79,8,Gotera-Incoming,Legehar-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,64,-1,Gotera-Incoming,Legehar-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,66,17,Gotera-Incoming,Legehar-Outgoing,original,76001,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9,Gotera-Incoming,Legehar-Outgoing,original,76001,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,8,1,Mexico-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,8,-1,Mexico-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,7,-1,Mexico-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,mexico From West,Through,controlled,940,260,255,-5,Mexico-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,mexico From West,Through,controlled,1840,214,216,2,Mexico-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,mexico From West,Through,controlled,2740,229,232,3,Mexico-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,mexico From West,Through,controlled,3640,250,237,-13,Mexico-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,mexico From West,Left,controlled,940,51,53,2,Mexico-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,mexico From West,Left,controlled,1840,52,54,2,Mexico-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,mexico From West,Left,controlled,2740,53,46,-7,Mexico-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,mexico From West,Left,controlled,3640,48,51,3,Mexico-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0,Bherawi-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1,Bherawi-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,43,-11,Bherawi-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,72,4,Bherawi-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,82,4,Bherawi-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,beharaw From North,Through,controlled,1840,100,81,-19,Bherawi-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,beharaw From North,Through,controlled,2740,71,83,12,Bherawi-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,beharaw From North,Through,controlled,3640,90,87,-3,Bherawi-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,beharaw From North,Left,controlled,940,167,160,-7,Bherawi-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,beharaw From North,Left,controlled,1840,209,210,1,Bherawi-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,beharaw From North,Left,controlled,2740,160,164,4,Bherawi-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,beharaw From North,Left,controlled,3640,184,184,0,Bherawi-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3,Stadium-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,8,-12,Stadium-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,9,-6,Stadium-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,stadium East,Right,branch proxy,940,98,57,-41,1175387137#1,Stadium-R,original,76001,Test
+Legehar,stadium East,Right,branch proxy,1840,48,72,24,1175387137#1,Stadium-R,original,76001,Test
+Legehar,stadium East,Right,branch proxy,2740,80,53,-27,1175387137#1,Stadium-R,original,76001,Test
+Legehar,stadium East,Right,branch proxy,3640,75,76,1,1175387137#1,Stadium-R,original,76001,Test
+Legehar,stadium East,Through,controlled,940,288,257,-31,Stadium-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,stadium East,Through,controlled,1840,252,256,4,Stadium-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,stadium East,Through,controlled,2740,280,236,-44,Stadium-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,stadium East,Through,controlled,3640,302,241,-61,Stadium-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,stadium East,Left,controlled,940,131,101,-30,Stadium-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,stadium East,Left,controlled,1840,76,102,26,Stadium-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,stadium East,Left,controlled,2740,142,86,-56,Stadium-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,stadium East,Left,controlled,3640,80,91,11,Stadium-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,original,76001,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,original,76001,Test
+Legehar,cherkos From south,Through,controlled,940,124,134,10,Cherkos-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,original,76001,Test
+Legehar,cherkos From south,Left,controlled,940,39,39,0,Cherkos-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,cherkos From south,Left,controlled,1840,41,37,-4,Cherkos-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,original,76001,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,original,76001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,12,7,St.Joseph-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,15,9,St.Joseph-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,6,2,St.Joseph-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2,St.Joseph-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,226,26,St.Joseph-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,262,7,St.Joseph-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,232,-39,St.Joseph-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,229,-71,St.Joseph-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,202,33,St.Joseph-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,217,7,St.Joseph-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,185,-33,St.Joseph-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,186,-61,St.Joseph-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,46,15,St.Joseph-Incoming,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,48,3,St.Joseph-Incoming,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,37,-16,St.Joseph-Incoming,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,40,-12,St.Joseph-Incoming,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,120,12,151430192#0,4kilo-R,original,76002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,106,7,151430192#0,4kilo-R,original,76002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,112,16,151430192#0,4kilo-R,original,76002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,137,16,151430192#0,4kilo-R,original,76002,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,114,-12,4Kilo-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,126,1,4Kilo-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,158,3,4Kilo-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,26,2,4Kilo-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,34,0,4Kilo-Incoming,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,original,76002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,original,76002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2,678126832,Megenagna-R,original,76002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,27,-2,678126832,Megenagna-R,original,76002,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,268,43,Megenagna-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,234,29,Megenagna-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,256,28,Megenagna-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,224,10,Megenagna-Incoming,Stephen-outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2,Megenagna-Incoming,Bole-Outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,131,8,Bole-Incoming.57,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,145,-19,Bole-Incoming.57,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,136,6,Bole-Incoming.57,4Kilo-outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,167,-20,Bole-Incoming.57,Stephen-outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,219,-1,Bole-Incoming.57,Stephen-outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,193,17,Bole-Incoming.57,Stephen-outgoing,original,76002,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,216,39,Bole-Incoming.57,Stephen-outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,30,2,Legehar-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,34,2,Legehar-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,19,-6,Legehar-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,33,5,Legehar-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,301,58,Legehar-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,316,26,Legehar-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,263,-47,Legehar-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,269,-17,Legehar-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,original,76002,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,original,76002,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,original,76002,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,original,76002,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,42,3,Ghion-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,36,1,Ghion-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,38,3,Ghion-Incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17,Ghion-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,202,-9,St.Stephen-Incoming,E4,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,176,-78,St.Stephen-Incoming,E4,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,187,-28,St.Stephen-Incoming,E4,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,200,7,St.Stephen-Incoming,E4,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,315,-21,St.Stephen-incoming,Legehar-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,310,-42,St.Stephen-incoming,Legehar-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,277,-48,St.Stephen-incoming,Legehar-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,286,-13,St.Stephen-incoming,Legehar-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,70,0,St.Stephen-incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,85,-32,St.Stephen-incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,58,-29,St.Stephen-incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,83,10,St.Stephen-incoming,Gotera-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,original,76002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,original,76002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,original,76002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,original,76002,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,98,-11,Gotera-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,76,-34,Gotera-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,97,20,Gotera-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,98,14,Gotera-Incoming,Ghion-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,80,9,Gotera-Incoming,Legehar-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,62,-3,Gotera-Incoming,Legehar-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,67,18,Gotera-Incoming,Legehar-Outgoing,original,76002,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9,Gotera-Incoming,Legehar-Outgoing,original,76002,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,7,0,Mexico-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,9,0,Mexico-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,7,-1,Mexico-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,mexico From West,Through,controlled,940,260,254,-6,Mexico-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,mexico From West,Through,controlled,1840,214,218,4,Mexico-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,mexico From West,Through,controlled,2740,229,231,2,Mexico-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,mexico From West,Through,controlled,3640,250,243,-7,Mexico-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,mexico From West,Left,controlled,940,51,52,1,Mexico-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,mexico From West,Left,controlled,1840,52,55,3,Mexico-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,mexico From West,Left,controlled,2740,53,46,-7,Mexico-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,mexico From West,Left,controlled,3640,48,52,4,Mexico-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0,Bherawi-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1,Bherawi-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,45,-9,Bherawi-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,70,2,Bherawi-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,81,3,Bherawi-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,beharaw From North,Through,controlled,1840,100,82,-18,Bherawi-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,beharaw From North,Through,controlled,2740,71,82,11,Bherawi-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,beharaw From North,Through,controlled,3640,90,87,-3,Bherawi-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,beharaw From North,Left,controlled,940,167,158,-9,Bherawi-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,beharaw From North,Left,controlled,1840,209,212,3,Bherawi-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,beharaw From North,Left,controlled,2740,160,164,4,Bherawi-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,beharaw From North,Left,controlled,3640,184,185,1,Bherawi-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3,Stadium-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,7,-13,Stadium-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,10,-5,Stadium-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,stadium East,Right,branch proxy,940,98,53,-45,1175387137#1,Stadium-R,original,76002,Test
+Legehar,stadium East,Right,branch proxy,1840,48,72,24,1175387137#1,Stadium-R,original,76002,Test
+Legehar,stadium East,Right,branch proxy,2740,80,57,-23,1175387137#1,Stadium-R,original,76002,Test
+Legehar,stadium East,Right,branch proxy,3640,75,74,-1,1175387137#1,Stadium-R,original,76002,Test
+Legehar,stadium East,Through,controlled,940,288,257,-31,Stadium-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,stadium East,Through,controlled,1840,252,251,-1,Stadium-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,stadium East,Through,controlled,2740,280,246,-34,Stadium-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,stadium East,Through,controlled,3640,302,244,-58,Stadium-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,stadium East,Left,controlled,940,131,104,-27,Stadium-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,stadium East,Left,controlled,1840,76,104,28,Stadium-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,stadium East,Left,controlled,2740,142,83,-59,Stadium-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,stadium East,Left,controlled,3640,80,102,22,Stadium-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,original,76002,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,original,76002,Test
+Legehar,cherkos From south,Through,controlled,940,124,135,11,Cherkos-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,original,76002,Test
+Legehar,cherkos From south,Left,controlled,940,39,39,0,Cherkos-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,cherkos From south,Left,controlled,1840,41,37,-4,Cherkos-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,original,76002,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,original,76002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,11,6,St.Joseph-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,15,9,St.Joseph-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,7,3,St.Joseph-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2,St.Joseph-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,225,25,St.Joseph-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,266,11,St.Joseph-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,228,-43,St.Joseph-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,225,-75,St.Joseph-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,195,26,St.Joseph-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,219,9,St.Joseph-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,190,-28,St.Joseph-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,182,-65,St.Joseph-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,48,17,St.Joseph-Incoming,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,47,2,St.Joseph-Incoming,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,37,-16,St.Joseph-Incoming,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,42,-10,St.Joseph-Incoming,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,121,13,151430192#0,4kilo-R,original,76003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9,151430192#0,4kilo-R,original,76003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14,151430192#0,4kilo-R,original,76003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,136,15,151430192#0,4kilo-R,original,76003,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11,4Kilo-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,126,1,4Kilo-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,157,2,4Kilo-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,26,2,4Kilo-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,34,0,4Kilo-Incoming,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,original,76003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,original,76003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2,678126832,Megenagna-R,original,76003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,25,-4,678126832,Megenagna-R,original,76003,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,263,38,Megenagna-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,233,28,Megenagna-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,247,19,Megenagna-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,222,8,Megenagna-Incoming,Stephen-outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2,Megenagna-Incoming,Bole-Outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,130,7,Bole-Incoming.57,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18,Bole-Incoming.57,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,137,7,Bole-Incoming.57,4Kilo-outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,172,-15,Bole-Incoming.57,Stephen-outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,222,2,Bole-Incoming.57,Stephen-outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,210,34,Bole-Incoming.57,Stephen-outgoing,original,76003,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,206,29,Bole-Incoming.57,Stephen-outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,31,3,Legehar-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,32,0,Legehar-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,20,-5,Legehar-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,32,4,Legehar-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,302,59,Legehar-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,313,23,Legehar-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,269,-41,Legehar-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,271,-15,Legehar-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,original,76003,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,original,76003,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,original,76003,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,original,76003,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,42,3,Ghion-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,36,1,Ghion-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,38,3,Ghion-Incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17,Ghion-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,195,-16,St.Stephen-Incoming,E4,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,178,-76,St.Stephen-Incoming,E4,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,185,-30,St.Stephen-Incoming,E4,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,200,7,St.Stephen-Incoming,E4,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,318,-18,St.Stephen-incoming,Legehar-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,308,-44,St.Stephen-incoming,Legehar-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,286,-39,St.Stephen-incoming,Legehar-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,283,-16,St.Stephen-incoming,Legehar-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,70,0,St.Stephen-incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,85,-32,St.Stephen-incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,57,-30,St.Stephen-incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,87,14,St.Stephen-incoming,Gotera-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,original,76003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,original,76003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,original,76003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,original,76003,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,97,-12,Gotera-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,78,-32,Gotera-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,97,20,Gotera-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,100,16,Gotera-Incoming,Ghion-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,79,8,Gotera-Incoming,Legehar-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,63,-2,Gotera-Incoming,Legehar-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,67,18,Gotera-Incoming,Legehar-Outgoing,original,76003,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9,Gotera-Incoming,Legehar-Outgoing,original,76003,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,7,0,Mexico-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,9,0,Mexico-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,7,-1,Mexico-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,mexico From West,Through,controlled,940,260,256,-4,Mexico-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,mexico From West,Through,controlled,1840,214,218,4,Mexico-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,mexico From West,Through,controlled,2740,229,229,0,Mexico-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,mexico From West,Through,controlled,3640,250,243,-7,Mexico-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,mexico From West,Left,controlled,940,51,52,1,Mexico-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,mexico From West,Left,controlled,1840,52,55,3,Mexico-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,mexico From West,Left,controlled,2740,53,45,-8,Mexico-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,mexico From West,Left,controlled,3640,48,53,5,Mexico-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,3,-1,Bherawi-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,7,0,Bherawi-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,42,-12,Bherawi-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,73,5,Bherawi-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,82,4,Bherawi-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,beharaw From North,Through,controlled,1840,100,78,-22,Bherawi-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,beharaw From North,Through,controlled,2740,71,86,15,Bherawi-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,beharaw From North,Through,controlled,3640,90,87,-3,Bherawi-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,beharaw From North,Left,controlled,940,167,153,-14,Bherawi-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,beharaw From North,Left,controlled,1840,209,218,9,Bherawi-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,beharaw From North,Left,controlled,2740,160,164,4,Bherawi-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,beharaw From North,Left,controlled,3640,184,185,1,Bherawi-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,13,5,Stadium-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,6,-14,Stadium-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,9,-6,Stadium-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,stadium East,Right,branch proxy,940,98,56,-42,1175387137#1,Stadium-R,original,76003,Test
+Legehar,stadium East,Right,branch proxy,1840,48,74,26,1175387137#1,Stadium-R,original,76003,Test
+Legehar,stadium East,Right,branch proxy,2740,80,63,-17,1175387137#1,Stadium-R,original,76003,Test
+Legehar,stadium East,Right,branch proxy,3640,75,65,-10,1175387137#1,Stadium-R,original,76003,Test
+Legehar,stadium East,Through,controlled,940,288,261,-27,Stadium-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,stadium East,Through,controlled,1840,252,251,-1,Stadium-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,stadium East,Through,controlled,2740,280,259,-21,Stadium-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,stadium East,Through,controlled,3640,302,242,-60,Stadium-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,stadium East,Left,controlled,940,131,102,-29,Stadium-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,stadium East,Left,controlled,1840,76,109,33,Stadium-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,stadium East,Left,controlled,2740,142,88,-54,Stadium-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,stadium East,Left,controlled,3640,80,90,10,Stadium-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,original,76003,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,original,76003,Test
+Legehar,cherkos From south,Through,controlled,940,124,134,10,Cherkos-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,original,76003,Test
+Legehar,cherkos From south,Left,controlled,940,39,39,0,Cherkos-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,cherkos From south,Left,controlled,1840,41,37,-4,Cherkos-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,original,76003,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,original,76003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,13,8,St.Joseph-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,15,9,St.Joseph-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,5,1,St.Joseph-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2,St.Joseph-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,226,26,St.Joseph-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,269,14,St.Joseph-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,227,-44,St.Joseph-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,228,-72,St.Joseph-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,199,30,St.Joseph-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,216,6,St.Joseph-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,187,-31,St.Joseph-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,183,-64,St.Joseph-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,47,16,St.Joseph-Incoming,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,48,3,St.Joseph-Incoming,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,37,-16,St.Joseph-Incoming,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,39,-13,St.Joseph-Incoming,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,121,13,151430192#0,4kilo-R,original,76004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9,151430192#0,4kilo-R,original,76004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14,151430192#0,4kilo-R,original,76004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,137,16,151430192#0,4kilo-R,original,76004,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11,4Kilo-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,126,1,4Kilo-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,157,2,4Kilo-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,26,2,4Kilo-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,34,0,4Kilo-Incoming,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,original,76004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,original,76004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2,678126832,Megenagna-R,original,76004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,28,-1,678126832,Megenagna-R,original,76004,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,264,39,Megenagna-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,240,35,Megenagna-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,251,23,Megenagna-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,235,21,Megenagna-Incoming,Stephen-outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2,Megenagna-Incoming,Bole-Outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,129,6,Bole-Incoming.57,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18,Bole-Incoming.57,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,136,6,Bole-Incoming.57,4Kilo-outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,171,-16,Bole-Incoming.57,Stephen-outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,212,-8,Bole-Incoming.57,Stephen-outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,205,29,Bole-Incoming.57,Stephen-outgoing,original,76004,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,216,39,Bole-Incoming.57,Stephen-outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,30,2,Legehar-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,33,1,Legehar-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,20,-5,Legehar-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,34,6,Legehar-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,302,59,Legehar-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,317,27,Legehar-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,267,-43,Legehar-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,265,-21,Legehar-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,original,76004,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,original,76004,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,original,76004,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,original,76004,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,41,2,Ghion-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,37,2,Ghion-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,38,3,Ghion-Incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17,Ghion-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,198,-13,St.Stephen-Incoming,E4,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,180,-74,St.Stephen-Incoming,E4,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,181,-34,St.Stephen-Incoming,E4,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,204,11,St.Stephen-Incoming,E4,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,318,-18,St.Stephen-incoming,Legehar-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,303,-49,St.Stephen-incoming,Legehar-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,293,-32,St.Stephen-incoming,Legehar-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,290,-9,St.Stephen-incoming,Legehar-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,70,0,St.Stephen-incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,83,-34,St.Stephen-incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,61,-26,St.Stephen-incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,83,10,St.Stephen-incoming,Gotera-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,original,76004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,original,76004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,original,76004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,original,76004,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,95,-14,Gotera-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,77,-33,Gotera-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,98,21,Gotera-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,99,15,Gotera-Incoming,Ghion-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,79,8,Gotera-Incoming,Legehar-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,64,-1,Gotera-Incoming,Legehar-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,67,18,Gotera-Incoming,Legehar-Outgoing,original,76004,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9,Gotera-Incoming,Legehar-Outgoing,original,76004,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,8,1,Mexico-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,9,0,Mexico-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,6,-2,Mexico-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,mexico From West,Through,controlled,940,260,255,-5,Mexico-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,mexico From West,Through,controlled,1840,214,217,3,Mexico-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,mexico From West,Through,controlled,2740,229,231,2,Mexico-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,mexico From West,Through,controlled,3640,250,237,-13,Mexico-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,mexico From West,Left,controlled,940,51,53,2,Mexico-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,mexico From West,Left,controlled,1840,52,55,3,Mexico-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,mexico From West,Left,controlled,2740,53,45,-8,Mexico-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,mexico From West,Left,controlled,3640,48,52,4,Mexico-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0,Bherawi-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1,Bherawi-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,42,-12,Bherawi-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,73,5,Bherawi-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,75,-3,Bherawi-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,beharaw From North,Through,controlled,1840,100,78,-22,Bherawi-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,beharaw From North,Through,controlled,2740,71,86,15,Bherawi-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,beharaw From North,Through,controlled,3640,90,87,-3,Bherawi-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,beharaw From North,Left,controlled,940,167,160,-7,Bherawi-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,beharaw From North,Left,controlled,1840,209,210,1,Bherawi-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,beharaw From North,Left,controlled,2740,160,164,4,Bherawi-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,beharaw From North,Left,controlled,3640,184,184,0,Bherawi-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3,Stadium-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,8,-12,Stadium-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,9,-6,Stadium-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,stadium East,Right,branch proxy,940,98,58,-40,1175387137#1,Stadium-R,original,76004,Test
+Legehar,stadium East,Right,branch proxy,1840,48,67,19,1175387137#1,Stadium-R,original,76004,Test
+Legehar,stadium East,Right,branch proxy,2740,80,66,-14,1175387137#1,Stadium-R,original,76004,Test
+Legehar,stadium East,Right,branch proxy,3640,75,73,-2,1175387137#1,Stadium-R,original,76004,Test
+Legehar,stadium East,Through,controlled,940,288,268,-20,Stadium-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,stadium East,Through,controlled,1840,252,248,-4,Stadium-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,stadium East,Through,controlled,2740,280,246,-34,Stadium-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,stadium East,Through,controlled,3640,302,246,-56,Stadium-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,stadium East,Left,controlled,940,131,105,-26,Stadium-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,stadium East,Left,controlled,1840,76,105,29,Stadium-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,stadium East,Left,controlled,2740,142,86,-56,Stadium-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,stadium East,Left,controlled,3640,80,99,19,Stadium-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,original,76004,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,original,76004,Test
+Legehar,cherkos From south,Through,controlled,940,124,134,10,Cherkos-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,original,76004,Test
+Legehar,cherkos From south,Left,controlled,940,39,40,1,Cherkos-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,cherkos From south,Left,controlled,1840,41,36,-5,Cherkos-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,original,76004,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,original,76004,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,11,6,St.Joseph-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,16,10,St.Joseph-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,6,2,St.Joseph-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2,St.Joseph-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,232,32,St.Joseph-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,265,10,St.Joseph-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,229,-42,St.Joseph-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,228,-72,St.Joseph-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,201,32,St.Joseph-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,216,6,St.Joseph-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,190,-28,St.Joseph-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,182,-65,St.Joseph-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,48,17,St.Joseph-Incoming,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,47,2,St.Joseph-Incoming,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,38,-15,St.Joseph-Incoming,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,40,-12,St.Joseph-Incoming,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,120,12,151430192#0,4kilo-R,new,84001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9,151430192#0,4kilo-R,new,84001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14,151430192#0,4kilo-R,new,84001,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,137,16,151430192#0,4kilo-R,new,84001,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11,4Kilo-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,125,0,4Kilo-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,157,2,4Kilo-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,25,1,4Kilo-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,35,1,4Kilo-Incoming,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,new,84001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,new,84001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2,678126832,Megenagna-R,new,84001,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,25,-4,678126832,Megenagna-R,new,84001,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,261,36,Megenagna-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,236,31,Megenagna-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,249,21,Megenagna-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,225,11,Megenagna-Incoming,Stephen-outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,35,1,Megenagna-Incoming,Bole-Outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,129,6,Bole-Incoming.57,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18,Bole-Incoming.57,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,137,7,Bole-Incoming.57,4Kilo-outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,167,-20,Bole-Incoming.57,Stephen-outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,208,-12,Bole-Incoming.57,Stephen-outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,209,33,Bole-Incoming.57,Stephen-outgoing,new,84001,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,198,21,Bole-Incoming.57,Stephen-outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,31,3,Legehar-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,34,2,Legehar-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,18,-7,Legehar-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,33,5,Legehar-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,309,66,Legehar-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,314,24,Legehar-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,266,-44,Legehar-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,267,-19,Legehar-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,new,84001,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,new,84001,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,new,84001,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,new,84001,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,42,3,Ghion-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,36,1,Ghion-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,38,3,Ghion-Incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Left,controlled,940,134,118,-16,Ghion-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,196,-15,St.Stephen-Incoming,E4,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,179,-75,St.Stephen-Incoming,E4,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,187,-28,St.Stephen-Incoming,E4,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,196,3,St.Stephen-Incoming,E4,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,306,-30,St.Stephen-incoming,Legehar-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,310,-42,St.Stephen-incoming,Legehar-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,276,-49,St.Stephen-incoming,Legehar-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,281,-18,St.Stephen-incoming,Legehar-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,68,-2,St.Stephen-incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,86,-31,St.Stephen-incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,60,-27,St.Stephen-incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,86,13,St.Stephen-incoming,Gotera-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,new,84001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,new,84001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,new,84001,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,new,84001,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,97,-12,Gotera-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,79,-31,Gotera-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,97,20,Gotera-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,100,16,Gotera-Incoming,Ghion-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,80,9,Gotera-Incoming,Legehar-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,62,-3,Gotera-Incoming,Legehar-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,67,18,Gotera-Incoming,Legehar-Outgoing,new,84001,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,66,10,Gotera-Incoming,Legehar-Outgoing,new,84001,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,7,0,Mexico-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,10,1,Mexico-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,6,-2,Mexico-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,mexico From West,Through,controlled,940,260,255,-5,Mexico-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,mexico From West,Through,controlled,1840,214,219,5,Mexico-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,mexico From West,Through,controlled,2740,229,228,-1,Mexico-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,mexico From West,Through,controlled,3640,250,241,-9,Mexico-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,mexico From West,Left,controlled,940,51,52,1,Mexico-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,mexico From West,Left,controlled,1840,52,56,4,Mexico-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,mexico From West,Left,controlled,2740,53,45,-8,Mexico-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,mexico From West,Left,controlled,3640,48,51,3,Mexico-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0,Bherawi-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1,Bherawi-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,43,-11,Bherawi-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,72,4,Bherawi-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,82,4,Bherawi-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,beharaw From North,Through,controlled,1840,100,81,-19,Bherawi-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,beharaw From North,Through,controlled,2740,71,83,12,Bherawi-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,beharaw From North,Through,controlled,3640,90,87,-3,Bherawi-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,beharaw From North,Left,controlled,940,167,153,-14,Bherawi-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,beharaw From North,Left,controlled,1840,209,218,9,Bherawi-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,beharaw From North,Left,controlled,2740,160,163,3,Bherawi-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,beharaw From North,Left,controlled,3640,184,185,1,Bherawi-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3,Stadium-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,8,-12,Stadium-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,9,-6,Stadium-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,stadium East,Right,branch proxy,940,98,52,-46,1175387137#1,Stadium-R,new,84001,Test
+Legehar,stadium East,Right,branch proxy,1840,48,67,19,1175387137#1,Stadium-R,new,84001,Test
+Legehar,stadium East,Right,branch proxy,2740,80,61,-19,1175387137#1,Stadium-R,new,84001,Test
+Legehar,stadium East,Right,branch proxy,3640,75,73,-2,1175387137#1,Stadium-R,new,84001,Test
+Legehar,stadium East,Through,controlled,940,288,253,-35,Stadium-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,stadium East,Through,controlled,1840,252,248,-4,Stadium-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,stadium East,Through,controlled,2740,280,234,-46,Stadium-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,stadium East,Through,controlled,3640,302,248,-54,Stadium-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,stadium East,Left,controlled,940,131,105,-26,Stadium-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,stadium East,Left,controlled,1840,76,105,29,Stadium-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,stadium East,Left,controlled,2740,142,89,-53,Stadium-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,stadium East,Left,controlled,3640,80,91,11,Stadium-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,new,84001,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,new,84001,Test
+Legehar,cherkos From south,Through,controlled,940,124,134,10,Cherkos-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,new,84001,Test
+Legehar,cherkos From south,Left,controlled,940,39,40,1,Cherkos-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,cherkos From south,Left,controlled,1840,41,36,-5,Cherkos-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,new,84001,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,new,84001,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,11,6,St.Joseph-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,16,10,St.Joseph-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,5,1,St.Joseph-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,4,-1,St.Joseph-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,227,27,St.Joseph-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,264,9,St.Joseph-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,226,-45,St.Joseph-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,230,-70,St.Joseph-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,198,29,St.Joseph-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,219,9,St.Joseph-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,187,-31,St.Joseph-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,184,-63,St.Joseph-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,48,17,St.Joseph-Incoming,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,46,1,St.Joseph-Incoming,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,38,-15,St.Joseph-Incoming,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,41,-11,St.Joseph-Incoming,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,121,13,151430192#0,4kilo-R,new,84002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9,151430192#0,4kilo-R,new,84002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14,151430192#0,4kilo-R,new,84002,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,137,16,151430192#0,4kilo-R,new,84002,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11,4Kilo-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,126,1,4Kilo-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,157,2,4Kilo-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,26,2,4Kilo-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,34,0,4Kilo-Incoming,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,new,84002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,new,84002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2,678126832,Megenagna-R,new,84002,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,28,-1,678126832,Megenagna-R,new,84002,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,269,44,Megenagna-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,226,21,Megenagna-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,259,31,Megenagna-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,242,28,Megenagna-Incoming,Stephen-outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2,Megenagna-Incoming,Bole-Outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,130,7,Bole-Incoming.57,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18,Bole-Incoming.57,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,137,7,Bole-Incoming.57,4Kilo-outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,169,-18,Bole-Incoming.57,Stephen-outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,215,-5,Bole-Incoming.57,Stephen-outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,209,33,Bole-Incoming.57,Stephen-outgoing,new,84002,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,225,48,Bole-Incoming.57,Stephen-outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,31,3,Legehar-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,33,1,Legehar-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,19,-6,Legehar-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,34,6,Legehar-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,305,62,Legehar-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,311,21,Legehar-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,265,-45,Legehar-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,272,-14,Legehar-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,new,84002,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,new,84002,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,new,84002,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,new,84002,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,41,2,Ghion-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,37,2,Ghion-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,38,3,Ghion-Incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17,Ghion-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,201,-10,St.Stephen-Incoming,E4,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,179,-75,St.Stephen-Incoming,E4,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,178,-37,St.Stephen-Incoming,E4,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,207,14,St.Stephen-Incoming,E4,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,320,-16,St.Stephen-incoming,Legehar-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,301,-51,St.Stephen-incoming,Legehar-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,298,-27,St.Stephen-incoming,Legehar-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,296,-3,St.Stephen-incoming,Legehar-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,69,-1,St.Stephen-incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,82,-35,St.Stephen-incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,62,-25,St.Stephen-incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,85,12,St.Stephen-incoming,Gotera-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,new,84002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,new,84002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,new,84002,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,new,84002,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,97,-12,Gotera-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,76,-34,Gotera-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,98,21,Gotera-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,99,15,Gotera-Incoming,Ghion-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,79,8,Gotera-Incoming,Legehar-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,63,-2,Gotera-Incoming,Legehar-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,67,18,Gotera-Incoming,Legehar-Outgoing,new,84002,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9,Gotera-Incoming,Legehar-Outgoing,new,84002,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,8,1,Mexico-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,9,0,Mexico-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,6,-2,Mexico-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,mexico From West,Through,controlled,940,260,254,-6,Mexico-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,mexico From West,Through,controlled,1840,214,219,5,Mexico-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,mexico From West,Through,controlled,2740,229,229,0,Mexico-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,mexico From West,Through,controlled,3640,250,243,-7,Mexico-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,mexico From West,Left,controlled,940,51,53,2,Mexico-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,mexico From West,Left,controlled,1840,52,55,3,Mexico-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,mexico From West,Left,controlled,2740,53,44,-9,Mexico-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,mexico From West,Left,controlled,3640,48,53,5,Mexico-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0,Bherawi-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1,Bherawi-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,41,-13,Bherawi-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,74,6,Bherawi-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,81,3,Bherawi-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,beharaw From North,Through,controlled,1840,100,78,-22,Bherawi-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,beharaw From North,Through,controlled,2740,71,86,15,Bherawi-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,beharaw From North,Through,controlled,3640,90,87,-3,Bherawi-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,beharaw From North,Left,controlled,940,167,160,-7,Bherawi-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,beharaw From North,Left,controlled,1840,209,210,1,Bherawi-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,beharaw From North,Left,controlled,2740,160,164,4,Bherawi-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,beharaw From North,Left,controlled,3640,184,185,1,Bherawi-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3,Stadium-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,8,-12,Stadium-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,9,-6,Stadium-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,stadium East,Right,branch proxy,940,98,56,-42,1175387137#1,Stadium-R,new,84002,Test
+Legehar,stadium East,Right,branch proxy,1840,48,70,22,1175387137#1,Stadium-R,new,84002,Test
+Legehar,stadium East,Right,branch proxy,2740,80,58,-22,1175387137#1,Stadium-R,new,84002,Test
+Legehar,stadium East,Right,branch proxy,3640,75,72,-3,1175387137#1,Stadium-R,new,84002,Test
+Legehar,stadium East,Through,controlled,940,288,253,-35,Stadium-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,stadium East,Through,controlled,1840,252,251,-1,Stadium-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,stadium East,Through,controlled,2740,280,241,-39,Stadium-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,stadium East,Through,controlled,3640,302,252,-50,Stadium-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,stadium East,Left,controlled,940,131,100,-31,Stadium-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,stadium East,Left,controlled,1840,76,105,29,Stadium-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,stadium East,Left,controlled,2740,142,93,-49,Stadium-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,stadium East,Left,controlled,3640,80,98,18,Stadium-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,new,84002,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,new,84002,Test
+Legehar,cherkos From south,Through,controlled,940,124,134,10,Cherkos-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,new,84002,Test
+Legehar,cherkos From south,Left,controlled,940,39,40,1,Cherkos-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,cherkos From south,Left,controlled,1840,41,36,-5,Cherkos-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,new,84002,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,new,84002,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,11,6,St.Joseph-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,16,10,St.Joseph-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,6,2,St.Joseph-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2,St.Joseph-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,232,32,St.Joseph-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,262,7,St.Joseph-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,230,-41,St.Joseph-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,228,-72,St.Joseph-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,199,30,St.Joseph-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,219,9,St.Joseph-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,187,-31,St.Joseph-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,186,-61,St.Joseph-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,46,15,St.Joseph-Incoming,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,47,2,St.Joseph-Incoming,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,36,-17,St.Joseph-Incoming,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,43,-9,St.Joseph-Incoming,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,120,12,151430192#0,4kilo-R,new,84003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9,151430192#0,4kilo-R,new,84003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14,151430192#0,4kilo-R,new,84003,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,137,16,151430192#0,4kilo-R,new,84003,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11,4Kilo-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,126,1,4Kilo-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,156,1,4Kilo-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,26,2,4Kilo-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,35,1,4Kilo-Incoming,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,new,84003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,new,84003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2,678126832,Megenagna-R,new,84003,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,28,-1,678126832,Megenagna-R,new,84003,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,266,41,Megenagna-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,230,25,Megenagna-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,248,20,Megenagna-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,242,28,Megenagna-Incoming,Stephen-outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2,Megenagna-Incoming,Bole-Outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,131,8,Bole-Incoming.57,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18,Bole-Incoming.57,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,137,7,Bole-Incoming.57,4Kilo-outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,161,-26,Bole-Incoming.57,Stephen-outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,225,5,Bole-Incoming.57,Stephen-outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,170,-6,Bole-Incoming.57,Stephen-outgoing,new,84003,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,217,40,Bole-Incoming.57,Stephen-outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,31,3,Legehar-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,32,0,Legehar-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,20,-5,Legehar-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,32,4,Legehar-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,306,63,Legehar-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,311,21,Legehar-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,267,-43,Legehar-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,269,-17,Legehar-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,new,84003,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,new,84003,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,new,84003,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,new,84003,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,42,3,Ghion-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,36,1,Ghion-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,38,3,Ghion-Incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17,Ghion-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,199,-12,St.Stephen-Incoming,E4,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,178,-76,St.Stephen-Incoming,E4,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,186,-29,St.Stephen-Incoming,E4,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,201,8,St.Stephen-Incoming,E4,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,314,-22,St.Stephen-incoming,Legehar-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,295,-57,St.Stephen-incoming,Legehar-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,261,-64,St.Stephen-incoming,Legehar-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,289,-10,St.Stephen-incoming,Legehar-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,66,-4,St.Stephen-incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,90,-27,St.Stephen-incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,58,-29,St.Stephen-incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,84,11,St.Stephen-incoming,Gotera-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,new,84003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,new,84003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,new,84003,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,new,84003,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,98,-11,Gotera-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,76,-34,Gotera-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,97,20,Gotera-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,98,14,Gotera-Incoming,Ghion-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,80,9,Gotera-Incoming,Legehar-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,63,-2,Gotera-Incoming,Legehar-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,67,18,Gotera-Incoming,Legehar-Outgoing,new,84003,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9,Gotera-Incoming,Legehar-Outgoing,new,84003,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,7,0,Mexico-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,10,1,Mexico-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,6,-2,Mexico-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,mexico From West,Through,controlled,940,260,255,-5,Mexico-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,mexico From West,Through,controlled,1840,214,218,4,Mexico-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,mexico From West,Through,controlled,2740,229,230,1,Mexico-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,mexico From West,Through,controlled,3640,250,242,-8,Mexico-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,mexico From West,Left,controlled,940,51,52,1,Mexico-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,mexico From West,Left,controlled,1840,52,56,4,Mexico-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,mexico From West,Left,controlled,2740,53,44,-9,Mexico-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,mexico From West,Left,controlled,3640,48,53,5,Mexico-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0,Bherawi-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1,Bherawi-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,45,-9,Bherawi-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,70,2,Bherawi-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,82,4,Bherawi-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,beharaw From North,Through,controlled,1840,100,83,-17,Bherawi-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,beharaw From North,Through,controlled,2740,71,81,10,Bherawi-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,beharaw From North,Through,controlled,3640,90,87,-3,Bherawi-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,beharaw From North,Left,controlled,940,167,158,-9,Bherawi-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,beharaw From North,Left,controlled,1840,209,212,3,Bherawi-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,beharaw From North,Left,controlled,2740,160,164,4,Bherawi-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,beharaw From North,Left,controlled,3640,184,185,1,Bherawi-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3,Stadium-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,7,-13,Stadium-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,10,-5,Stadium-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,stadium East,Right,branch proxy,940,98,54,-44,1175387137#1,Stadium-R,new,84003,Test
+Legehar,stadium East,Right,branch proxy,1840,48,70,22,1175387137#1,Stadium-R,new,84003,Test
+Legehar,stadium East,Right,branch proxy,2740,80,54,-26,1175387137#1,Stadium-R,new,84003,Test
+Legehar,stadium East,Right,branch proxy,3640,75,68,-7,1175387137#1,Stadium-R,new,84003,Test
+Legehar,stadium East,Through,controlled,940,288,248,-40,Stadium-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,stadium East,Through,controlled,1840,252,232,-20,Stadium-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,stadium East,Through,controlled,2740,280,246,-34,Stadium-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,stadium East,Through,controlled,3640,302,235,-67,Stadium-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,stadium East,Left,controlled,940,131,95,-36,Stadium-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,stadium East,Left,controlled,1840,76,100,24,Stadium-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,stadium East,Left,controlled,2740,142,85,-57,Stadium-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,stadium East,Left,controlled,3640,80,106,26,Stadium-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,new,84003,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,new,84003,Test
+Legehar,cherkos From south,Through,controlled,940,124,134,10,Cherkos-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,new,84003,Test
+Legehar,cherkos From south,Left,controlled,940,39,39,0,Cherkos-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,cherkos From south,Left,controlled,1840,41,37,-4,Cherkos-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,new,84003,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,new,84003,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,13,8,St.Joseph-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,14,8,St.Joseph-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,6,2,St.Joseph-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2,St.Joseph-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,226,26,St.Joseph-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,268,13,St.Joseph-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,227,-44,St.Joseph-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,225,-75,St.Joseph-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Through,controlled,940,169,198,29,St.Joseph-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,218,8,St.Joseph-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,187,-31,St.Joseph-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,184,-63,St.Joseph-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Left,controlled,940,31,48,17,St.Joseph-Incoming,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,47,2,St.Joseph-Incoming,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,38,-15,St.Joseph-Incoming,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,41,-11,St.Joseph-Incoming,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,121,13,151430192#0,4kilo-R,new,84004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9,151430192#0,4kilo-R,new,84004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14,151430192#0,4kilo-R,new,84004,Test
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,137,16,151430192#0,4kilo-R,new,84004,Test
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2,4Kilo-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11,4Kilo-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,125,0,4Kilo-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,157,2,4Kilo-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7,4Kilo-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4,4Kilo-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,25,1,4Kilo-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,35,1,4Kilo-Incoming,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1,678126832,Megenagna-R,new,84004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0,678126832,Megenagna-R,new,84004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2,678126832,Megenagna-R,new,84004,Test
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,28,-1,678126832,Megenagna-R,new,84004,Test
+Saint Estifanos,Megenagna East,Through,controlled,940,225,263,38,Megenagna-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,235,30,Megenagna-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,257,29,Megenagna-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,237,23,Megenagna-Incoming,Stephen-outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2,Megenagna-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,38,1,Megenagna-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,31,-5,Megenagna-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2,Megenagna-Incoming,Bole-Outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0,Bole-Incoming.57,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0,Bole-Incoming.57,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1,Bole-Incoming.57,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0,Bole-Incoming.57,Megenagna-Outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Through,controlled,940,123,130,7,Bole-Incoming.57,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18,Bole-Incoming.57,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6,Bole-Incoming.57,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Through,controlled,3640,130,137,7,Bole-Incoming.57,4Kilo-outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Left,controlled,940,187,167,-20,Bole-Incoming.57,Stephen-outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Left,controlled,1840,220,213,-7,Bole-Incoming.57,Stephen-outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Left,controlled,2740,176,200,24,Bole-Incoming.57,Stephen-outgoing,new,84004,Test
+Saint Estifanos,BOLE South,Left,controlled,3640,177,204,27,Bole-Incoming.57,Stephen-outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,31,3,Legehar-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,35,3,Legehar-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,17,-8,Legehar-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,33,5,Legehar-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Through,controlled,940,243,301,58,Legehar-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,319,29,Legehar-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,263,-47,Legehar-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,270,-16,Legehar-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0,Ghion-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0,Ghion-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1,E0,Ghion-R,new,84004,Test
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1,E0,Ghion-R,new,84004,Test
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3,E0,Ghion-R,new,84004,Test
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1,E0,Ghion-R,new,84004,Test
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6,Ghion-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Through,controlled,1840,39,42,3,Ghion-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Through,controlled,2740,35,36,1,Ghion-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Through,controlled,3640,35,38,3,Ghion-Incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17,Ghion-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4,Ghion-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11,Ghion-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4,Ghion-Incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0,St.Stephen-incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3,St.Stephen-incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1,St.Stephen-incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3,St.Stephen-incoming,St.Joseph-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,201,-10,St.Stephen-Incoming,E4,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,178,-76,St.Stephen-Incoming,E4,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,185,-30,St.Stephen-Incoming,E4,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,197,4,St.Stephen-Incoming,E4,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,315,-21,St.Stephen-incoming,Legehar-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,299,-53,St.Stephen-incoming,Legehar-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,293,-32,St.Stephen-incoming,Legehar-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,280,-19,St.Stephen-incoming,Legehar-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,67,-3,St.Stephen-incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,88,-29,St.Stephen-incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,57,-30,St.Stephen-incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,84,11,St.Stephen-incoming,Gotera-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7,1231041677,Gotera-R,new,84004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1,1231041677,Gotera-R,new,84004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5,1231041677,Gotera-R,new,84004,Test
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2,1231041677,Gotera-R,new,84004,Test
+Saint Joseph,GOTERA From South,Through,controlled,940,109,95,-14,Gotera-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,77,-33,Gotera-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,96,19,Gotera-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,100,16,Gotera-Incoming,Ghion-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Left,controlled,940,71,80,9,Gotera-Incoming,Legehar-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,62,-3,Gotera-Incoming,Legehar-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,68,19,Gotera-Incoming,Legehar-Outgoing,new,84004,Test
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9,Gotera-Incoming,Legehar-Outgoing,new,84004,Test
+Legehar,mexico From West,U-turn,uncontrolled,940,7,8,1,Mexico-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,9,0,Mexico-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,6,-2,Mexico-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1,Mexico-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1,Mexico-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1,Mexico-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0,Mexico-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,mexico From West,Right,uncontrolled,3640,15,16,1,Mexico-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,mexico From West,Through,controlled,940,260,255,-5,Mexico-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,mexico From West,Through,controlled,1840,214,217,3,Mexico-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,mexico From West,Through,controlled,2740,229,230,1,Mexico-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,mexico From West,Through,controlled,3640,250,244,-6,Mexico-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,mexico From West,Left,controlled,940,51,54,3,Mexico-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,mexico From West,Left,controlled,1840,52,55,3,Mexico-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,mexico From West,Left,controlled,2740,53,45,-8,Mexico-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,mexico From West,Left,controlled,3640,48,52,4,Mexico-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0,Bherawi-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1,Bherawi-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0,Bherawi-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1,Bherawi-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4,Bherawi-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,beharaw From North,Right,uncontrolled,1840,54,46,-8,Bherawi-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,beharaw From North,Right,uncontrolled,2740,68,69,1,Bherawi-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,beharaw From North,Right,uncontrolled,3640,78,82,4,Bherawi-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,beharaw From North,Through,controlled,940,68,69,1,Bherawi-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,beharaw From North,Through,controlled,1840,100,84,-16,Bherawi-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,beharaw From North,Through,controlled,2740,71,80,9,Bherawi-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,beharaw From North,Through,controlled,3640,90,88,-2,Bherawi-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,beharaw From North,Left,controlled,940,167,153,-14,Bherawi-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,beharaw From North,Left,controlled,1840,209,218,9,Bherawi-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,beharaw From North,Left,controlled,2740,160,164,4,Bherawi-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,beharaw From North,Left,controlled,3640,184,184,0,Bherawi-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2,Stadium-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3,Stadium-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,stadium East,U-turn,uncontrolled,2740,20,7,-13,Stadium-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,stadium East,U-turn,uncontrolled,3640,15,10,-5,Stadium-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,stadium East,Right,branch proxy,940,98,53,-45,1175387137#1,Stadium-R,new,84004,Test
+Legehar,stadium East,Right,branch proxy,1840,48,69,21,1175387137#1,Stadium-R,new,84004,Test
+Legehar,stadium East,Right,branch proxy,2740,80,59,-21,1175387137#1,Stadium-R,new,84004,Test
+Legehar,stadium East,Right,branch proxy,3640,75,73,-2,1175387137#1,Stadium-R,new,84004,Test
+Legehar,stadium East,Through,controlled,940,288,254,-34,Stadium-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,stadium East,Through,controlled,1840,252,248,-4,Stadium-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,stadium East,Through,controlled,2740,280,244,-36,Stadium-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,stadium East,Through,controlled,3640,302,235,-67,Stadium-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,stadium East,Left,controlled,940,131,110,-21,Stadium-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,stadium East,Left,controlled,1840,76,96,20,Stadium-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,stadium East,Left,controlled,2740,142,83,-59,Stadium-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,stadium East,Left,controlled,3640,80,102,22,Stadium-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0,Cherkos-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0,Cherkos-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1,Cherkos-Incoming,Cherkos-Outgoing,new,84004,Test
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1,Cherkos-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1,Cherkos-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3,Cherkos-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0,Cherkos-Incoming,Stadium-Outgoing,new,84004,Test
+Legehar,cherkos From south,Through,controlled,940,124,134,10,Cherkos-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12,Cherkos-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2,Cherkos-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,cherkos From south,Through,controlled,3640,165,169,4,Cherkos-Incoming,Bherawi-Outgoing,new,84004,Test
+Legehar,cherkos From south,Left,controlled,940,39,39,0,Cherkos-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,cherkos From south,Left,controlled,1840,41,37,-4,Cherkos-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,cherkos From south,Left,controlled,2740,30,33,3,Cherkos-Incoming,Mexico-Outgoing,new,84004,Test
+Legehar,cherkos From south,Left,controlled,3640,56,56,0,Cherkos-Incoming,Mexico-Outgoing,new,84004,Test

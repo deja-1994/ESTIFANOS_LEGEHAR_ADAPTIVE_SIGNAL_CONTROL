@@ -1,0 +1,6 @@
+case,SJ_cohort_hour,SJ_cohort_end,B_left,B_total,B_link2_s,B_both_s,SJ_west_hour,turn_head_s,shared_stop_s,exposed_B
+second,0,0,615.8,1177.8,7.714,20.016,1427.6,1193.4,10.8,3.4
+straight,0,0,615.8,1168.6,6.647,18.698,1430.4,0,0,0
+joseph,95,100,615.8,1173.4,6.711,18.817,1522.6,0,0,0
+balanced,95,100,592,1148.4,6.676,18.705,1468,0,0,0
+priority,95,100,715.6,1267.6,6.734,18.889,1605.8,0,0,0

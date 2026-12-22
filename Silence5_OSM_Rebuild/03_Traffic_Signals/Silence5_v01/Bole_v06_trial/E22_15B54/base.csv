@@ -1,0 +1,49 @@
+case,index,site,approach,movement,observed,scheduled
+anchor,0,Saint Estifanos,STADIUM West,U-turn,20,20
+anchor,1,Saint Estifanos,STADIUM West,Right,1026,1065
+anchor,2,Saint Estifanos,STADIUM West,Through,844,876
+anchor,3,Saint Estifanos,STADIUM West,Left,181,188
+anchor,4,Saint Estifanos,4 KILO North,U-turn,0,0
+anchor,5,Saint Estifanos,4 KILO North,Right,424,481
+anchor,6,Saint Estifanos,4 KILO North,Through,533,533
+anchor,7,Saint Estifanos,4 KILO North,Left,127,127
+anchor,8,Saint Estifanos,Megenagna East,U-turn,0,0
+anchor,9,Saint Estifanos,Megenagna East,Right,116,116
+anchor,10,Saint Estifanos,Megenagna East,Through,872,990
+anchor,11,Saint Estifanos,Megenagna East,Left,129,129
+anchor,12,Saint Estifanos,BOLE South,U-turn,0,0
+anchor,13,Saint Estifanos,BOLE South,Right,12,12
+anchor,14,Saint Estifanos,BOLE South,Through,529,530
+anchor,15,Saint Estifanos,BOLE South,Left,760,863
+anchor,16,Saint Joseph,STADIUM From West,U-turn,0,0
+anchor,17,Saint Joseph,STADIUM From West,Right,113,141
+anchor,18,Saint Joseph,STADIUM From West,Through,1129,1372
+anchor,19,Saint Joseph,STADIUM From West,Left,0,0
+anchor,20,Saint Joseph,GION From North,U-turn,1,1
+anchor,21,Saint Joseph,GION From North,Right,125,139
+anchor,22,Saint Joseph,GION From North,Through,154,154
+anchor,23,Saint Joseph,GION From North,Left,597,576
+anchor,24,Saint Joseph,ESTIFANOS From East,U-turn,10,10
+anchor,25,Saint Joseph,ESTIFANOS From East,Right,873,756
+anchor,26,Saint Joseph,ESTIFANOS From East,Through,1312,1287
+anchor,27,Saint Joseph,ESTIFANOS From East,Left,347,301
+anchor,28,Saint Joseph,GOTERA From South,U-turn,0,0
+anchor,29,Saint Joseph,GOTERA From South,Right,198,191
+anchor,30,Saint Joseph,GOTERA From South,Through,380,380
+anchor,31,Saint Joseph,GOTERA From South,Left,241,269
+anchor,32,Legehar,mexico From West,U-turn,34,34
+anchor,33,Legehar,mexico From West,Right,69,69
+anchor,34,Legehar,mexico From West,Through,953,716
+anchor,35,Legehar,mexico From West,Left,204,204
+anchor,36,Legehar,beharaw From North,U-turn,24,24
+anchor,37,Legehar,beharaw From North,Right,226,226
+anchor,38,Legehar,beharaw From North,Through,329,329
+anchor,39,Legehar,beharaw From North,Left,720,720
+anchor,40,Legehar,stadium East,U-turn,53,53
+anchor,41,Legehar,stadium East,Right,301,267
+anchor,42,Legehar,stadium East,Through,1122,995
+anchor,43,Legehar,stadium East,Left,429,380
+anchor,44,Legehar,cherkos From south,U-turn,19,19
+anchor,45,Legehar,cherkos From south,Right,32,24
+anchor,46,Legehar,cherkos From south,Through,532,533
+anchor,47,Legehar,cherkos From south,Left,166,166

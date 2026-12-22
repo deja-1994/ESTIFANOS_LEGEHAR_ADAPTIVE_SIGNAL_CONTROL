@@ -1,0 +1,5 @@
+Warning: Vehicle 'pre273'; side collision with vehicle 'pre265', lane=':5736089086_0_0', gap=-1.00, time=144.00, stage=laneChange.
+Warning: Vehicle 'main4358'; side collision with vehicle 'main4499', lane=':533591046_2_0', gap=-1.00, time=2045.00, stage=laneChange.
+Warning: Vehicle 'main6791'; side collision with vehicle 'main6413', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=3072.00, stage=laneChange.
+Warning: Vehicle 'main6982'; side collision with vehicle 'main6256', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=3159.00, stage=laneChange.
+Warning: Vehicle 'main9366'; side collision with vehicle 'main9347', lane=':5736089086_0_0', gap=-1.00, time=4028.00, stage=laneChange.

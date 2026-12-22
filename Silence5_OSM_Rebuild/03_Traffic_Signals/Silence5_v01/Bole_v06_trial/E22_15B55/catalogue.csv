@@ -1,0 +1,336 @@
+case,index,added,count,edges
+outer,0,0,380,1231041677 Gotera-Incoming Ghion-Outgoing
+outer,1,0,53,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+outer,2,0,168,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+outer,3,0,48,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+outer,4,0,14,1231041677 Gotera-R St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+outer,5,0,84,1231041677 Gotera-R St.Joseph-Incoming Bole-Outgoing
+outer,6,0,73,1231041677 Gotera-R St.Joseph-Incoming Megenagna-Outgoing
+outer,7,0,6,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+outer,8,0,4,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+outer,9,0,7,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+outer,10,0,3,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+outer,11,0,533,151430192#0 4Kilo-Incoming Bole-Outgoing
+outer,12,0,127,151430192#0 4Kilo-Incoming Megenagna-Outgoing
+outer,13,0,471,151430192#0 4kilo-R St.Stephen-Incoming E4 E3
+outer,14,0,6,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+outer,15,0,4,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+outer,16,0,129,678126832 Megenagna-Incoming Bole-Outgoing
+outer,17,0,279,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+outer,18,0,177,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+outer,19,0,421,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+outer,20,0,113,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+outer,21,0,116,678126832 Megenagna-R 224859359#1 221437408
+outer,22,0,24,Bherawi-Incoming Bherawi-Outgoing E11
+outer,23,0,329,Bherawi-Incoming Cherkos-Outgoing
+outer,24,0,226,Bherawi-Incoming Mexico-Outgoing
+outer,25,0,71,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+outer,26,0,50,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+outer,27,0,319,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+outer,28,0,280,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+outer,29,0,533,Cherkos-Incoming Bherawi-Outgoing E11
+outer,30,0,19,Cherkos-Incoming Cherkos-Outgoing
+outer,31,0,166,Cherkos-Incoming Mexico-Outgoing
+outer,32,0,1,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+outer,33,0,2,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+outer,34,0,13,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+outer,35,0,8,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+outer,36,0,1,E0 Ghion-Incoming Ghion-Outgoing E3
+outer,37,0,154,E0 Ghion-Incoming Gotera-Outgoing
+outer,38,0,49,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+outer,39,0,293,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+outer,40,0,234,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+outer,41,0,25,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+outer,42,0,45,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+outer,43,0,6,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+outer,44,0,2,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+outer,45,0,26,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+outer,46,0,19,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+outer,47,0,16,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+outer,48,0,530,E1 Bole-Incoming.57 4Kilo-outgoing 224859359#1
+outer,49,0,12,E1 Bole-Incoming.57 Megenagna-Outgoing
+outer,50,0,301,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing
+outer,51,0,121,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+outer,52,0,354,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+outer,53,0,87,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+outer,54,0,204,Mexico-Incoming Bherawi-Outgoing E11
+outer,55,0,69,Mexico-Incoming Cherkos-Outgoing
+outer,56,0,34,Mexico-Incoming Mexico-Outgoing
+outer,57,0,63,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+outer,58,0,71,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+outer,59,0,324,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+outer,60,0,258,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+outer,61,1,0,-E12 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+outer,62,1,0,-E12 1175387137#1 Stadium-Incoming Mexico-Outgoing
+outer,63,1,0,-E12 1175387137#1 Stadium-R E11
+outer,64,1,0,Bherawi-Incoming Stadium-Outgoing E12
+outer,65,1,0,Cherkos-Incoming Stadium-Outgoing E12
+outer,66,1,0,Mexico-Incoming Stadium-Outgoing E12
+closed,0,0,380,1231041677 Gotera-Incoming Ghion-Outgoing
+closed,1,0,53,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+closed,2,0,168,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+closed,3,0,48,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+closed,4,0,14,1231041677 Gotera-R St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+closed,5,0,84,1231041677 Gotera-R St.Joseph-Incoming Bole-Outgoing
+closed,6,0,60,1231041677 Gotera-R St.Joseph-Incoming Megenagna-Outgoing
+closed,7,0,26,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+closed,8,0,4,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+closed,9,0,7,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+closed,10,0,3,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+closed,11,0,533,151430192#0 4Kilo-Incoming Bole-Outgoing
+closed,12,0,127,151430192#0 4Kilo-Incoming Megenagna-Outgoing
+closed,13,0,471,151430192#0 4kilo-R St.Stephen-Incoming E4 E3
+closed,14,0,6,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+closed,15,0,4,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+closed,16,0,129,678126832 Megenagna-Incoming Bole-Outgoing
+closed,17,0,279,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+closed,18,0,177,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+closed,19,0,421,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+closed,20,0,113,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+closed,21,0,116,678126832 Megenagna-R 224859359#1 221437408
+closed,22,0,24,Bherawi-Incoming Bherawi-Outgoing E11
+closed,23,0,329,Bherawi-Incoming Cherkos-Outgoing
+closed,24,0,226,Bherawi-Incoming Mexico-Outgoing
+closed,25,0,71,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+closed,26,0,50,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+closed,27,0,285,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+closed,28,0,280,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+closed,29,0,532,Cherkos-Incoming Bherawi-Outgoing E11
+closed,30,0,19,Cherkos-Incoming Cherkos-Outgoing
+closed,31,0,166,Cherkos-Incoming Mexico-Outgoing
+closed,32,0,1,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+closed,33,0,2,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+closed,34,0,13,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+closed,35,0,8,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+closed,36,0,1,E0 Ghion-Incoming Ghion-Outgoing E3
+closed,37,0,154,E0 Ghion-Incoming Gotera-Outgoing
+closed,38,0,49,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+closed,39,0,314,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+closed,40,0,234,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+closed,41,0,74,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+closed,42,0,45,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+closed,43,0,0,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+closed,44,0,0,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+closed,45,0,0,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+closed,46,0,0,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+closed,47,0,16,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+closed,48,0,529,E1 Bole-Incoming.57 4Kilo-outgoing 224859359#1
+closed,49,0,12,E1 Bole-Incoming.57 Megenagna-Outgoing
+closed,50,0,301,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing
+closed,51,0,121,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+closed,52,0,379,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+closed,53,0,87,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+closed,54,0,204,Mexico-Incoming Bherawi-Outgoing E11
+closed,55,0,69,Mexico-Incoming Cherkos-Outgoing
+closed,56,0,34,Mexico-Incoming Mexico-Outgoing
+closed,57,0,101,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+closed,58,0,66,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+closed,59,0,324,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+closed,60,0,258,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+closed,61,1,0,-E12 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+closed,62,1,0,-E12 1175387137#1 Stadium-Incoming Mexico-Outgoing
+closed,63,1,0,-E12 1175387137#1 Stadium-R E11
+closed,64,1,0,Bherawi-Incoming Stadium-Outgoing E12
+closed,65,1,0,Cherkos-Incoming Stadium-Outgoing E12
+closed,66,1,0,Mexico-Incoming Stadium-Outgoing E12
+partial,0,0,380,1231041677 Gotera-Incoming Ghion-Outgoing
+partial,1,0,53,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+partial,2,0,168,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+partial,3,0,44,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+partial,4,0,14,1231041677 Gotera-R St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+partial,5,0,84,1231041677 Gotera-R St.Joseph-Incoming Bole-Outgoing
+partial,6,0,73,1231041677 Gotera-R St.Joseph-Incoming Megenagna-Outgoing
+partial,7,0,6,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+partial,8,0,4,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+partial,9,0,14,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+partial,10,0,3,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+partial,11,0,533,151430192#0 4Kilo-Incoming Bole-Outgoing
+partial,12,0,127,151430192#0 4Kilo-Incoming Megenagna-Outgoing
+partial,13,0,471,151430192#0 4kilo-R St.Stephen-Incoming E4 E3
+partial,14,0,0,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+partial,15,0,4,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+partial,16,0,129,678126832 Megenagna-Incoming Bole-Outgoing
+partial,17,0,179,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+partial,18,0,195,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+partial,19,0,421,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+partial,20,0,113,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+partial,21,0,116,678126832 Megenagna-R 224859359#1 221437408
+partial,22,0,24,Bherawi-Incoming Bherawi-Outgoing E11
+partial,23,0,329,Bherawi-Incoming Cherkos-Outgoing
+partial,24,0,226,Bherawi-Incoming Mexico-Outgoing
+partial,25,0,71,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+partial,26,0,45,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+partial,27,0,304,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+partial,28,0,266,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+partial,29,0,532,Cherkos-Incoming Bherawi-Outgoing E11
+partial,30,0,19,Cherkos-Incoming Cherkos-Outgoing
+partial,31,0,166,Cherkos-Incoming Mexico-Outgoing
+partial,32,0,1,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+partial,33,0,2,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+partial,34,0,0,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+partial,35,0,8,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+partial,36,0,1,E0 Ghion-Incoming Ghion-Outgoing E3
+partial,37,0,154,E0 Ghion-Incoming Gotera-Outgoing
+partial,38,0,49,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+partial,39,0,314,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+partial,40,0,234,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+partial,41,0,25,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+partial,42,0,45,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+partial,43,0,0,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+partial,44,0,0,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+partial,45,0,0,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+partial,46,0,1,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+partial,47,0,54,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+partial,48,0,529,E1 Bole-Incoming.57 4Kilo-outgoing 224859359#1
+partial,49,0,12,E1 Bole-Incoming.57 Megenagna-Outgoing
+partial,50,0,301,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing
+partial,51,0,121,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+partial,52,0,354,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+partial,53,0,87,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+partial,54,0,204,Mexico-Incoming Bherawi-Outgoing E11
+partial,55,0,69,Mexico-Incoming Cherkos-Outgoing
+partial,56,0,34,Mexico-Incoming Mexico-Outgoing
+partial,57,0,63,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+partial,58,0,71,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+partial,59,0,324,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+partial,60,0,258,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+partial,61,1,31,-E12 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+partial,62,1,120,-E12 1175387137#1 Stadium-Incoming Mexico-Outgoing
+partial,63,1,0,-E12 1175387137#1 Stadium-R E11
+partial,64,1,34,Bherawi-Incoming Stadium-Outgoing E12
+partial,65,1,21,Cherkos-Incoming Stadium-Outgoing E12
+partial,66,1,165,Mexico-Incoming Stadium-Outgoing E12
+open,0,0,380,1231041677 Gotera-Incoming Ghion-Outgoing
+open,1,0,53,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+open,2,0,140,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+open,3,0,48,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+open,4,0,21,1231041677 Gotera-R St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+open,5,0,84,1231041677 Gotera-R St.Joseph-Incoming Bole-Outgoing
+open,6,0,73,1231041677 Gotera-R St.Joseph-Incoming Megenagna-Outgoing
+open,7,0,6,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+open,8,0,4,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+open,9,0,7,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+open,10,0,3,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+open,11,0,533,151430192#0 4Kilo-Incoming Bole-Outgoing
+open,12,0,127,151430192#0 4Kilo-Incoming Megenagna-Outgoing
+open,13,0,458,151430192#0 4kilo-R St.Stephen-Incoming E4 E3
+open,14,0,5,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+open,15,0,4,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+open,16,0,129,678126832 Megenagna-Incoming Bole-Outgoing
+open,17,0,320,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+open,18,0,177,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+open,19,0,350,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+open,20,0,113,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+open,21,0,116,678126832 Megenagna-R 224859359#1 221437408
+open,22,0,24,Bherawi-Incoming Bherawi-Outgoing E11
+open,23,0,329,Bherawi-Incoming Cherkos-Outgoing
+open,24,0,226,Bherawi-Incoming Mexico-Outgoing
+open,25,0,71,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+open,26,0,50,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+open,27,0,319,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+open,28,0,280,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+open,29,0,532,Cherkos-Incoming Bherawi-Outgoing E11
+open,30,0,19,Cherkos-Incoming Cherkos-Outgoing
+open,31,0,166,Cherkos-Incoming Mexico-Outgoing
+open,32,0,0,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+open,33,0,2,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+open,34,0,13,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+open,35,0,8,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+open,36,0,1,E0 Ghion-Incoming Ghion-Outgoing E3
+open,37,0,154,E0 Ghion-Incoming Gotera-Outgoing
+open,38,0,70,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+open,39,0,293,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+open,40,0,234,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+open,41,0,25,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+open,42,0,31,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+open,43,0,6,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+open,44,0,2,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+open,45,0,26,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+open,46,0,19,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+open,47,0,16,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+open,48,0,529,E1 Bole-Incoming.57 4Kilo-outgoing 224859359#1
+open,49,0,12,E1 Bole-Incoming.57 Megenagna-Outgoing
+open,50,0,312,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing
+open,51,0,121,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+open,52,0,317,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+open,53,0,87,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+open,54,0,204,Mexico-Incoming Bherawi-Outgoing E11
+open,55,0,69,Mexico-Incoming Cherkos-Outgoing
+open,56,0,34,Mexico-Incoming Mexico-Outgoing
+open,57,0,36,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+open,58,0,18,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+open,59,0,286,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+open,60,0,200,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+open,61,1,49,-E12 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+open,62,1,277,-E12 1175387137#1 Stadium-Incoming Mexico-Outgoing
+open,63,1,34,-E12 1175387137#1 Stadium-R E11
+open,64,1,0,Bherawi-Incoming Stadium-Outgoing E12
+open,65,1,9,Cherkos-Incoming Stadium-Outgoing E12
+open,66,1,413,Mexico-Incoming Stadium-Outgoing E12
+balanced,0,0,380,1231041677 Gotera-Incoming Ghion-Outgoing
+balanced,1,0,25,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+balanced,2,0,168,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+balanced,3,0,48,1231041677 Gotera-Incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+balanced,4,0,14,1231041677 Gotera-R St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+balanced,5,0,84,1231041677 Gotera-R St.Joseph-Incoming Bole-Outgoing
+balanced,6,0,78,1231041677 Gotera-R St.Joseph-Incoming Megenagna-Outgoing
+balanced,7,0,8,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+balanced,8,0,4,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+balanced,9,0,7,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+balanced,10,0,3,1231041677 Gotera-R St.Joseph-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+balanced,11,0,533,151430192#0 4Kilo-Incoming Bole-Outgoing
+balanced,12,0,127,151430192#0 4Kilo-Incoming Megenagna-Outgoing
+balanced,13,0,457,151430192#0 4kilo-R St.Stephen-Incoming E4 E3
+balanced,14,0,5,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+balanced,15,0,4,151430192#0 4kilo-R St.Stephen-Incoming St.Stephen-incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+balanced,16,0,129,678126832 Megenagna-Incoming Bole-Outgoing
+balanced,17,0,320,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming E4 E3
+balanced,18,0,177,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+balanced,19,0,350,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+balanced,20,0,113,678126832 Megenagna-Incoming Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+balanced,21,0,116,678126832 Megenagna-R 224859359#1 221437408
+balanced,22,0,24,Bherawi-Incoming Bherawi-Outgoing E11
+balanced,23,0,329,Bherawi-Incoming Cherkos-Outgoing
+balanced,24,0,226,Bherawi-Incoming Mexico-Outgoing
+balanced,25,0,43,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+balanced,26,0,50,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+balanced,27,0,319,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+balanced,28,0,280,Bherawi-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+balanced,29,0,532,Cherkos-Incoming Bherawi-Outgoing E11
+balanced,30,0,19,Cherkos-Incoming Cherkos-Outgoing
+balanced,31,0,166,Cherkos-Incoming Mexico-Outgoing
+balanced,32,0,1,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+balanced,33,0,2,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+balanced,34,0,13,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+balanced,35,0,8,Cherkos-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+balanced,36,0,1,E0 Ghion-Incoming Ghion-Outgoing E3
+balanced,37,0,154,E0 Ghion-Incoming Gotera-Outgoing
+balanced,38,0,49,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+balanced,39,0,293,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+balanced,40,0,255,E0 Ghion-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+balanced,41,0,25,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+balanced,42,0,45,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+balanced,43,0,6,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+balanced,44,0,2,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+balanced,45,0,26,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+balanced,46,0,19,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+balanced,47,0,2,E0 Ghion-R 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+balanced,48,0,529,E1 Bole-Incoming.57 4Kilo-outgoing 224859359#1
+balanced,49,0,12,E1 Bole-Incoming.57 Megenagna-Outgoing
+balanced,50,0,312,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Gotera-Outgoing
+balanced,51,0,121,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+balanced,52,0,354,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-Incoming Mexico-Outgoing
+balanced,53,0,50,E1 Bole-Incoming.57 Stephen-outgoing St.Stephen-Incoming St.Stephen-incoming Legehar-Outgoing 717920971#1 717920971#2 1176305612#2 1175387137#1 Stadium-R E11
+balanced,54,0,204,Mexico-Incoming Bherawi-Outgoing E11
+balanced,55,0,69,Mexico-Incoming Cherkos-Outgoing
+balanced,56,0,34,Mexico-Incoming Mexico-Outgoing
+balanced,57,0,63,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing
+balanced,58,0,64,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming 4Kilo-outgoing 224859359#1 221437408
+balanced,59,0,286,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Bole-Outgoing
+balanced,60,0,154,Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming St.Joseph-Outgoing St.Joseph-Incoming Megenagna-Outgoing
+balanced,61,1,77,-E12 1175387137#1 Stadium-Incoming Cherkos-Outgoing
+balanced,62,1,198,-E12 1175387137#1 Stadium-Incoming Mexico-Outgoing
+balanced,63,1,85,-E12 1175387137#1 Stadium-R E11
+balanced,64,1,28,Bherawi-Incoming Stadium-Outgoing E12
+balanced,65,1,8,Cherkos-Incoming Stadium-Outgoing E12
+balanced,66,1,386,Mexico-Incoming Stadium-Outgoing E12

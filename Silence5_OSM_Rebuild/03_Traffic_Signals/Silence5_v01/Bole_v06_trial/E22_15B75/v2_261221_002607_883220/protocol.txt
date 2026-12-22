@@ -1,0 +1,1 @@
+Estimated route mix sensitivity vs B72 offset 0. Greedy weighted squared error for main passage totals, denominators max(50,target). At most 2 percent of main slots, 10 percent turnover per complete route and 5 percent cross-origin turnover per origin. Main departures and all warm-up trips preserved. Segment matches exclude reassigned IDs. No independent validation.

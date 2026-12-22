@@ -1,0 +1,51 @@
+case,index,site,approach,movement,observed,scheduled
+coupled,0,Saint Estifanos,STADIUM West,U-turn,20,20
+coupled,1,Saint Estifanos,STADIUM West,Right,1026,1050
+coupled,2,Saint Estifanos,STADIUM West,Through,844,864
+coupled,3,Saint Estifanos,STADIUM West,Left,181,185
+coupled,4,Saint Estifanos,4 KILO North,U-turn,0,0
+coupled,5,Saint Estifanos,4 KILO North,Right,424,485
+coupled,6,Saint Estifanos,4 KILO North,Through,533,538
+coupled,7,Saint Estifanos,4 KILO North,Left,127,128
+coupled,8,Saint Estifanos,Megenagna East,U-turn,0,0
+coupled,9,Saint Estifanos,Megenagna East,Right,116,117
+coupled,10,Saint Estifanos,Megenagna East,Through,872,997
+coupled,11,Saint Estifanos,Megenagna East,Left,129,130
+coupled,12,Saint Estifanos,BOLE South,U-turn,0,0
+coupled,13,Saint Estifanos,BOLE South,Right,12,12
+coupled,14,Saint Estifanos,BOLE South,Through,529,534
+coupled,15,Saint Estifanos,BOLE South,Left,760,869
+coupled,16,Saint Joseph,STADIUM From West,U-turn,0,0
+coupled,17,Saint Joseph,STADIUM From West,Right,113,133
+coupled,18,Saint Joseph,STADIUM From West,Through,1129,1317
+coupled,19,Saint Joseph,STADIUM From West,Left,0,0
+coupled,20,Saint Joseph,GION From North,U-turn,1,1
+coupled,21,Saint Joseph,GION From North,Right,125,140
+coupled,22,Saint Joseph,GION From North,Through,154,156
+coupled,23,Saint Joseph,GION From North,Left,597,595
+coupled,24,Saint Joseph,ESTIFANOS From East,U-turn,10,10
+coupled,25,Saint Joseph,ESTIFANOS From East,Right,873,765
+coupled,26,Saint Joseph,ESTIFANOS From East,Through,1312,1292
+coupled,27,Saint Joseph,ESTIFANOS From East,Left,347,304
+coupled,28,Saint Joseph,GOTERA From South,U-turn,0,0
+coupled,29,Saint Joseph,GOTERA From South,Right,198,197
+coupled,30,Saint Joseph,GOTERA From South,Through,380,384
+coupled,31,Saint Joseph,GOTERA From South,Left,241,270
+coupled,32,Legehar,mexico From West,U-turn,34,34
+coupled,33,Legehar,mexico From West,Right,69,70
+coupled,34,Legehar,mexico From West,Through,953,800
+coupled,35,Legehar,mexico From West,Left,204,206
+coupled,36,Legehar,beharaw From North,U-turn,24,24
+coupled,37,Legehar,beharaw From North,Right,226,228
+coupled,38,Legehar,beharaw From North,Through,329,332
+coupled,39,Legehar,beharaw From North,Left,720,604
+coupled,40,Legehar,stadium East,U-turn,53,53
+coupled,41,Legehar,stadium East,Right,301,272
+coupled,42,Legehar,stadium East,Through,1122,1012
+coupled,43,Legehar,stadium East,Left,429,387
+coupled,44,Legehar,cherkos From south,U-turn,19,19
+coupled,45,Legehar,cherkos From south,Right,32,27
+coupled,46,Legehar,cherkos From south,Through,532,537
+coupled,47,Legehar,cherkos From south,Left,166,168
+coupled,48,side,-E12,entry,,22
+coupled,49,side,E12,exit,,34

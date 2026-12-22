@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-18T20:59:02.652970+09:00 by Eclipse SUMO sumo 1.27.1
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="Critical.net.xml"/>
+        <route-files value="Silence5.rou.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="outputs/summary.xml"/>
+        <tripinfo-output value="outputs/tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <vehroute-output value="outputs/vehroute.xml"/>
+        <vehroute-output.exit-times value="true"/>
+        <vehroute-output.write-unfinished value="true"/>
+        <vehroute-output.internal value="true"/>
+        <lanechange-output value="outputs/lanechanges.xml"/>
+        <collision-output value="outputs/collisions.xml"/>
+        <statistic-output value="outputs/statistics.xml"/>
+    </output>
+
+    <time>
+        <end value="8140"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <time-to-teleport value="-1"/>
+    </processing>
+
+    <report>
+        <error-log value="outputs/warnings.log"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="25127"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<collisions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/collision_file.xsd">
+    <collision time="144.00" type="side" lane=":5736089086_0_0" pos="11.08" collider="pre273" victim="pre265" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="0.00" victimSpeed="0.00" colliderFront="1453.00,804.23" colliderBack="1454.53,808.96" victimFront="1454.70,803.90" victimBack="1455.17,808.88"/>
+    <collision time="2415.00" type="side" lane=":533591046_2_2" pos="2.74" collider="main5415" victim="main5512" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="6.17" victimSpeed="0.00" colliderFront="498.20,833.00" colliderBack="503.14,833.71" victimFront="495.42,832.36" victimBack="500.39,833.23"/>
+    <collision time="3138.00" type="side" lane=":533591046_2_0" pos="5.42" collider="main4842" victim="main6016" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="0.46" victimSpeed="0.00" colliderFront="494.46,839.55" colliderBack="499.35,840.18" victimFront="494.47,839.99" victimBack="499.47,840.22"/>
+    <collision time="4300.00" type="side" lane=":5736089086_0_0" pos="11.06" collider="main10159" victim="main10134" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="0.02" victimSpeed="0.00" colliderFront="1453.01,804.25" colliderBack="1454.54,808.98" victimFront="1454.70,803.90" victimBack="1455.17,808.88"/>
+    <collision time="4305.00" type="junction" lane=":5736089086_0_0" pos="11.06" collider="main10159" victim="main10161" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="0.00" victimSpeed="1.98" colliderFront="1453.01,804.25" colliderBack="1454.54,808.98" victimFront="1455.15,808.64" victimBack="1455.62,813.62"/>
+    <collision time="4337.00" type="side" lane=":cluster14181439513_1642556856_3305993139_0_0" pos="13.64" collider="main9787" victim="main8489" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="0.01" victimSpeed="0.00" colliderFront="1585.19,736.32" colliderBack="1590.18,736.21" victimFront="1585.25,734.83" victimBack="1590.21,735.37"/>
+</collisions>

@@ -1,0 +1,190 @@
+<extract><tlLogic id="Legehar" type="static" programID="0" offset="0">
+        <phase duration="66" state="GGGrrrrrrGGrrrrr" name="EW through G" />
+        <phase duration="3" state="yyyrrrrrryyrrrrr" name="EW through y" />
+        <phase duration="32" state="rrrGGrrrrrrGrrrr" name="EW turns G" />
+        <phase duration="3" state="rrryyrrrrrryrrrr" name="EW turns y" />
+        <phase duration="27" state="rrrrrGGGrrrrGGrr" name="NS through G" />
+        <phase duration="3" state="rrrrryyyrrrryyrr" name="NS through y" />
+        <phase duration="51" state="rrrrrrrrGrrrrrGG" name="NS turns G" />
+        <phase duration="3" state="rrrrrrrryrrrrryy" name="NS turns y" />
+    </tlLogic>
+    <tlLogic id="St.Joseph" type="static" programID="0" offset="0">
+        <phase duration="84" state="GGrrrrrrrGGGrrrr" name="EW through green" />
+        <phase duration="3" state="yyrrrrrrryyyrrrr" name="EW through yellow" />
+        <phase duration="24" state="rrGGrrrrrrrrrrrr" name="Estifanos to Gotera green" />
+        <phase duration="3" state="rryyrrrrrrrrrrrr" name="Estifanos to Gotera yellow" />
+        <phase duration="28" state="rrrrGGGGGrrrrrrr" name="Gotera approach green" />
+        <phase duration="3" state="rrrryyyyyrrrrrrr" name="Gotera approach yellow" />
+        <phase duration="40" state="rrrrrrrrrrrrGGGG" name="Ghion approach green" />
+        <phase duration="3" state="rrrrrrrrrrrryyyy" name="Ghion approach yellow" />
+    </tlLogic>
+    <tlLogic id="St.Stephen" type="static" programID="0" offset="0">
+        <phase duration="66" state="GGGrrrrrrGGrrrr" name="EW_through_G" />
+        <phase duration="3" state="yyyrrrrrryyrrrr" name="EW_through_y" />
+        <phase duration="28" state="rrrGrrrrrrrGrrr" name="EW_turns_G" />
+        <phase duration="3" state="rrryrrrrrrryrrr" name="EW_turns_y" />
+        <phase duration="42" state="rrrrGGrrrrrrGGr" name="NS_through_G" />
+        <phase duration="3" state="rrrryyrrrrrryyr" name="NS_through_y" />
+        <phase duration="40" state="rrrrrrGGGrrrrrG" name="NS_turns_G" />
+        <phase duration="3" state="rrrrrryyyrrrrry" name="NS_turns_y" />
+    </tlLogic>
+
+    <junction id="1642556860" type="priority" x="1093.89" y="723.23" incLanes="1231041677_0 1231041677_1 1231041677_2" intLanes=":1642556860_0_0 :1642556860_0_1 :1642556860_2_0 :1642556860_2_1 :1642556860_2_2" shape="1090.22,734.69 1099.92,733.65 1099.94,732.70 1100.08,732.51 1100.31,732.52 1100.62,732.72 1101.01,733.12 1105.06,727.89 1103.50,726.48 1102.03,725.58 1100.73,724.88 1099.67,724.09 1098.93,722.89 1098.57,720.99 1088.99,721.52">
+        <request index="0" response="00000" foes="00000" cont="0" />
+        <request index="1" response="00000" foes="00000" cont="0" />
+        <request index="2" response="00000" foes="00000" cont="0" />
+        <request index="3" response="00000" foes="00000" cont="0" />
+        <request index="4" response="00000" foes="00000" cont="0" />
+    </junction>
+    <junction id="533591046" type="priority" x="492.40" y="835.42" incLanes="1175387137#1_0 1175387137#1_1 1175387137#1_2" intLanes=":533591046_0_0 :533591046_0_1 :533591046_2_0 :533591046_2_1 :533591046_2_2 :533591046_2_3" shape="499.47,841.96 501.24,831.61 493.88,830.34 488.44,829.41 483.94,828.74 479.42,828.22 473.92,827.76 466.48,827.26 465.65,840.23 465.74,841.35 467.13,847.60 473.97,845.75 479.04,843.94 483.24,842.40 487.45,841.40 492.57,841.17">
+        <request index="0" response="000000" foes="000000" cont="0" />
+        <request index="1" response="000000" foes="000000" cont="0" />
+        <request index="2" response="000000" foes="000000" cont="0" />
+        <request index="3" response="000000" foes="000000" cont="0" />
+        <request index="4" response="000000" foes="000000" cont="0" />
+        <request index="5" response="000000" foes="000000" cont="0" />
+    </junction>
+    <junction id="Legehar" type="traffic_light" x="411.44" y="828.69" incLanes="Stadium-Incoming_0 Stadium-Incoming_1 Stadium-Incoming_2 Stadium-Incoming_3 Cherkos-Incoming_0 Cherkos-Incoming_1 Cherkos-Incoming_2 Cherkos-Incoming_3 Mexico-Incoming_0 Mexico-Incoming_1 Mexico-Incoming_2 Bherawi-Incoming_0 Bherawi-Incoming_1 Bherawi-Incoming_2 Bherawi-Incoming_3" intLanes=":Legehar_0_0 :Legehar_0_1 :Legehar_0_2 :Legehar_3_0 :Legehar_3_1 :Legehar_23_0 :Legehar_6_0 :Legehar_7_0 :Legehar_7_1 :Legehar_7_2 :Legehar_10_0 :Legehar_11_0 :Legehar_12_0 :Legehar_13_0 :Legehar_13_1 :Legehar_15_0 :Legehar_24_0 :Legehar_17_0 :Legehar_18_0 :Legehar_18_1 :Legehar_20_0 :Legehar_20_1 :Legehar_22_0" shape="430.29,837.57 436.67,811.35 433.77,810.58 431.54,809.32 429.95,807.56 429.02,805.31 428.75,802.55 429.12,799.31 399.08,796.04 397.93,800.14 396.18,803.41 393.82,805.84 390.86,807.44 387.30,808.21 383.14,808.15 381.71,832.00 384.72,832.51 387.09,833.69 388.81,835.51 389.90,838.00 390.34,841.14 390.14,844.94 416.48,845.26 417.10,842.30 418.39,840.01 420.35,838.40 422.99,837.45 426.30,837.17" radius="10.00">
+        <request index="0" response="00000000000000000000000" foes="01111111000011110000000" cont="0" />
+        <request index="1" response="00000000000000000000000" foes="01111111000011110000000" cont="0" />
+        <request index="2" response="00000000000000000000000" foes="01111111000011110000000" cont="0" />
+        <request index="3" response="00000000110000000000000" foes="01111000110111110000000" cont="0" />
+        <request index="4" response="00000000110000000000000" foes="01111000110111110000000" cont="0" />
+        <request index="5" response="01100000000000000000000" foes="01100000000000000000000" cont="1" />
+        <request index="6" response="00000000110000000000000" foes="00000000110000000000000" cont="0" />
+        <request index="7" response="00000001110000000011111" foes="11100001110000000011111" cont="0" />
+        <request index="8" response="00000001110000000011111" foes="11100001110000000011111" cont="0" />
+        <request index="9" response="00000001110000000011111" foes="11100001110000000011111" cont="0" />
+        <request index="10" response="00011001110000000011111" foes="00011001110000000011111" cont="0" />
+        <request index="11" response="00011000000000000011000" foes="00011000000000000011000" cont="0" />
+        <request index="12" response="00000000000000000000000" foes="00000000000000000000000" cont="0" />
+        <request index="13" response="00000000000000000000000" foes="01111000000011111011000" cont="0" />
+        <request index="14" response="00000000000000000000000" foes="01111000000011111011000" cont="0" />
+        <request index="15" response="00000000000000000000111" foes="01111000000011110000111" cont="0" />
+        <request index="16" response="00000000000000000000111" foes="00000000000000000000111" cont="1" />
+        <request index="17" response="00000000000000000000111" foes="00000000000000000000111" cont="0" />
+        <request index="18" response="00000001110000000011111" foes="00000001110110000011111" cont="0" />
+        <request index="19" response="00000001110000000011111" foes="00000001110110000011111" cont="0" />
+        <request index="20" response="00000001110001110011111" foes="00000001110001110111111" cont="0" />
+        <request index="21" response="00000001110001110011111" foes="00000001110001110111111" cont="0" />
+        <request index="22" response="00000000000001110000000" foes="00000000000001110000000" cont="0" />
+    </junction>
+    <junction id="St.Joseph" type="traffic_light" x="1095.56" y="790.86" incLanes="St.Stephen-incoming_0 St.Stephen-incoming_1 St.Stephen-incoming_2 St.Stephen-incoming_3 Gotera-Incoming_0 Gotera-Incoming_1 Gotera-Incoming_2 Legehar-Incoming_0 Legehar-Incoming_1 Legehar-Incoming_2 Ghion-Incoming_0 Ghion-Incoming_1 Ghion-Incoming_2" intLanes=":St.Joseph_0_0 :St.Joseph_0_1 :St.Joseph_2_0 :St.Joseph_2_1 :St.Joseph_19_0 :St.Joseph_5_0 :St.Joseph_5_1 :St.Joseph_5_2 :St.Joseph_8_0 :St.Joseph_8_1 :St.Joseph_10_0 :St.Joseph_11_0 :St.Joseph_11_1 :St.Joseph_11_2 :St.Joseph_14_0 :St.Joseph_14_1 :St.Joseph_16_0 :St.Joseph_16_1 :St.Joseph_18_0" shape="1115.59,797.76 1107.75,771.83 1105.58,772.03 1104.78,771.70 1104.17,771.09 1103.76,770.19 1103.54,769.01 1075.61,769.98 1075.53,773.06 1075.04,775.67 1074.16,777.81 1072.87,779.48 1071.19,780.69 1069.10,781.43 1075.14,805.37 1077.49,805.20 1078.21,805.54 1078.63,806.16 1078.75,807.08 1078.56,808.27 1100.17,813.51 1101.48,809.40 1103.29,805.88 1105.61,802.96 1108.43,800.63 1111.76,798.90" fringe="outer">
+        <request index="0" response="0000000000000000000" foes="0111100000011100000" cont="0" />
+        <request index="1" response="0000000000000000000" foes="0111100000011100000" cont="0" />
+        <request index="2" response="0000011100000000000" foes="0111111101111100000" cont="0" />
+        <request index="3" response="0000011100000000000" foes="0111111101111100000" cont="0" />
+        <request index="4" response="0110000000000000000" foes="0110000000000000000" cont="1" />
+        <request index="5" response="0000011100000001111" foes="1110011100000001111" cont="0" />
+        <request index="6" response="0000011100000001111" foes="1110011100000001111" cont="0" />
+        <request index="7" response="0000011100000001111" foes="1110011100000001111" cont="0" />
+        <request index="8" response="0001111100000001100" foes="0011111100000001100" cont="0" />
+        <request index="9" response="0001111100000001100" foes="0001111100000001100" cont="0" />
+        <request index="10" response="0001100000000000000" foes="0001100000000000000" cont="0" />
+        <request index="11" response="0000000000000000000" foes="0111100001111101100" cont="0" />
+        <request index="12" response="0000000000000000000" foes="0111100001111101100" cont="0" />
+        <request index="13" response="0000000000000000000" foes="0111100001111101100" cont="0" />
+        <request index="14" response="0000011100000001111" foes="0000011111100001111" cont="0" />
+        <request index="15" response="0000011100000001111" foes="0000011111100001111" cont="0" />
+        <request index="16" response="0000011100111101111" foes="0000011100111111111" cont="0" />
+        <request index="17" response="0000011100011101111" foes="0000011100011111111" cont="0" />
+        <request index="18" response="0000000000011100000" foes="0000000000011100000" cont="0" />
+    </junction>
+    <junction id="St.Stephen" type="traffic_light" x="1461.65" y="720.40" incLanes="Megenagna-Incoming_0 Megenagna-Incoming_1 Megenagna-Incoming_2 Megenagna-Incoming_3 Bole-Incoming.57_0 Bole-Incoming.57_1 Bole-Incoming.57_2 Bole-Incoming.57_3 Bole-Incoming.57_4 St.Joseph-Incoming_0 St.Joseph-Incoming_1 St.Joseph-Incoming_2 St.Joseph-Incoming_3 St.Joseph-Incoming_4 4Kilo-Incoming_0 4Kilo-Incoming_1 4Kilo-Incoming_2" intLanes=":St.Stephen_0_0 :St.Stephen_0_1 :St.Stephen_0_2 :St.Stephen_3_0 :St.Stephen_4_0 :St.Stephen_5_0 :St.Stephen_5_1 :St.Stephen_7_0 :St.Stephen_7_1 :St.Stephen_7_2 :St.Stephen_10_0 :St.Stephen_10_1 :St.Stephen_12_0 :St.Stephen_12_1 :St.Stephen_14_0 :St.Stephen_19_0 :St.Stephen_16_0 :St.Stephen_16_1 :St.Stephen_18_0" shape="1499.87,736.93 1497.49,711.49 1495.39,706.24 1476.50,681.15 1467.83,688.31 1461.03,694.67 1454.95,700.13 1448.47,704.59 1440.45,707.92 1429.76,710.02 1435.78,747.06 1440.92,746.50 1445.09,746.64 1448.29,747.49 1450.51,749.05 1451.77,751.32 1452.06,754.29 1476.35,758.34 1477.90,752.34 1480.39,747.31 1483.84,743.26 1488.23,740.18 1493.58,738.07" radius="10.00">
+        <request index="0" response="0000100001111100000" foes="1110100001111100000" cont="0" />
+        <request index="1" response="0000100001111100000" foes="1110100001111100000" cont="0" />
+        <request index="2" response="0000100001111100000" foes="1110100001111100000" cont="0" />
+        <request index="3" response="1110011001111100000" foes="1110011001111100000" cont="0" />
+        <request index="4" response="0000011000000000000" foes="0000011000000000000" cont="0" />
+        <request index="5" response="0000011000000000000" foes="1000011000000001111" cont="0" />
+        <request index="6" response="0000011000000000000" foes="1000011000000001111" cont="0" />
+        <request index="7" response="0000000000000000000" foes="0111111000000001111" cont="0" />
+        <request index="8" response="0000000000000000000" foes="0111111000000001111" cont="0" />
+        <request index="9" response="0000000000000000000" foes="0111111000000001111" cont="0" />
+        <request index="10" response="0000000000000000000" foes="0000000000000000000" cont="0" />
+        <request index="11" response="0000000000000000000" foes="0000000000000000000" cont="0" />
+        <request index="12" response="0000000001110000000" foes="0110000001111111000" cont="0" />
+        <request index="13" response="0000000001110000000" foes="0110000001111111000" cont="0" />
+        <request index="14" response="0000000001110000000" foes="1110000001110000111" cont="0" />
+        <request index="15" response="0000000001110000000" foes="0000000001110000000" cont="1" />
+        <request index="16" response="0000111001110000111" foes="0000111001110001111" cont="0" />
+        <request index="17" response="0000111001110000111" foes="0000111001110001111" cont="0" />
+        <request index="18" response="0000100000001100111" foes="0000100000001101111" cont="0" />
+    </junction>
+    <connection from="1175387137#1" to="Stadium-R" fromLane="0" toLane="0" via=":533591046_0_0" dir="R" state="M" />
+    <connection from="1175387137#1" to="Stadium-R" fromLane="0" toLane="1" via=":533591046_0_1" dir="R" state="M" />
+    <connection from="1175387137#1" to="Stadium-Incoming" fromLane="0" toLane="0" via=":533591046_2_0" dir="s" state="M" />
+    <connection from="1175387137#1" to="Stadium-Incoming" fromLane="1" toLane="1" via=":533591046_2_1" dir="s" state="M" />
+    <connection from="1175387137#1" to="Stadium-Incoming" fromLane="2" toLane="2" via=":533591046_2_2" dir="s" state="M" />
+    <connection from="1175387137#1" to="Stadium-Incoming" fromLane="2" toLane="3" via=":533591046_2_3" dir="s" state="M" />
+    <connection from="1231041677" to="Gotera-R" fromLane="0" toLane="0" via=":1642556860_0_0" dir="r" state="M" />
+    <connection from="1231041677" to="Gotera-R" fromLane="0" toLane="1" via=":1642556860_0_1" dir="r" state="M" />
+    <connection from="1231041677" to="Gotera-Incoming" fromLane="1" toLane="0" via=":1642556860_2_0" dir="s" state="M" />
+    <connection from="1231041677" to="Gotera-Incoming" fromLane="1" toLane="1" via=":1642556860_2_1" dir="s" state="M" />
+    <connection from="1231041677" to="Gotera-Incoming" fromLane="2" toLane="2" via=":1642556860_2_2" dir="s" state="M" />
+    <connection from="4Kilo-Incoming" to="Bole-Outgoing" fromLane="0" toLane="2" via=":St.Stephen_16_0" tl="St.Stephen" linkIndex="12" dir="L" state="o" />
+    <connection from="4Kilo-Incoming" to="Bole-Outgoing" fromLane="1" toLane="3" via=":St.Stephen_16_1" tl="St.Stephen" linkIndex="13" dir="L" state="o" />
+    <connection from="4Kilo-Incoming" to="Megenagna-Outgoing" fromLane="2" toLane="2" via=":St.Stephen_18_0" tl="St.Stephen" linkIndex="14" dir="l" state="o" />
+    <connection from="Bherawi-Incoming" to="Mexico-Outgoing" fromLane="0" toLane="0" uncontrolled="1" via=":Legehar_17_0" dir="r" state="m" />
+    <connection from="Bherawi-Incoming" to="Cherkos-Outgoing" fromLane="0" toLane="1" via=":Legehar_18_0" tl="Legehar" linkIndex="12" dir="s" state="o" />
+    <connection from="Bherawi-Incoming" to="Cherkos-Outgoing" fromLane="1" toLane="2" via=":Legehar_18_1" tl="Legehar" linkIndex="13" dir="s" state="o" />
+    <connection from="Bherawi-Incoming" to="Stadium-Outgoing" fromLane="2" toLane="1" via=":Legehar_20_0" tl="Legehar" linkIndex="14" dir="l" state="o" />
+    <connection from="Bherawi-Incoming" to="Stadium-Outgoing" fromLane="3" toLane="2" via=":Legehar_20_1" tl="Legehar" linkIndex="15" dir="l" state="o" />
+    <connection from="Bherawi-Incoming" to="Bherawi-Outgoing" fromLane="3" toLane="2" uncontrolled="1" via=":Legehar_22_0" dir="t" state="m" />
+    <connection from="Bole-Incoming.57" to="Megenagna-Outgoing" fromLane="0" toLane="0" uncontrolled="1" via=":St.Stephen_4_0" dir="r" state="m" />
+    <connection from="Bole-Incoming.57" to="4Kilo-outgoing" fromLane="0" toLane="0" via=":St.Stephen_5_0" tl="St.Stephen" linkIndex="4" dir="R" state="o" />
+    <connection from="Bole-Incoming.57" to="4Kilo-outgoing" fromLane="1" toLane="1" via=":St.Stephen_5_1" tl="St.Stephen" linkIndex="5" dir="R" state="o" />
+    <connection from="Bole-Incoming.57" to="Stephen-outgoing" fromLane="2" toLane="2" via=":St.Stephen_7_0" tl="St.Stephen" linkIndex="6" dir="s" state="O" />
+    <connection from="Bole-Incoming.57" to="Stephen-outgoing" fromLane="3" toLane="3" via=":St.Stephen_7_1" tl="St.Stephen" linkIndex="7" dir="s" state="O" />
+    <connection from="Bole-Incoming.57" to="Stephen-outgoing" fromLane="4" toLane="4" via=":St.Stephen_7_2" tl="St.Stephen" linkIndex="8" dir="s" state="O" />
+    <connection from="Cherkos-Incoming" to="Stadium-Outgoing" fromLane="0" toLane="0" uncontrolled="1" via=":Legehar_6_0" dir="r" state="m" />
+    <connection from="Cherkos-Incoming" to="Bherawi-Outgoing" fromLane="0" toLane="0" via=":Legehar_7_0" tl="Legehar" linkIndex="5" dir="s" state="o" />
+    <connection from="Cherkos-Incoming" to="Bherawi-Outgoing" fromLane="1" toLane="1" via=":Legehar_7_1" tl="Legehar" linkIndex="6" dir="s" state="o" />
+    <connection from="Cherkos-Incoming" to="Bherawi-Outgoing" fromLane="2" toLane="2" via=":Legehar_7_2" tl="Legehar" linkIndex="7" dir="s" state="o" />
+    <connection from="Cherkos-Incoming" to="Mexico-Outgoing" fromLane="3" toLane="1" via=":Legehar_10_0" tl="Legehar" linkIndex="8" dir="l" state="o" />
+    <connection from="Cherkos-Incoming" to="Cherkos-Outgoing" fromLane="3" toLane="2" uncontrolled="1" via=":Legehar_11_0" dir="t" state="m" />
+    <connection from="Ghion-Incoming" to="Gotera-Outgoing" fromLane="0" toLane="0" via=":St.Joseph_14_0" tl="St.Joseph" linkIndex="12" dir="s" state="o" />
+    <connection from="Ghion-Incoming" to="Gotera-Outgoing" fromLane="1" toLane="1" via=":St.Joseph_14_1" tl="St.Joseph" linkIndex="13" dir="s" state="o" />
+    <connection from="Ghion-Incoming" to="St.Joseph-Outgoing" fromLane="1" toLane="2" via=":St.Joseph_16_0" tl="St.Joseph" linkIndex="14" dir="l" state="o" />
+    <connection from="Ghion-Incoming" to="St.Joseph-Outgoing" fromLane="2" toLane="3" via=":St.Joseph_16_1" tl="St.Joseph" linkIndex="15" dir="l" state="o" />
+    <connection from="Ghion-Incoming" to="Ghion-Outgoing" fromLane="2" toLane="2" uncontrolled="1" via=":St.Joseph_18_0" dir="t" state="m" />
+    <connection from="Gotera-Incoming" to="Ghion-Outgoing" fromLane="0" toLane="0" via=":St.Joseph_5_0" tl="St.Joseph" linkIndex="4" dir="s" state="o" />
+    <connection from="Gotera-Incoming" to="Ghion-Outgoing" fromLane="0" toLane="1" via=":St.Joseph_5_1" tl="St.Joseph" linkIndex="5" dir="s" state="o" />
+    <connection from="Gotera-Incoming" to="Ghion-Outgoing" fromLane="1" toLane="2" via=":St.Joseph_5_2" tl="St.Joseph" linkIndex="6" dir="s" state="o" />
+    <connection from="Gotera-Incoming" to="Legehar-Outgoing" fromLane="1" toLane="2" via=":St.Joseph_8_0" tl="St.Joseph" linkIndex="7" dir="l" state="o" />
+    <connection from="Gotera-Incoming" to="Legehar-Outgoing" fromLane="2" toLane="3" via=":St.Joseph_8_1" tl="St.Joseph" linkIndex="8" dir="l" state="o" />
+    <connection from="Legehar-Incoming" to="Gotera-Outgoing" fromLane="0" toLane="0" uncontrolled="1" via=":St.Joseph_10_0" dir="r" state="m" />
+    <connection from="Legehar-Incoming" to="St.Joseph-Outgoing" fromLane="0" toLane="0" via=":St.Joseph_11_0" tl="St.Joseph" linkIndex="9" dir="s" state="O" />
+    <connection from="Legehar-Incoming" to="St.Joseph-Outgoing" fromLane="1" toLane="1" via=":St.Joseph_11_1" tl="St.Joseph" linkIndex="10" dir="s" state="O" />
+    <connection from="Legehar-Incoming" to="St.Joseph-Outgoing" fromLane="2" toLane="2" via=":St.Joseph_11_2" tl="St.Joseph" linkIndex="11" dir="s" state="O" />
+    <connection from="Megenagna-Incoming" to="Stephen-outgoing" fromLane="0" toLane="0" via=":St.Stephen_0_0" tl="St.Stephen" linkIndex="0" dir="s" state="o" />
+    <connection from="Megenagna-Incoming" to="Stephen-outgoing" fromLane="1" toLane="1" via=":St.Stephen_0_1" tl="St.Stephen" linkIndex="1" dir="s" state="o" />
+    <connection from="Megenagna-Incoming" to="Stephen-outgoing" fromLane="2" toLane="2" via=":St.Stephen_0_2" tl="St.Stephen" linkIndex="2" dir="s" state="o" />
+    <connection from="Megenagna-Incoming" to="Bole-Outgoing" fromLane="3" toLane="3" via=":St.Stephen_3_0" tl="St.Stephen" linkIndex="3" dir="l" state="o" />
+    <connection from="Mexico-Incoming" to="Cherkos-Outgoing" fromLane="0" toLane="0" uncontrolled="1" via=":Legehar_12_0" dir="r" state="M" />
+    <connection from="Mexico-Incoming" to="Stadium-Outgoing" fromLane="0" toLane="0" via=":Legehar_13_0" tl="Legehar" linkIndex="9" dir="s" state="O" />
+    <connection from="Mexico-Incoming" to="Stadium-Outgoing" fromLane="1" toLane="1" via=":Legehar_13_1" tl="Legehar" linkIndex="10" dir="s" state="O" />
+    <connection from="Mexico-Incoming" to="Bherawi-Outgoing" fromLane="2" toLane="1" via=":Legehar_15_0" tl="Legehar" linkIndex="11" dir="l" state="o" />
+    <connection from="Mexico-Incoming" to="Mexico-Outgoing" fromLane="2" toLane="2" uncontrolled="1" via=":Legehar_16_0" dir="t" state="m" />
+    <connection from="St.Joseph-Incoming" to="Bole-Outgoing" fromLane="0" toLane="0" uncontrolled="1" via=":St.Stephen_10_0" dir="R" state="M" />
+    <connection from="St.Joseph-Incoming" to="Bole-Outgoing" fromLane="1" toLane="1" uncontrolled="1" via=":St.Stephen_10_1" dir="R" state="M" />
+    <connection from="St.Joseph-Incoming" to="Megenagna-Outgoing" fromLane="2" toLane="0" via=":St.Stephen_12_0" tl="St.Stephen" linkIndex="9" dir="s" state="o" />
+    <connection from="St.Joseph-Incoming" to="Megenagna-Outgoing" fromLane="3" toLane="1" via=":St.Stephen_12_1" tl="St.Stephen" linkIndex="10" dir="s" state="o" />
+    <connection from="St.Joseph-Incoming" to="4Kilo-outgoing" fromLane="4" toLane="2" via=":St.Stephen_14_0" tl="St.Stephen" linkIndex="11" dir="l" state="o" />
+    <connection from="St.Joseph-Incoming" to="Stephen-outgoing" fromLane="4" toLane="4" uncontrolled="1" via=":St.Stephen_15_0" dir="t" state="m" />
+    <connection from="St.Stephen-incoming" to="Legehar-Outgoing" fromLane="0" toLane="0" via=":St.Joseph_0_0" tl="St.Joseph" linkIndex="0" dir="s" state="O" />
+    <connection from="St.Stephen-incoming" to="Legehar-Outgoing" fromLane="1" toLane="1" via=":St.Joseph_0_1" tl="St.Joseph" linkIndex="1" dir="s" state="O" />
+    <connection from="St.Stephen-incoming" to="Gotera-Outgoing" fromLane="2" toLane="1" via=":St.Joseph_2_0" tl="St.Joseph" linkIndex="2" dir="l" state="o" />
+    <connection from="St.Stephen-incoming" to="Gotera-Outgoing" fromLane="3" toLane="2" via=":St.Joseph_2_1" tl="St.Joseph" linkIndex="3" dir="l" state="o" />
+    <connection from="St.Stephen-incoming" to="St.Joseph-Outgoing" fromLane="3" toLane="3" uncontrolled="1" via=":St.Joseph_4_0" dir="t" state="m" />
+    <connection from="Stadium-Incoming" to="Mexico-Outgoing" fromLane="0" toLane="0" via=":Legehar_0_0" tl="Legehar" linkIndex="0" dir="s" state="O" />
+    <connection from="Stadium-Incoming" to="Mexico-Outgoing" fromLane="1" toLane="1" via=":Legehar_0_1" tl="Legehar" linkIndex="1" dir="s" state="O" />
+    <connection from="Stadium-Incoming" to="Mexico-Outgoing" fromLane="2" toLane="2" via=":Legehar_0_2" tl="Legehar" linkIndex="2" dir="s" state="O" />
+    <connection from="Stadium-Incoming" to="Cherkos-Outgoing" fromLane="2" toLane="1" via=":Legehar_3_0" tl="Legehar" linkIndex="3" dir="l" state="o" />
+    <connection from="Stadium-Incoming" to="Cherkos-Outgoing" fromLane="3" toLane="2" via=":Legehar_3_1" tl="Legehar" linkIndex="4" dir="l" state="o" />
+    <connection from="Stadium-Incoming" to="Stadium-Outgoing" fromLane="3" toLane="2" uncontrolled="1" via=":Legehar_5_0" dir="t" state="m" />
+    <connection from=":Legehar_5" to="Stadium-Outgoing" fromLane="0" toLane="2" via=":Legehar_23_0" dir="t" state="m" />
+    <connection from=":Legehar_16" to="Mexico-Outgoing" fromLane="0" toLane="2" via=":Legehar_24_0" dir="t" state="m" />
+    <connection from=":St.Joseph_4" to="St.Joseph-Outgoing" fromLane="0" toLane="3" via=":St.Joseph_19_0" dir="t" state="m" />
+    <connection from=":St.Stephen_15" to="Stephen-outgoing" fromLane="0" toLane="4" via=":St.Stephen_19_0" dir="t" state="m" />
+    </extract>

@@ -1,0 +1,961 @@
+case,site,approach,movement,interval,observed,s23117,s24121,s25127,s26141,s27143,mean,residual
+second,Saint Estifanos,STADIUM West,U-turn,08:00-08:15,5,8,9,8,9,7,8.2,3.2
+second,Saint Estifanos,STADIUM West,U-turn,08:15-08:30,6,9,9,10,9,10,9.4,3.4
+second,Saint Estifanos,STADIUM West,U-turn,08:30-08:45,4,3,3,3,3,4,3.2,-0.8
+second,Saint Estifanos,STADIUM West,U-turn,08:45-09:00,5,2,1,1,1,1,1.2,-3.8
+second,Saint Estifanos,STADIUM West,Right,08:00-08:15,200,251,253,254,253,250,252.2,52.2
+second,Saint Estifanos,STADIUM West,Right,08:15-08:30,255,288,288,291,291,289,289.4,34.4
+second,Saint Estifanos,STADIUM West,Right,08:30-08:45,271,247,246,244,242,246,245,-26
+second,Saint Estifanos,STADIUM West,Right,08:45-09:00,300,248,244,244,245,245,245.2,-54.8
+second,Saint Estifanos,STADIUM West,Through,08:00-08:15,169,210,217,215,214,216,214.4,45.4
+second,Saint Estifanos,STADIUM West,Through,08:15-08:30,210,240,234,239,233,235,236.2,26.2
+second,Saint Estifanos,STADIUM West,Through,08:30-08:45,218,205,206,208,209,211,207.8,-10.2
+second,Saint Estifanos,STADIUM West,Through,08:45-09:00,247,199,200,199,199,198,199,-48
+second,Saint Estifanos,STADIUM West,Left,08:00-08:15,31,49,52,51,51,50,50.6,19.6
+second,Saint Estifanos,STADIUM West,Left,08:15-08:30,45,41,40,47,49,44,44.2,-0.8
+second,Saint Estifanos,STADIUM West,Left,08:30-08:45,53,37,37,38,36,41,37.8,-15.2
+second,Saint Estifanos,STADIUM West,Left,08:45-09:00,52,53,52,47,46,44,48.4,-3.6
+second,Saint Estifanos,4 KILO North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+second,Saint Estifanos,4 KILO North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+second,Saint Estifanos,4 KILO North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+second,Saint Estifanos,4 KILO North,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+second,Saint Estifanos,4 KILO North,Right,08:00-08:15,108,123,123,123,123,123,123,15
+second,Saint Estifanos,4 KILO North,Right,08:15-08:30,99,106,106,106,106,106,106,7
+second,Saint Estifanos,4 KILO North,Right,08:30-08:45,96,116,116,113,116,116,115.4,19.4
+second,Saint Estifanos,4 KILO North,Right,08:45-09:00,121,133,133,135,133,133,133.4,12.4
+second,Saint Estifanos,4 KILO North,Through,08:00-08:15,127,136,137,136,138,138,137,10
+second,Saint Estifanos,4 KILO North,Through,08:15-08:30,126,112,112,111,112,111,111.6,-14.4
+second,Saint Estifanos,4 KILO North,Through,08:30-08:45,125,124,125,125,124,125,124.6,-0.4
+second,Saint Estifanos,4 KILO North,Through,08:45-09:00,155,147,148,146,150,149,148,-7
+second,Saint Estifanos,4 KILO North,Left,08:00-08:15,41,34,34,34,34,34,34,-7
+second,Saint Estifanos,4 KILO North,Left,08:15-08:30,28,31,31,31,31,31,31,3
+second,Saint Estifanos,4 KILO North,Left,08:30-08:45,24,25,25,26,25,25,25.2,1.2
+second,Saint Estifanos,4 KILO North,Left,08:45-09:00,34,35,35,34,35,35,34.8,0.8
+second,Saint Estifanos,Megenagna East,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+second,Saint Estifanos,Megenagna East,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+second,Saint Estifanos,Megenagna East,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+second,Saint Estifanos,Megenagna East,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+second,Saint Estifanos,Megenagna East,Right,08:00-08:15,29,27,27,27,27,27,27,-2
+second,Saint Estifanos,Megenagna East,Right,08:15-08:30,28,29,28,27,29,29,28.4,0.4
+second,Saint Estifanos,Megenagna East,Right,08:30-08:45,30,26,28,29,27,27,27.4,-2.6
+second,Saint Estifanos,Megenagna East,Right,08:45-09:00,29,26,25,24,25,25,25,-4
+second,Saint Estifanos,Megenagna East,Through,08:00-08:15,225,228,228,223,248,239,233.2,8.2
+second,Saint Estifanos,Megenagna East,Through,08:15-08:30,205,220,218,219,214,233,220.8,15.8
+second,Saint Estifanos,Megenagna East,Through,08:30-08:45,228,224,227,220,215,224,222,-6
+second,Saint Estifanos,Megenagna East,Through,08:45-09:00,214,203,211,200,196,211,204.2,-9.8
+second,Saint Estifanos,Megenagna East,Left,08:00-08:15,22,20,20,20,20,20,20,-2
+second,Saint Estifanos,Megenagna East,Left,08:15-08:30,37,37,37,37,37,37,37,0
+second,Saint Estifanos,Megenagna East,Left,08:30-08:45,36,31,31,31,31,31,31,-5
+second,Saint Estifanos,Megenagna East,Left,08:45-09:00,34,35,36,36,35,36,35.6,1.6
+second,Saint Estifanos,BOLE South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+second,Saint Estifanos,BOLE South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+second,Saint Estifanos,BOLE South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+second,Saint Estifanos,BOLE South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+second,Saint Estifanos,BOLE South,Right,08:00-08:15,2,2,2,2,2,2,2,0
+second,Saint Estifanos,BOLE South,Right,08:15-08:30,3,3,3,3,3,3,3,0
+second,Saint Estifanos,BOLE South,Right,08:30-08:45,2,1,1,1,1,1,1,-1
+second,Saint Estifanos,BOLE South,Right,08:45-09:00,5,5,5,5,5,5,5,0
+second,Saint Estifanos,BOLE South,Through,08:00-08:15,123,131,130,130,130,130,130.2,7.2
+second,Saint Estifanos,BOLE South,Through,08:15-08:30,164,143,142,143,143,143,142.8,-21.2
+second,Saint Estifanos,BOLE South,Through,08:30-08:45,112,120,121,120,121,120,120.4,8.4
+second,Saint Estifanos,BOLE South,Through,08:45-09:00,130,133,133,133,132,133,132.8,2.8
+second,Saint Estifanos,BOLE South,Left,08:00-08:15,187,157,150,154,149,152,152.4,-34.6
+second,Saint Estifanos,BOLE South,Left,08:15-08:30,220,194,181,189,204,194,192.4,-27.6
+second,Saint Estifanos,BOLE South,Left,08:30-08:45,176,181,189,189,188,190,187.4,11.4
+second,Saint Estifanos,BOLE South,Left,08:45-09:00,177,204,190,206,192,208,200,23
+second,Saint Joseph,STADIUM From West,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+second,Saint Joseph,STADIUM From West,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+second,Saint Joseph,STADIUM From West,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+second,Saint Joseph,STADIUM From West,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+second,Saint Joseph,STADIUM From West,Right,08:00-08:15,28,34,33,33,33,33,33.2,5.2
+second,Saint Joseph,STADIUM From West,Right,08:15-08:30,32,35,34,34,34,33,34,2
+second,Saint Joseph,STADIUM From West,Right,08:30-08:45,25,26,27,27,27,28,27,2
+second,Saint Joseph,STADIUM From West,Right,08:45-09:00,28,36,35,35,34,35,35,7
+second,Saint Joseph,STADIUM From West,Through,08:00-08:15,243,332,336,341,333,332,334.8,91.8
+second,Saint Joseph,STADIUM From West,Through,08:15-08:30,290,350,349,348,351,350,349.6,59.6
+second,Saint Joseph,STADIUM From West,Through,08:30-08:45,310,304,302,303,303,305,303.4,-6.6
+second,Saint Joseph,STADIUM From West,Through,08:45-09:00,286,310,313,312,309,309,310.6,24.6
+second,Saint Joseph,STADIUM From West,Left,08:00-08:15,0,0,0,0,0,0,0,0
+second,Saint Joseph,STADIUM From West,Left,08:15-08:30,0,0,0,0,0,0,0,0
+second,Saint Joseph,STADIUM From West,Left,08:30-08:45,0,0,0,0,0,0,0,0
+second,Saint Joseph,STADIUM From West,Left,08:45-09:00,0,0,0,0,0,0,0,0
+second,Saint Joseph,GION From North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+second,Saint Joseph,GION From North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+second,Saint Joseph,GION From North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+second,Saint Joseph,GION From North,U-turn,08:45-09:00,1,1,1,1,1,1,1,0
+second,Saint Joseph,GION From North,Right,08:00-08:15,30,33,33,33,33,33,33,3
+second,Saint Joseph,GION From North,Right,08:15-08:30,36,38,38,38,38,38,38,2
+second,Saint Joseph,GION From North,Right,08:30-08:45,30,32,32,32,32,32,32,2
+second,Saint Joseph,GION From North,Right,08:45-09:00,29,30,30,30,30,30,30,1
+second,Saint Joseph,GION From North,Through,08:00-08:15,45,39,39,39,39,39,39,-6
+second,Saint Joseph,GION From North,Through,08:15-08:30,39,40,40,40,40,41,40.2,1.2
+second,Saint Joseph,GION From North,Through,08:30-08:45,35,37,37,37,38,36,37,2
+second,Saint Joseph,GION From North,Through,08:45-09:00,35,38,38,38,37,38,37.8,2.8
+second,Saint Joseph,GION From North,Left,08:00-08:15,134,117,117,117,117,118,117.2,-16.8
+second,Saint Joseph,GION From North,Left,08:15-08:30,177,175,175,175,175,175,175,-2
+second,Saint Joseph,GION From North,Left,08:30-08:45,144,156,156,156,156,156,156,12
+second,Saint Joseph,GION From North,Left,08:45-09:00,142,147,147,147,147,147,147,5
+second,Saint Joseph,ESTIFANOS From East,U-turn,08:00-08:15,2,2,2,2,2,2,2,0
+second,Saint Joseph,ESTIFANOS From East,U-turn,08:15-08:30,3,1,1,1,1,1,1,-2
+second,Saint Joseph,ESTIFANOS From East,U-turn,08:30-08:45,3,2,2,2,2,2,2,-1
+second,Saint Joseph,ESTIFANOS From East,U-turn,08:45-09:00,2,5,5,5,5,5,5,3
+second,Saint Joseph,ESTIFANOS From East,Right,08:00-08:15,211,200,195,197,199,199,198,-13
+second,Saint Joseph,ESTIFANOS From East,Right,08:15-08:30,254,166,175,169,170,164,168.8,-85.2
+second,Saint Joseph,ESTIFANOS From East,Right,08:30-08:45,215,175,170,174,170,179,173.6,-41.4
+second,Saint Joseph,ESTIFANOS From East,Right,08:45-09:00,193,184,192,189,189,187,188.2,-4.8
+second,Saint Joseph,ESTIFANOS From East,Through,08:00-08:15,336,275,271,253,287,284,274,-62
+second,Saint Joseph,ESTIFANOS From East,Through,08:15-08:30,352,281,267,283,275,290,279.2,-72.8
+second,Saint Joseph,ESTIFANOS From East,Through,08:30-08:45,325,261,264,265,263,264,263.4,-61.6
+second,Saint Joseph,ESTIFANOS From East,Through,08:45-09:00,299,246,249,258,238,266,251.4,-47.6
+second,Saint Joseph,ESTIFANOS From East,Left,08:00-08:15,70,66,64,67,63,64,64.8,-5.2
+second,Saint Joseph,ESTIFANOS From East,Left,08:15-08:30,117,83,82,81,85,81,82.4,-34.6
+second,Saint Joseph,ESTIFANOS From East,Left,08:30-08:45,87,60,61,59,58,58,59.2,-27.8
+second,Saint Joseph,ESTIFANOS From East,Left,08:45-09:00,73,79,82,79,84,86,82,9
+second,Saint Joseph,GOTERA From South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+second,Saint Joseph,GOTERA From South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+second,Saint Joseph,GOTERA From South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+second,Saint Joseph,GOTERA From South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+second,Saint Joseph,GOTERA From South,Right,08:00-08:15,57,56,56,56,56,56,56,-1
+second,Saint Joseph,GOTERA From South,Right,08:15-08:30,56,56,56,56,56,56,56,0
+second,Saint Joseph,GOTERA From South,Right,08:30-08:45,40,41,41,41,41,41,41,1
+second,Saint Joseph,GOTERA From South,Right,08:45-09:00,45,44,44,44,44,44,44,-1
+second,Saint Joseph,GOTERA From South,Through,08:00-08:15,109,86,84,85,84,87,85.2,-23.8
+second,Saint Joseph,GOTERA From South,Through,08:15-08:30,110,70,66,70,68,68,68.4,-41.6
+second,Saint Joseph,GOTERA From South,Through,08:30-08:45,77,87,91,86,88,85,87.4,10.4
+second,Saint Joseph,GOTERA From South,Through,08:45-09:00,84,88,88,87,88,89,88,4
+second,Saint Joseph,GOTERA From South,Left,08:00-08:15,71,76,74,73,74,76,74.6,3.6
+second,Saint Joseph,GOTERA From South,Left,08:15-08:30,65,58,60,60,60,58,59.2,-5.8
+second,Saint Joseph,GOTERA From South,Left,08:30-08:45,49,64,63,63,64,63,63.4,14.4
+second,Saint Joseph,GOTERA From South,Left,08:45-09:00,56,63,64,64,63,64,63.6,7.6
+second,Legehar,mexico From West,U-turn,08:00-08:15,7,7,8,7,7,7,7.2,0.2
+second,Legehar,mexico From West,U-turn,08:15-08:30,9,10,8,9,9,10,9.2,0.2
+second,Legehar,mexico From West,U-turn,08:30-08:45,8,6,7,7,7,6,6.6,-1.4
+second,Legehar,mexico From West,U-turn,08:45-09:00,10,11,11,11,11,11,11,1
+second,Legehar,mexico From West,Right,08:00-08:15,19,18,18,18,18,18,18,-1
+second,Legehar,mexico From West,Right,08:15-08:30,20,21,21,21,21,21,21,1
+second,Legehar,mexico From West,Right,08:30-08:45,15,15,15,15,15,15,15,0
+second,Legehar,mexico From West,Right,08:45-09:00,15,15,15,15,15,15,15,0
+second,Legehar,mexico From West,Through,08:00-08:15,260,221,221,221,222,222,221.4,-38.6
+second,Legehar,mexico From West,Through,08:15-08:30,214,200,200,200,199,199,199.6,-14.4
+second,Legehar,mexico From West,Through,08:30-08:45,229,205,205,205,204,205,204.8,-24.2
+second,Legehar,mexico From West,Through,08:45-09:00,250,204,203,205,206,203,204.2,-45.8
+second,Legehar,mexico From West,Left,08:00-08:15,51,54,56,55,55,55,55,4
+second,Legehar,mexico From West,Left,08:15-08:30,52,56,54,55,55,56,55.2,3.2
+second,Legehar,mexico From West,Left,08:30-08:45,53,43,44,45,44,43,43.8,-9.2
+second,Legehar,mexico From West,Left,08:45-09:00,48,51,51,51,51,52,51.2,3.2
+second,Legehar,beharaw From North,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+second,Legehar,beharaw From North,U-turn,08:15-08:30,7,6,6,6,6,6,6,-1
+second,Legehar,beharaw From North,U-turn,08:30-08:45,8,8,8,8,8,8,8,0
+second,Legehar,beharaw From North,U-turn,08:45-09:00,5,6,6,6,6,6,6,1
+second,Legehar,beharaw From North,Right,08:00-08:15,26,30,30,30,30,30,30,4
+second,Legehar,beharaw From North,Right,08:15-08:30,54,37,40,40,39,42,39.6,-14.4
+second,Legehar,beharaw From North,Right,08:30-08:45,68,74,73,74,76,73,74,6
+second,Legehar,beharaw From North,Right,08:45-09:00,78,84,75,74,80,80,78.6,0.6
+second,Legehar,beharaw From North,Through,08:00-08:15,68,68,68,68,68,68,68,0
+second,Legehar,beharaw From North,Through,08:15-08:30,100,72,75,72,74,75,73.6,-26.4
+second,Legehar,beharaw From North,Through,08:30-08:45,71,78,86,90,81,83,83.6,12.6
+second,Legehar,beharaw From North,Through,08:45-09:00,90,98,87,84,94,90,90.6,0.6
+second,Legehar,beharaw From North,Left,08:00-08:15,167,131,131,132,132,131,131.4,-35.6
+second,Legehar,beharaw From North,Left,08:15-08:30,209,171,172,171,171,172,171.4,-37.6
+second,Legehar,beharaw From North,Left,08:30-08:45,160,147,147,147,147,147,147,-13
+second,Legehar,beharaw From North,Left,08:45-09:00,184,166,166,166,166,166,166,-18
+second,Legehar,stadium East,U-turn,08:00-08:15,10,13,13,13,13,12,12.8,2.8
+second,Legehar,stadium East,U-turn,08:15-08:30,8,15,13,13,15,15,14.2,6.2
+second,Legehar,stadium East,U-turn,08:30-08:45,20,7,9,9,7,9,8.2,-11.8
+second,Legehar,stadium East,U-turn,08:45-09:00,15,9,9,9,9,9,9,-6
+second,Legehar,stadium East,Right,08:00-08:15,98,53,46,47,54,47,49.4,-48.6
+second,Legehar,stadium East,Right,08:15-08:30,48,67,65,67,64,68,66.2,18.2
+second,Legehar,stadium East,Right,08:30-08:45,80,64,67,61,63,57,62.4,-17.6
+second,Legehar,stadium East,Right,08:45-09:00,75,62,66,67,64,65,64.8,-10.2
+second,Legehar,stadium East,Through,08:00-08:15,288,242,240,232,256,249,243.8,-44.2
+second,Legehar,stadium East,Through,08:15-08:30,252,239,226,238,236,225,232.8,-19.2
+second,Legehar,stadium East,Through,08:30-08:45,280,233,228,223,220,236,228,-52
+second,Legehar,stadium East,Through,08:45-09:00,302,227,224,221,222,228,224.4,-77.6
+second,Legehar,stadium East,Left,08:00-08:15,131,97,89,87,100,92,93,-38
+second,Legehar,stadium East,Left,08:15-08:30,76,91,92,91,95,94,92.6,16.6
+second,Legehar,stadium East,Left,08:30-08:45,142,73,76,77,68,79,74.6,-67.4
+second,Legehar,stadium East,Left,08:45-09:00,80,80,83,86,77,90,83.2,3.2
+second,Legehar,cherkos From south,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+second,Legehar,cherkos From south,U-turn,08:15-08:30,5,4,4,4,4,4,4,-1
+second,Legehar,cherkos From south,U-turn,08:30-08:45,3,3,3,3,3,3,3,0
+second,Legehar,cherkos From south,U-turn,08:45-09:00,7,8,8,8,8,8,8,1
+second,Legehar,cherkos From south,Right,08:00-08:15,8,8,8,8,8,8,8,0
+second,Legehar,cherkos From south,Right,08:15-08:30,5,4,4,4,4,4,4,-1
+second,Legehar,cherkos From south,Right,08:30-08:45,10,8,8,8,8,8,8,-2
+second,Legehar,cherkos From south,Right,08:45-09:00,9,9,9,9,9,9,9,0
+second,Legehar,cherkos From south,Through,08:00-08:15,124,133,133,134,133,134,133.4,9.4
+second,Legehar,cherkos From south,Through,08:15-08:30,115,102,102,102,102,102,102,-13
+second,Legehar,cherkos From south,Through,08:30-08:45,128,125,125,125,125,125,125,-3
+second,Legehar,cherkos From south,Through,08:45-09:00,165,168,168,168,168,168,168,3
+second,Legehar,cherkos From south,Left,08:00-08:15,39,38,37,37,38,37,37.4,-1.6
+second,Legehar,cherkos From south,Left,08:15-08:30,41,37,38,38,37,38,37.6,-3.4
+second,Legehar,cherkos From south,Left,08:30-08:45,30,33,33,33,33,33,33,3
+second,Legehar,cherkos From south,Left,08:45-09:00,56,56,56,56,56,56,56,0
+joseph,Saint Estifanos,STADIUM West,U-turn,08:00-08:15,5,8,9,9,8,9,8.6,3.6
+joseph,Saint Estifanos,STADIUM West,U-turn,08:15-08:30,6,12,10,10,11,11,10.8,4.8
+joseph,Saint Estifanos,STADIUM West,U-turn,08:30-08:45,4,3,2,4,3,3,3,-1
+joseph,Saint Estifanos,STADIUM West,U-turn,08:45-09:00,5,1,3,1,2,1,1.6,-3.4
+joseph,Saint Estifanos,STADIUM West,Right,08:00-08:15,200,243,246,247,246,245,245.4,45.4
+joseph,Saint Estifanos,STADIUM West,Right,08:15-08:30,255,289,287,288,290,288,288.4,33.4
+joseph,Saint Estifanos,STADIUM West,Right,08:30-08:45,271,249,248,248,245,245,247,-24
+joseph,Saint Estifanos,STADIUM West,Right,08:45-09:00,300,250,248,252,253,253,251.2,-48.8
+joseph,Saint Estifanos,STADIUM West,Through,08:00-08:15,169,213,216,221,217,222,217.8,48.8
+joseph,Saint Estifanos,STADIUM West,Through,08:15-08:30,210,238,239,235,237,236,237,27
+joseph,Saint Estifanos,STADIUM West,Through,08:30-08:45,218,211,207,207,208,208,208.2,-9.8
+joseph,Saint Estifanos,STADIUM West,Through,08:45-09:00,247,197,198,204,199,198,199.2,-47.8
+joseph,Saint Estifanos,STADIUM West,Left,08:00-08:15,31,51,52,51,51,52,51.4,20.4
+joseph,Saint Estifanos,STADIUM West,Left,08:15-08:30,45,50,44,48,44,49,47,2
+joseph,Saint Estifanos,STADIUM West,Left,08:30-08:45,53,37,36,42,38,41,38.8,-14.2
+joseph,Saint Estifanos,STADIUM West,Left,08:45-09:00,52,51,56,51,59,49,53.2,1.2
+joseph,Saint Estifanos,4 KILO North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,4 KILO North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,4 KILO North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,4 KILO North,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,4 KILO North,Right,08:00-08:15,108,123,123,123,123,123,123,15
+joseph,Saint Estifanos,4 KILO North,Right,08:15-08:30,99,105,105,105,105,105,105,6
+joseph,Saint Estifanos,4 KILO North,Right,08:30-08:45,96,116,116,116,116,116,116,20
+joseph,Saint Estifanos,4 KILO North,Right,08:45-09:00,121,133,133,132,133,133,132.8,11.8
+joseph,Saint Estifanos,4 KILO North,Through,08:00-08:15,127,136,137,136,138,138,137,10
+joseph,Saint Estifanos,4 KILO North,Through,08:15-08:30,126,112,110,111,112,111,111.2,-14.8
+joseph,Saint Estifanos,4 KILO North,Through,08:30-08:45,125,124,127,125,125,125,125.2,0.2
+joseph,Saint Estifanos,4 KILO North,Through,08:45-09:00,155,147,148,147,149,146,147.4,-7.6
+joseph,Saint Estifanos,4 KILO North,Left,08:00-08:15,41,34,34,34,34,34,34,-7
+joseph,Saint Estifanos,4 KILO North,Left,08:15-08:30,28,31,31,31,31,31,31,3
+joseph,Saint Estifanos,4 KILO North,Left,08:30-08:45,24,26,25,25,25,26,25.4,1.4
+joseph,Saint Estifanos,4 KILO North,Left,08:45-09:00,34,34,35,35,35,34,34.6,0.6
+joseph,Saint Estifanos,Megenagna East,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,Megenagna East,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,Megenagna East,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,Megenagna East,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,Megenagna East,Right,08:00-08:15,29,26,27,27,27,27,26.8,-2.2
+joseph,Saint Estifanos,Megenagna East,Right,08:15-08:30,28,27,26,29,27,27,27.2,-0.8
+joseph,Saint Estifanos,Megenagna East,Right,08:30-08:45,30,30,30,27,29,29,29,-1
+joseph,Saint Estifanos,Megenagna East,Right,08:45-09:00,29,25,25,25,25,26,25.2,-3.8
+joseph,Saint Estifanos,Megenagna East,Through,08:00-08:15,225,219,226,231,236,224,227.2,2.2
+joseph,Saint Estifanos,Megenagna East,Through,08:15-08:30,205,205,209,230,204,215,212.6,7.6
+joseph,Saint Estifanos,Megenagna East,Through,08:30-08:45,228,218,229,212,221,233,222.6,-5.4
+joseph,Saint Estifanos,Megenagna East,Through,08:45-09:00,214,207,213,192,213,212,207.4,-6.6
+joseph,Saint Estifanos,Megenagna East,Left,08:00-08:15,22,20,20,20,20,20,20,-2
+joseph,Saint Estifanos,Megenagna East,Left,08:15-08:30,37,37,37,37,37,37,37,0
+joseph,Saint Estifanos,Megenagna East,Left,08:30-08:45,36,31,31,31,31,30,30.8,-5.2
+joseph,Saint Estifanos,Megenagna East,Left,08:45-09:00,34,35,36,36,35,37,35.8,1.8
+joseph,Saint Estifanos,BOLE South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,BOLE South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,BOLE South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,BOLE South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+joseph,Saint Estifanos,BOLE South,Right,08:00-08:15,2,2,2,2,2,2,2,0
+joseph,Saint Estifanos,BOLE South,Right,08:15-08:30,3,3,3,3,3,3,3,0
+joseph,Saint Estifanos,BOLE South,Right,08:30-08:45,2,1,1,1,1,1,1,-1
+joseph,Saint Estifanos,BOLE South,Right,08:45-09:00,5,5,5,5,5,5,5,0
+joseph,Saint Estifanos,BOLE South,Through,08:00-08:15,123,131,129,130,130,130,130,7
+joseph,Saint Estifanos,BOLE South,Through,08:15-08:30,164,143,144,143,143,143,143.2,-20.8
+joseph,Saint Estifanos,BOLE South,Through,08:30-08:45,112,121,120,120,120,120,120.2,8.2
+joseph,Saint Estifanos,BOLE South,Through,08:45-09:00,130,132,133,133,133,133,132.8,2.8
+joseph,Saint Estifanos,BOLE South,Left,08:00-08:15,187,147,155,151,137,148,147.6,-39.4
+joseph,Saint Estifanos,BOLE South,Left,08:15-08:30,220,199,180,192,189,184,188.8,-31.2
+joseph,Saint Estifanos,BOLE South,Left,08:30-08:45,176,189,188,185,176,173,182.2,6.2
+joseph,Saint Estifanos,BOLE South,Left,08:45-09:00,177,185,193,186,190,199,190.6,13.6
+joseph,Saint Joseph,STADIUM From West,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,STADIUM From West,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,STADIUM From West,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,STADIUM From West,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,STADIUM From West,Right,08:00-08:15,28,36,35,35,34,35,35,7
+joseph,Saint Joseph,STADIUM From West,Right,08:15-08:30,32,34,38,35,37,35,35.8,3.8
+joseph,Saint Joseph,STADIUM From West,Right,08:30-08:45,25,31,27,30,29,30,29.4,4.4
+joseph,Saint Joseph,STADIUM From West,Right,08:45-09:00,28,38,37,38,39,38,38,10
+joseph,Saint Joseph,STADIUM From West,Through,08:00-08:15,243,350,351,359,349,353,352.4,109.4
+joseph,Saint Joseph,STADIUM From West,Through,08:15-08:30,290,374,379,370,376,370,373.8,83.8
+joseph,Saint Joseph,STADIUM From West,Through,08:30-08:45,310,327,322,327,320,326,324.4,14.4
+joseph,Saint Joseph,STADIUM From West,Through,08:45-09:00,286,331,330,333,340,335,333.8,47.8
+joseph,Saint Joseph,STADIUM From West,Left,08:00-08:15,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,STADIUM From West,Left,08:15-08:30,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,STADIUM From West,Left,08:30-08:45,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,STADIUM From West,Left,08:45-09:00,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GION From North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GION From North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GION From North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GION From North,U-turn,08:45-09:00,1,1,1,1,1,1,1,0
+joseph,Saint Joseph,GION From North,Right,08:00-08:15,30,32,32,32,32,32,32,2
+joseph,Saint Joseph,GION From North,Right,08:15-08:30,36,36,36,36,36,36,36,0
+joseph,Saint Joseph,GION From North,Right,08:30-08:45,30,29,29,29,29,29,29,-1
+joseph,Saint Joseph,GION From North,Right,08:45-09:00,29,29,29,29,29,29,29,0
+joseph,Saint Joseph,GION From North,Through,08:00-08:15,45,39,39,39,39,39,39,-6
+joseph,Saint Joseph,GION From North,Through,08:15-08:30,39,40,40,40,40,40,40,1
+joseph,Saint Joseph,GION From North,Through,08:30-08:45,35,37,37,37,37,37,37,2
+joseph,Saint Joseph,GION From North,Through,08:45-09:00,35,38,38,38,38,38,38,3
+joseph,Saint Joseph,GION From North,Left,08:00-08:15,134,112,112,112,112,113,112.2,-21.8
+joseph,Saint Joseph,GION From North,Left,08:15-08:30,177,167,167,167,167,167,167,-10
+joseph,Saint Joseph,GION From North,Left,08:30-08:45,144,149,149,149,149,149,149,5
+joseph,Saint Joseph,GION From North,Left,08:45-09:00,142,140,140,140,140,140,140,-2
+joseph,Saint Joseph,ESTIFANOS From East,U-turn,08:00-08:15,2,2,2,2,2,2,2,0
+joseph,Saint Joseph,ESTIFANOS From East,U-turn,08:15-08:30,3,0,0,0,0,0,0,-3
+joseph,Saint Joseph,ESTIFANOS From East,U-turn,08:30-08:45,3,2,2,2,2,2,2,-1
+joseph,Saint Joseph,ESTIFANOS From East,U-turn,08:45-09:00,2,5,5,5,5,5,5,3
+joseph,Saint Joseph,ESTIFANOS From East,Right,08:00-08:15,211,193,200,197,200,194,196.8,-14.2
+joseph,Saint Joseph,ESTIFANOS From East,Right,08:15-08:30,254,170,169,168,165,172,168.8,-85.2
+joseph,Saint Joseph,ESTIFANOS From East,Right,08:30-08:45,215,178,168,178,173,174,174.2,-40.8
+joseph,Saint Joseph,ESTIFANOS From East,Right,08:45-09:00,193,190,194,182,193,188,189.4,-3.6
+joseph,Saint Joseph,ESTIFANOS From East,Through,08:00-08:15,336,266,275,285,260,265,270.2,-65.8
+joseph,Saint Joseph,ESTIFANOS From East,Through,08:15-08:30,352,277,272,290,274,270,276.6,-75.4
+joseph,Saint Joseph,ESTIFANOS From East,Through,08:30-08:45,325,261,269,242,261,271,260.8,-64.2
+joseph,Saint Joseph,ESTIFANOS From East,Through,08:45-09:00,299,262,266,242,259,264,258.6,-40.4
+joseph,Saint Joseph,ESTIFANOS From East,Left,08:00-08:15,70,61,61,60,61,61,60.8,-9.2
+joseph,Saint Joseph,ESTIFANOS From East,Left,08:15-08:30,117,76,75,74,77,76,75.6,-41.4
+joseph,Saint Joseph,ESTIFANOS From East,Left,08:30-08:45,87,54,52,54,50,50,52,-35
+joseph,Saint Joseph,ESTIFANOS From East,Left,08:45-09:00,73,71,75,73,74,75,73.6,0.6
+joseph,Saint Joseph,GOTERA From South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GOTERA From South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GOTERA From South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GOTERA From South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+joseph,Saint Joseph,GOTERA From South,Right,08:00-08:15,57,41,41,41,41,41,41,-16
+joseph,Saint Joseph,GOTERA From South,Right,08:15-08:30,56,43,43,43,43,43,43,-13
+joseph,Saint Joseph,GOTERA From South,Right,08:30-08:45,40,34,34,34,34,34,34,-6
+joseph,Saint Joseph,GOTERA From South,Right,08:45-09:00,45,37,37,37,37,37,37,-8
+joseph,Saint Joseph,GOTERA From South,Through,08:00-08:15,109,85,85,88,85,88,86.2,-22.8
+joseph,Saint Joseph,GOTERA From South,Through,08:15-08:30,110,67,66,70,69,69,68.2,-41.8
+joseph,Saint Joseph,GOTERA From South,Through,08:30-08:45,77,88,87,87,87,84,86.6,9.6
+joseph,Saint Joseph,GOTERA From South,Through,08:45-09:00,84,88,88,89,89,90,88.8,4.8
+joseph,Saint Joseph,GOTERA From South,Left,08:00-08:15,71,74,74,75,76,75,74.8,3.8
+joseph,Saint Joseph,GOTERA From South,Left,08:15-08:30,65,60,60,58,58,58,58.8,-6.2
+joseph,Saint Joseph,GOTERA From South,Left,08:30-08:45,49,63,63,64,64,65,63.8,14.8
+joseph,Saint Joseph,GOTERA From South,Left,08:45-09:00,56,64,64,63,63,63,63.4,7.4
+joseph,Legehar,mexico From West,U-turn,08:00-08:15,7,8,8,8,8,8,8,1
+joseph,Legehar,mexico From West,U-turn,08:15-08:30,9,8,8,8,8,8,8,-1
+joseph,Legehar,mexico From West,U-turn,08:30-08:45,8,7,7,7,7,7,7,-1
+joseph,Legehar,mexico From West,U-turn,08:45-09:00,10,11,11,11,11,11,11,1
+joseph,Legehar,mexico From West,Right,08:00-08:15,19,18,18,18,18,18,18,-1
+joseph,Legehar,mexico From West,Right,08:15-08:30,20,21,21,21,21,21,21,1
+joseph,Legehar,mexico From West,Right,08:30-08:45,15,15,15,15,15,15,15,0
+joseph,Legehar,mexico From West,Right,08:45-09:00,15,15,15,15,15,15,15,0
+joseph,Legehar,mexico From West,Through,08:00-08:15,260,223,223,223,221,223,222.6,-37.4
+joseph,Legehar,mexico From West,Through,08:15-08:30,214,198,199,198,200,198,198.6,-15.4
+joseph,Legehar,mexico From West,Through,08:30-08:45,229,205,204,205,205,205,204.8,-24.2
+joseph,Legehar,mexico From West,Through,08:45-09:00,250,205,205,206,205,206,205.4,-44.6
+joseph,Legehar,mexico From West,Left,08:00-08:15,51,55,56,56,56,56,55.8,4.8
+joseph,Legehar,mexico From West,Left,08:15-08:30,52,54,54,54,54,54,54,2
+joseph,Legehar,mexico From West,Left,08:30-08:45,53,44,44,44,44,44,44,-9
+joseph,Legehar,mexico From West,Left,08:45-09:00,48,51,51,50,51,52,51,3
+joseph,Legehar,beharaw From North,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+joseph,Legehar,beharaw From North,U-turn,08:15-08:30,7,6,6,6,6,6,6,-1
+joseph,Legehar,beharaw From North,U-turn,08:30-08:45,8,8,8,8,8,8,8,0
+joseph,Legehar,beharaw From North,U-turn,08:45-09:00,5,6,6,6,6,6,6,1
+joseph,Legehar,beharaw From North,Right,08:00-08:15,26,30,30,30,30,30,30,4
+joseph,Legehar,beharaw From North,Right,08:15-08:30,54,41,37,40,42,41,40.2,-13.8
+joseph,Legehar,beharaw From North,Right,08:30-08:45,68,72,77,74,72,74,73.8,5.8
+joseph,Legehar,beharaw From North,Right,08:45-09:00,78,82,81,68,74,80,77,-1
+joseph,Legehar,beharaw From North,Through,08:00-08:15,68,68,68,68,68,68,68,0
+joseph,Legehar,beharaw From North,Through,08:15-08:30,100,76,72,73,74,75,74,-26
+joseph,Legehar,beharaw From North,Through,08:30-08:45,71,84,88,86,87,84,85.8,14.8
+joseph,Legehar,beharaw From North,Through,08:45-09:00,90,87,87,78,86,86,84.8,-5.2
+joseph,Legehar,beharaw From North,Left,08:00-08:15,167,131,133,132,131,132,131.8,-35.2
+joseph,Legehar,beharaw From North,Left,08:15-08:30,209,171,170,171,172,171,171,-38
+joseph,Legehar,beharaw From North,Left,08:30-08:45,160,146,147,147,147,147,146.8,-13.2
+joseph,Legehar,beharaw From North,Left,08:45-09:00,184,167,166,166,166,166,166.2,-17.8
+joseph,Legehar,stadium East,U-turn,08:00-08:15,10,13,11,13,13,14,12.8,2.8
+joseph,Legehar,stadium East,U-turn,08:15-08:30,8,13,16,13,15,14,14.2,6.2
+joseph,Legehar,stadium East,U-turn,08:30-08:45,20,9,8,8,6,8,7.8,-12.2
+joseph,Legehar,stadium East,U-turn,08:45-09:00,15,9,9,10,10,9,9.4,-5.6
+joseph,Legehar,stadium East,Right,08:00-08:15,98,53,53,49,46,49,50,-48
+joseph,Legehar,stadium East,Right,08:15-08:30,48,60,57,63,62,55,59.4,11.4
+joseph,Legehar,stadium East,Right,08:30-08:45,80,60,60,60,64,61,61,-19
+joseph,Legehar,stadium East,Right,08:45-09:00,75,65,66,63,52,65,62.2,-12.8
+joseph,Legehar,stadium East,Through,08:00-08:15,288,238,237,238,240,245,239.6,-48.4
+joseph,Legehar,stadium East,Through,08:15-08:30,252,237,235,241,237,230,236,-16
+joseph,Legehar,stadium East,Through,08:30-08:45,280,224,230,222,213,219,221.6,-58.4
+joseph,Legehar,stadium East,Through,08:45-09:00,302,232,215,218,212,229,221.2,-80.8
+joseph,Legehar,stadium East,Left,08:00-08:15,131,92,90,95,96,90,92.6,-38.4
+joseph,Legehar,stadium East,Left,08:15-08:30,76,93,95,87,82,94,90.2,14.2
+joseph,Legehar,stadium East,Left,08:30-08:45,142,77,76,79,71,79,76.4,-65.6
+joseph,Legehar,stadium East,Left,08:45-09:00,80,75,89,88,92,85,85.8,5.8
+joseph,Legehar,cherkos From south,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+joseph,Legehar,cherkos From south,U-turn,08:15-08:30,5,4,4,4,4,4,4,-1
+joseph,Legehar,cherkos From south,U-turn,08:30-08:45,3,3,3,3,3,3,3,0
+joseph,Legehar,cherkos From south,U-turn,08:45-09:00,7,8,8,8,8,8,8,1
+joseph,Legehar,cherkos From south,Right,08:00-08:15,8,8,8,8,8,8,8,0
+joseph,Legehar,cherkos From south,Right,08:15-08:30,5,4,4,4,4,4,4,-1
+joseph,Legehar,cherkos From south,Right,08:30-08:45,10,8,8,8,8,8,8,-2
+joseph,Legehar,cherkos From south,Right,08:45-09:00,9,9,9,9,9,9,9,0
+joseph,Legehar,cherkos From south,Through,08:00-08:15,124,133,133,134,133,134,133.4,9.4
+joseph,Legehar,cherkos From south,Through,08:15-08:30,115,102,102,102,102,100,101.6,-13.4
+joseph,Legehar,cherkos From south,Through,08:30-08:45,128,125,125,125,125,127,125.4,-2.6
+joseph,Legehar,cherkos From south,Through,08:45-09:00,165,168,168,168,168,168,168,3
+joseph,Legehar,cherkos From south,Left,08:00-08:15,39,38,37,37,38,37,37.4,-1.6
+joseph,Legehar,cherkos From south,Left,08:15-08:30,41,37,38,38,37,38,37.6,-3.4
+joseph,Legehar,cherkos From south,Left,08:30-08:45,30,33,33,33,33,33,33,3
+joseph,Legehar,cherkos From south,Left,08:45-09:00,56,56,56,56,56,56,56,0
+replace100,Saint Estifanos,STADIUM West,U-turn,08:00-08:15,5,11,12,12,12,11,11.6,6.6
+replace100,Saint Estifanos,STADIUM West,U-turn,08:15-08:30,6,14,15,15,15,16,15,9
+replace100,Saint Estifanos,STADIUM West,U-turn,08:30-08:45,4,7,7,6,7,7,6.8,2.8
+replace100,Saint Estifanos,STADIUM West,U-turn,08:45-09:00,5,5,3,4,4,3,3.8,-1.2
+replace100,Saint Estifanos,STADIUM West,Right,08:00-08:15,200,239,239,244,243,237,240.4,40.4
+replace100,Saint Estifanos,STADIUM West,Right,08:15-08:30,255,287,287,284,285,287,286,31
+replace100,Saint Estifanos,STADIUM West,Right,08:30-08:45,271,244,245,245,243,246,244.6,-26.4
+replace100,Saint Estifanos,STADIUM West,Right,08:45-09:00,300,247,243,244,250,244,245.6,-54.4
+replace100,Saint Estifanos,STADIUM West,Through,08:00-08:15,169,215,217,218,216,218,216.8,47.8
+replace100,Saint Estifanos,STADIUM West,Through,08:15-08:30,210,231,229,232,228,235,231,21
+replace100,Saint Estifanos,STADIUM West,Through,08:30-08:45,218,202,210,209,212,206,207.8,-10.2
+replace100,Saint Estifanos,STADIUM West,Through,08:45-09:00,247,208,199,197,202,203,201.8,-45.2
+replace100,Saint Estifanos,STADIUM West,Left,08:00-08:15,31,50,52,50,51,50,50.6,19.6
+replace100,Saint Estifanos,STADIUM West,Left,08:15-08:30,45,40,40,41,40,43,40.8,-4.2
+replace100,Saint Estifanos,STADIUM West,Left,08:30-08:45,53,35,44,39,45,41,40.8,-12.2
+replace100,Saint Estifanos,STADIUM West,Left,08:45-09:00,52,49,46,43,48,47,46.6,-5.4
+replace100,Saint Estifanos,4 KILO North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,4 KILO North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,4 KILO North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,4 KILO North,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,4 KILO North,Right,08:00-08:15,108,123,123,123,123,123,123,15
+replace100,Saint Estifanos,4 KILO North,Right,08:15-08:30,99,105,105,105,106,105,105.2,6.2
+replace100,Saint Estifanos,4 KILO North,Right,08:30-08:45,96,116,116,116,113,116,115.4,19.4
+replace100,Saint Estifanos,4 KILO North,Right,08:45-09:00,121,133,133,132,134,133,133,12
+replace100,Saint Estifanos,4 KILO North,Through,08:00-08:15,127,136,137,136,138,138,137,10
+replace100,Saint Estifanos,4 KILO North,Through,08:15-08:30,126,111,111,111,111,110,110.8,-15.2
+replace100,Saint Estifanos,4 KILO North,Through,08:30-08:45,125,126,126,125,125,126,125.6,0.6
+replace100,Saint Estifanos,4 KILO North,Through,08:45-09:00,155,148,147,148,148,148,147.8,-7.2
+replace100,Saint Estifanos,4 KILO North,Left,08:00-08:15,41,34,34,34,34,34,34,-7
+replace100,Saint Estifanos,4 KILO North,Left,08:15-08:30,28,31,31,30,31,30,30.6,2.6
+replace100,Saint Estifanos,4 KILO North,Left,08:30-08:45,24,26,25,27,25,26,25.8,1.8
+replace100,Saint Estifanos,4 KILO North,Left,08:45-09:00,34,34,35,34,35,35,34.6,0.6
+replace100,Saint Estifanos,Megenagna East,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,Megenagna East,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,Megenagna East,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,Megenagna East,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,Megenagna East,Right,08:00-08:15,29,27,27,27,27,27,27,-2
+replace100,Saint Estifanos,Megenagna East,Right,08:15-08:30,28,29,29,29,29,29,29,1
+replace100,Saint Estifanos,Megenagna East,Right,08:30-08:45,30,27,27,27,27,26,26.8,-3.2
+replace100,Saint Estifanos,Megenagna East,Right,08:45-09:00,29,25,25,25,25,26,25.2,-3.8
+replace100,Saint Estifanos,Megenagna East,Through,08:00-08:15,225,247,238,243,250,230,241.6,16.6
+replace100,Saint Estifanos,Megenagna East,Through,08:15-08:30,205,232,231,220,222,222,225.4,20.4
+replace100,Saint Estifanos,Megenagna East,Through,08:30-08:45,228,222,216,212,235,227,222.4,-5.6
+replace100,Saint Estifanos,Megenagna East,Through,08:45-09:00,214,208,198,201,214,207,205.6,-8.4
+replace100,Saint Estifanos,Megenagna East,Left,08:00-08:15,22,20,20,20,20,20,20,-2
+replace100,Saint Estifanos,Megenagna East,Left,08:15-08:30,37,37,37,37,37,37,37,0
+replace100,Saint Estifanos,Megenagna East,Left,08:30-08:45,36,31,31,31,30,31,30.8,-5.2
+replace100,Saint Estifanos,Megenagna East,Left,08:45-09:00,34,35,36,36,37,35,35.8,1.8
+replace100,Saint Estifanos,BOLE South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,BOLE South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,BOLE South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,BOLE South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+replace100,Saint Estifanos,BOLE South,Right,08:00-08:15,2,2,2,2,2,2,2,0
+replace100,Saint Estifanos,BOLE South,Right,08:15-08:30,3,3,3,3,3,3,3,0
+replace100,Saint Estifanos,BOLE South,Right,08:30-08:45,2,1,1,1,1,1,1,-1
+replace100,Saint Estifanos,BOLE South,Right,08:45-09:00,5,5,5,5,5,5,5,0
+replace100,Saint Estifanos,BOLE South,Through,08:00-08:15,123,131,130,130,130,130,130.2,7.2
+replace100,Saint Estifanos,BOLE South,Through,08:15-08:30,164,143,143,142,142,143,142.6,-21.4
+replace100,Saint Estifanos,BOLE South,Through,08:30-08:45,112,120,121,121,122,120,120.8,8.8
+replace100,Saint Estifanos,BOLE South,Through,08:45-09:00,130,134,132,133,132,133,132.8,2.8
+replace100,Saint Estifanos,BOLE South,Left,08:00-08:15,187,151,152,144,148,145,148,-39
+replace100,Saint Estifanos,BOLE South,Left,08:15-08:30,220,194,193,192,194,197,194,-26
+replace100,Saint Estifanos,BOLE South,Left,08:30-08:45,176,159,173,179,181,169,172.2,-3.8
+replace100,Saint Estifanos,BOLE South,Left,08:45-09:00,177,197,195,188,183,187,190,13
+replace100,Saint Joseph,STADIUM From West,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,STADIUM From West,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,STADIUM From West,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,STADIUM From West,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,STADIUM From West,Right,08:00-08:15,28,34,33,33,33,33,33.2,5.2
+replace100,Saint Joseph,STADIUM From West,Right,08:15-08:30,32,34,33,34,33,33,33.4,1.4
+replace100,Saint Joseph,STADIUM From West,Right,08:30-08:45,25,26,27,27,28,27,27,2
+replace100,Saint Joseph,STADIUM From West,Right,08:45-09:00,28,36,35,36,35,36,35.6,7.6
+replace100,Saint Joseph,STADIUM From West,Through,08:00-08:15,243,333,335,344,335,333,336,93
+replace100,Saint Joseph,STADIUM From West,Through,08:15-08:30,290,349,350,345,347,349,348,58
+replace100,Saint Joseph,STADIUM From West,Through,08:30-08:45,310,300,302,300,301,303,301.2,-8.8
+replace100,Saint Joseph,STADIUM From West,Through,08:45-09:00,286,316,308,316,318,312,314,28
+replace100,Saint Joseph,STADIUM From West,Left,08:00-08:15,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,STADIUM From West,Left,08:15-08:30,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,STADIUM From West,Left,08:30-08:45,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,STADIUM From West,Left,08:45-09:00,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GION From North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GION From North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GION From North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GION From North,U-turn,08:45-09:00,1,1,1,1,1,1,1,0
+replace100,Saint Joseph,GION From North,Right,08:00-08:15,30,31,31,31,31,31,31,1
+replace100,Saint Joseph,GION From North,Right,08:15-08:30,36,36,36,36,36,36,36,0
+replace100,Saint Joseph,GION From North,Right,08:30-08:45,30,30,30,30,30,30,30,0
+replace100,Saint Joseph,GION From North,Right,08:45-09:00,29,29,29,29,29,29,29,0
+replace100,Saint Joseph,GION From North,Through,08:00-08:15,45,39,39,39,39,39,39,-6
+replace100,Saint Joseph,GION From North,Through,08:15-08:30,39,40,40,40,40,40,40,1
+replace100,Saint Joseph,GION From North,Through,08:30-08:45,35,37,37,37,37,37,37,2
+replace100,Saint Joseph,GION From North,Through,08:45-09:00,35,38,38,38,38,38,38,3
+replace100,Saint Joseph,GION From North,Left,08:00-08:15,134,117,117,117,117,118,117.2,-16.8
+replace100,Saint Joseph,GION From North,Left,08:15-08:30,177,175,175,175,175,175,175,-2
+replace100,Saint Joseph,GION From North,Left,08:30-08:45,144,156,156,156,156,156,156,12
+replace100,Saint Joseph,GION From North,Left,08:45-09:00,142,147,147,147,147,147,147,5
+replace100,Saint Joseph,ESTIFANOS From East,U-turn,08:00-08:15,2,2,2,2,2,2,2,0
+replace100,Saint Joseph,ESTIFANOS From East,U-turn,08:15-08:30,3,0,0,0,0,0,0,-3
+replace100,Saint Joseph,ESTIFANOS From East,U-turn,08:30-08:45,3,2,2,2,2,2,2,-1
+replace100,Saint Joseph,ESTIFANOS From East,U-turn,08:45-09:00,2,5,5,5,5,5,5,3
+replace100,Saint Joseph,ESTIFANOS From East,Right,08:00-08:15,211,201,201,201,203,200,201.2,-9.8
+replace100,Saint Joseph,ESTIFANOS From East,Right,08:15-08:30,254,178,174,175,171,174,174.4,-79.6
+replace100,Saint Joseph,ESTIFANOS From East,Right,08:30-08:45,215,180,182,171,181,176,178,-37
+replace100,Saint Joseph,ESTIFANOS From East,Right,08:45-09:00,193,183,183,194,186,194,188,-5
+replace100,Saint Joseph,ESTIFANOS From East,Through,08:00-08:15,336,295,286,269,290,268,281.6,-54.4
+replace100,Saint Joseph,ESTIFANOS From East,Through,08:15-08:30,352,286,288,281,282,279,283.2,-68.8
+replace100,Saint Joseph,ESTIFANOS From East,Through,08:30-08:45,325,239,250,245,259,259,250.4,-74.6
+replace100,Saint Joseph,ESTIFANOS From East,Through,08:45-09:00,299,255,235,249,267,247,250.6,-48.4
+replace100,Saint Joseph,ESTIFANOS From East,Left,08:00-08:15,70,64,64,64,64,64,64,-6
+replace100,Saint Joseph,ESTIFANOS From East,Left,08:15-08:30,117,84,83,82,83,86,83.6,-33.4
+replace100,Saint Joseph,ESTIFANOS From East,Left,08:30-08:45,87,57,55,57,57,52,55.6,-31.4
+replace100,Saint Joseph,ESTIFANOS From East,Left,08:45-09:00,73,81,83,82,79,83,81.6,8.6
+replace100,Saint Joseph,GOTERA From South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GOTERA From South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GOTERA From South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GOTERA From South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+replace100,Saint Joseph,GOTERA From South,Right,08:00-08:15,57,50,50,50,50,50,50,-7
+replace100,Saint Joseph,GOTERA From South,Right,08:15-08:30,56,56,56,56,56,56,56,0
+replace100,Saint Joseph,GOTERA From South,Right,08:30-08:45,40,45,45,45,45,45,45,5
+replace100,Saint Joseph,GOTERA From South,Right,08:45-09:00,45,47,47,47,47,47,47,2
+replace100,Saint Joseph,GOTERA From South,Through,08:00-08:15,109,84,84,83,84,85,84,-25
+replace100,Saint Joseph,GOTERA From South,Through,08:15-08:30,110,64,64,63,63,64,63.6,-46.4
+replace100,Saint Joseph,GOTERA From South,Through,08:30-08:45,77,81,75,77,76,78,77.4,0.4
+replace100,Saint Joseph,GOTERA From South,Through,08:45-09:00,84,87,86,86,87,87,86.6,2.6
+replace100,Saint Joseph,GOTERA From South,Left,08:00-08:15,71,79,76,77,76,78,77.2,6.2
+replace100,Saint Joseph,GOTERA From South,Left,08:15-08:30,65,65,66,66,68,65,66,1
+replace100,Saint Joseph,GOTERA From South,Left,08:30-08:45,49,84,87,85,85,85,85.2,36.2
+replace100,Saint Joseph,GOTERA From South,Left,08:45-09:00,56,68,67,66,67,68,67.2,11.2
+replace100,Legehar,mexico From West,U-turn,08:00-08:15,7,7,7,8,7,8,7.4,0.4
+replace100,Legehar,mexico From West,U-turn,08:15-08:30,9,9,9,8,9,8,8.6,-0.4
+replace100,Legehar,mexico From West,U-turn,08:30-08:45,8,7,7,7,7,7,7,-1
+replace100,Legehar,mexico From West,U-turn,08:45-09:00,10,11,11,11,11,11,11,1
+replace100,Legehar,mexico From West,Right,08:00-08:15,19,18,18,18,18,18,18,-1
+replace100,Legehar,mexico From West,Right,08:15-08:30,20,21,21,21,21,21,21,1
+replace100,Legehar,mexico From West,Right,08:30-08:45,15,15,15,15,15,15,15,0
+replace100,Legehar,mexico From West,Right,08:45-09:00,15,15,15,15,15,15,15,0
+replace100,Legehar,mexico From West,Through,08:00-08:15,260,211,211,211,211,210,210.8,-49.2
+replace100,Legehar,mexico From West,Through,08:15-08:30,214,185,185,185,185,186,185.2,-28.8
+replace100,Legehar,mexico From West,Through,08:30-08:45,229,189,189,189,189,189,189,-40
+replace100,Legehar,mexico From West,Through,08:45-09:00,250,195,195,195,194,195,194.8,-55.2
+replace100,Legehar,mexico From West,Left,08:00-08:15,51,54,55,56,55,56,55.2,4.2
+replace100,Legehar,mexico From West,Left,08:15-08:30,52,55,55,54,55,55,54.8,2.8
+replace100,Legehar,mexico From West,Left,08:30-08:45,53,44,44,44,45,43,44,-9
+replace100,Legehar,mexico From West,Left,08:45-09:00,48,51,51,51,50,51,50.8,2.8
+replace100,Legehar,beharaw From North,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+replace100,Legehar,beharaw From North,U-turn,08:15-08:30,7,6,6,6,6,6,6,-1
+replace100,Legehar,beharaw From North,U-turn,08:30-08:45,8,8,8,8,8,8,8,0
+replace100,Legehar,beharaw From North,U-turn,08:45-09:00,5,6,6,6,6,6,6,1
+replace100,Legehar,beharaw From North,Right,08:00-08:15,26,30,30,30,30,30,30,4
+replace100,Legehar,beharaw From North,Right,08:15-08:30,54,40,42,40,37,40,39.8,-14.2
+replace100,Legehar,beharaw From North,Right,08:30-08:45,68,62,73,75,78,65,70.6,2.6
+replace100,Legehar,beharaw From North,Right,08:45-09:00,78,79,77,80,80,90,81.2,3.2
+replace100,Legehar,beharaw From North,Through,08:00-08:15,68,68,68,68,68,68,68,0
+replace100,Legehar,beharaw From North,Through,08:15-08:30,100,74,74,74,72,74,73.6,-26.4
+replace100,Legehar,beharaw From North,Through,08:30-08:45,71,78,88,87,83,81,83.4,12.4
+replace100,Legehar,beharaw From North,Through,08:45-09:00,90,91,80,83,93,89,87.2,-2.8
+replace100,Legehar,beharaw From North,Left,08:00-08:15,167,121,123,123,122,123,122.4,-44.6
+replace100,Legehar,beharaw From North,Left,08:15-08:30,209,161,160,160,161,160,160.4,-48.6
+replace100,Legehar,beharaw From North,Left,08:30-08:45,160,137,137,137,136,137,136.8,-23.2
+replace100,Legehar,beharaw From North,Left,08:45-09:00,184,153,153,153,154,153,153.2,-30.8
+replace100,Legehar,stadium East,U-turn,08:00-08:15,10,10,12,12,9,11,10.8,0.8
+replace100,Legehar,stadium East,U-turn,08:15-08:30,8,13,12,12,15,14,13.2,5.2
+replace100,Legehar,stadium East,U-turn,08:30-08:45,20,6,7,8,8,7,7.2,-12.8
+replace100,Legehar,stadium East,U-turn,08:45-09:00,15,9,8,10,6,8,8.2,-6.8
+replace100,Legehar,stadium East,Right,08:00-08:15,98,53,50,45,52,46,49.2,-48.8
+replace100,Legehar,stadium East,Right,08:15-08:30,48,64,63,63,62,64,63.2,15.2
+replace100,Legehar,stadium East,Right,08:30-08:45,80,46,57,56,54,56,53.8,-26.2
+replace100,Legehar,stadium East,Right,08:45-09:00,75,56,55,63,51,53,55.6,-19.4
+replace100,Legehar,stadium East,Through,08:00-08:15,288,246,241,244,249,242,244.4,-43.6
+replace100,Legehar,stadium East,Through,08:15-08:30,252,226,237,218,219,219,223.8,-28.2
+replace100,Legehar,stadium East,Through,08:30-08:45,280,192,203,211,218,215,207.8,-72.2
+replace100,Legehar,stadium East,Through,08:45-09:00,302,224,211,213,213,224,217,-85
+replace100,Legehar,stadium East,Left,08:00-08:15,131,93,95,94,93,92,93.4,-37.6
+replace100,Legehar,stadium East,Left,08:15-08:30,76,93,93,92,99,92,93.8,17.8
+replace100,Legehar,stadium East,Left,08:30-08:45,142,71,71,82,80,77,76.2,-65.8
+replace100,Legehar,stadium East,Left,08:45-09:00,80,98,100,103,96,98,99,19
+replace100,Legehar,cherkos From south,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+replace100,Legehar,cherkos From south,U-turn,08:15-08:30,5,4,4,4,4,4,4,-1
+replace100,Legehar,cherkos From south,U-turn,08:30-08:45,3,3,3,3,3,3,3,0
+replace100,Legehar,cherkos From south,U-turn,08:45-09:00,7,8,8,8,8,8,8,1
+replace100,Legehar,cherkos From south,Right,08:00-08:15,8,7,7,7,7,7,7,-1
+replace100,Legehar,cherkos From south,Right,08:15-08:30,5,4,4,4,4,4,4,-1
+replace100,Legehar,cherkos From south,Right,08:30-08:45,10,8,8,8,8,8,8,-2
+replace100,Legehar,cherkos From south,Right,08:45-09:00,9,9,9,9,9,9,9,0
+replace100,Legehar,cherkos From south,Through,08:00-08:15,124,133,133,134,133,134,133.4,9.4
+replace100,Legehar,cherkos From south,Through,08:15-08:30,115,101,102,102,102,101,101.6,-13.4
+replace100,Legehar,cherkos From south,Through,08:30-08:45,128,126,125,125,125,126,125.4,-2.6
+replace100,Legehar,cherkos From south,Through,08:45-09:00,165,167,168,168,168,168,167.8,2.8
+replace100,Legehar,cherkos From south,Left,08:00-08:15,39,38,38,38,37,38,37.8,-1.2
+replace100,Legehar,cherkos From south,Left,08:15-08:30,41,37,37,37,38,37,37.2,-3.8
+replace100,Legehar,cherkos From south,Left,08:30-08:45,30,33,33,33,33,33,33,3
+replace100,Legehar,cherkos From south,Left,08:45-09:00,56,56,56,56,56,56,56,0
+target1242,Saint Estifanos,STADIUM West,U-turn,08:00-08:15,5,9,9,9,8,8,8.6,3.6
+target1242,Saint Estifanos,STADIUM West,U-turn,08:15-08:30,6,11,10,10,11,12,10.8,4.8
+target1242,Saint Estifanos,STADIUM West,U-turn,08:30-08:45,4,3,4,2,4,3,3.2,-0.8
+target1242,Saint Estifanos,STADIUM West,U-turn,08:45-09:00,5,1,1,3,1,1,1.4,-3.6
+target1242,Saint Estifanos,STADIUM West,Right,08:00-08:15,200,247,248,252,249,245,248.2,48.2
+target1242,Saint Estifanos,STADIUM West,Right,08:15-08:30,255,275,276,273,274,276,274.8,19.8
+target1242,Saint Estifanos,STADIUM West,Right,08:30-08:45,271,243,240,244,246,242,243,-28
+target1242,Saint Estifanos,STADIUM West,Right,08:45-09:00,300,242,245,244,243,247,244.2,-55.8
+target1242,Saint Estifanos,STADIUM West,Through,08:00-08:15,169,214,215,220,214,218,216.2,47.2
+target1242,Saint Estifanos,STADIUM West,Through,08:15-08:30,210,224,224,223,225,227,224.6,14.6
+target1242,Saint Estifanos,STADIUM West,Through,08:30-08:45,218,207,209,203,211,205,207,-11
+target1242,Saint Estifanos,STADIUM West,Through,08:45-09:00,247,212,210,218,210,215,213,-34
+target1242,Saint Estifanos,STADIUM West,Left,08:00-08:15,31,49,51,52,51,50,50.6,19.6
+target1242,Saint Estifanos,STADIUM West,Left,08:15-08:30,45,49,44,42,46,46,45.4,0.4
+target1242,Saint Estifanos,STADIUM West,Left,08:30-08:45,53,34,40,31,37,37,35.8,-17.2
+target1242,Saint Estifanos,STADIUM West,Left,08:45-09:00,52,48,47,56,48,47,49.2,-2.8
+target1242,Saint Estifanos,4 KILO North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,4 KILO North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,4 KILO North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,4 KILO North,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,4 KILO North,Right,08:00-08:15,108,154,153,154,153,153,153.4,45.4
+target1242,Saint Estifanos,4 KILO North,Right,08:15-08:30,99,131,134,132,132,132,132.2,33.2
+target1242,Saint Estifanos,4 KILO North,Right,08:30-08:45,96,146,144,145,146,146,145.4,49.4
+target1242,Saint Estifanos,4 KILO North,Right,08:45-09:00,121,162,164,163,162,162,162.6,41.6
+target1242,Saint Estifanos,4 KILO North,Through,08:00-08:15,127,136,137,136,138,138,137,10
+target1242,Saint Estifanos,4 KILO North,Through,08:15-08:30,126,112,111,112,110,112,111.4,-14.6
+target1242,Saint Estifanos,4 KILO North,Through,08:30-08:45,125,124,125,124,126,124,124.6,-0.4
+target1242,Saint Estifanos,4 KILO North,Through,08:45-09:00,155,142,142,140,143,140,141.4,-13.6
+target1242,Saint Estifanos,4 KILO North,Left,08:00-08:15,41,34,34,34,34,34,34,-7
+target1242,Saint Estifanos,4 KILO North,Left,08:15-08:30,28,31,31,31,31,31,31,3
+target1242,Saint Estifanos,4 KILO North,Left,08:30-08:45,24,25,26,25,26,25,25.4,1.4
+target1242,Saint Estifanos,4 KILO North,Left,08:45-09:00,34,35,34,35,34,35,34.6,0.6
+target1242,Saint Estifanos,Megenagna East,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,Megenagna East,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,Megenagna East,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,Megenagna East,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,Megenagna East,Right,08:00-08:15,29,27,27,27,27,27,27,-2
+target1242,Saint Estifanos,Megenagna East,Right,08:15-08:30,28,27,29,29,29,27,28.2,0.2
+target1242,Saint Estifanos,Megenagna East,Right,08:30-08:45,30,29,26,27,27,29,27.6,-2.4
+target1242,Saint Estifanos,Megenagna East,Right,08:45-09:00,29,26,26,25,25,25,25.4,-3.6
+target1242,Saint Estifanos,Megenagna East,Through,08:00-08:15,225,241,233,230,242,234,236,11
+target1242,Saint Estifanos,Megenagna East,Through,08:15-08:30,205,200,220,221,224,208,214.6,9.6
+target1242,Saint Estifanos,Megenagna East,Through,08:30-08:45,228,244,213,232,226,232,229.4,1.4
+target1242,Saint Estifanos,Megenagna East,Through,08:45-09:00,214,212,195,197,205,205,202.8,-11.2
+target1242,Saint Estifanos,Megenagna East,Left,08:00-08:15,22,20,20,20,20,20,20,-2
+target1242,Saint Estifanos,Megenagna East,Left,08:15-08:30,37,37,37,37,37,37,37,0
+target1242,Saint Estifanos,Megenagna East,Left,08:30-08:45,36,31,31,31,31,31,31,-5
+target1242,Saint Estifanos,Megenagna East,Left,08:45-09:00,34,35,36,36,36,36,35.8,1.8
+target1242,Saint Estifanos,BOLE South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,BOLE South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,BOLE South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,BOLE South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+target1242,Saint Estifanos,BOLE South,Right,08:00-08:15,2,2,2,2,2,2,2,0
+target1242,Saint Estifanos,BOLE South,Right,08:15-08:30,3,3,3,3,3,3,3,0
+target1242,Saint Estifanos,BOLE South,Right,08:30-08:45,2,1,1,1,1,1,1,-1
+target1242,Saint Estifanos,BOLE South,Right,08:45-09:00,5,5,5,5,5,5,5,0
+target1242,Saint Estifanos,BOLE South,Through,08:00-08:15,123,131,130,130,130,130,130.2,7.2
+target1242,Saint Estifanos,BOLE South,Through,08:15-08:30,164,143,143,143,143,142,142.8,-21.2
+target1242,Saint Estifanos,BOLE South,Through,08:30-08:45,112,120,120,120,120,121,120.2,8.2
+target1242,Saint Estifanos,BOLE South,Through,08:45-09:00,130,133,133,133,133,133,133,3
+target1242,Saint Estifanos,BOLE South,Left,08:00-08:15,187,143,137,139,134,145,139.6,-47.4
+target1242,Saint Estifanos,BOLE South,Left,08:15-08:30,220,177,194,199,182,186,187.6,-32.4
+target1242,Saint Estifanos,BOLE South,Left,08:30-08:45,176,179,180,174,180,179,178.4,2.4
+target1242,Saint Estifanos,BOLE South,Left,08:45-09:00,177,190,192,191,188,180,188.2,11.2
+target1242,Saint Joseph,STADIUM From West,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,STADIUM From West,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,STADIUM From West,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,STADIUM From West,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,STADIUM From West,Right,08:00-08:15,28,32,31,32,32,31,31.6,3.6
+target1242,Saint Joseph,STADIUM From West,Right,08:15-08:30,32,28,29,29,28,29,28.6,-3.4
+target1242,Saint Joseph,STADIUM From West,Right,08:30-08:45,25,24,23,22,23,23,23,-2
+target1242,Saint Joseph,STADIUM From West,Right,08:45-09:00,28,32,33,33,33,32,32.6,4.6
+target1242,Saint Joseph,STADIUM From West,Through,08:00-08:15,243,305,305,313,305,303,306.2,63.2
+target1242,Saint Joseph,STADIUM From West,Through,08:15-08:30,290,307,309,306,308,309,307.8,17.8
+target1242,Saint Joseph,STADIUM From West,Through,08:30-08:45,310,260,262,261,261,261,261,-49
+target1242,Saint Joseph,STADIUM From West,Through,08:45-09:00,286,281,278,280,278,279,279.2,-6.8
+target1242,Saint Joseph,STADIUM From West,Left,08:00-08:15,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,STADIUM From West,Left,08:15-08:30,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,STADIUM From West,Left,08:30-08:45,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,STADIUM From West,Left,08:45-09:00,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GION From North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GION From North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GION From North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GION From North,U-turn,08:45-09:00,1,1,1,1,1,1,1,0
+target1242,Saint Joseph,GION From North,Right,08:00-08:15,30,37,37,37,37,37,37,7
+target1242,Saint Joseph,GION From North,Right,08:15-08:30,36,45,45,45,45,45,45,9
+target1242,Saint Joseph,GION From North,Right,08:30-08:45,30,44,44,44,44,44,44,14
+target1242,Saint Joseph,GION From North,Right,08:45-09:00,29,38,38,38,38,38,38,9
+target1242,Saint Joseph,GION From North,Through,08:00-08:15,45,39,39,39,39,39,39,-6
+target1242,Saint Joseph,GION From North,Through,08:15-08:30,39,40,41,40,40,41,40.4,1.4
+target1242,Saint Joseph,GION From North,Through,08:30-08:45,35,37,36,38,37,36,36.8,1.8
+target1242,Saint Joseph,GION From North,Through,08:45-09:00,35,38,38,37,38,38,37.8,2.8
+target1242,Saint Joseph,GION From North,Left,08:00-08:15,134,143,143,143,143,144,143.2,9.2
+target1242,Saint Joseph,GION From North,Left,08:15-08:30,177,190,189,192,190,190,190.2,13.2
+target1242,Saint Joseph,GION From North,Left,08:30-08:45,144,195,192,196,201,195,195.8,51.8
+target1242,Saint Joseph,GION From North,Left,08:45-09:00,142,193,198,195,192,198,195.2,53.2
+target1242,Saint Joseph,ESTIFANOS From East,U-turn,08:00-08:15,2,1,2,2,2,2,1.8,-0.2
+target1242,Saint Joseph,ESTIFANOS From East,U-turn,08:15-08:30,3,1,0,0,0,0,0.2,-2.8
+target1242,Saint Joseph,ESTIFANOS From East,U-turn,08:30-08:45,3,3,3,3,3,3,3,0
+target1242,Saint Joseph,ESTIFANOS From East,U-turn,08:45-09:00,2,6,6,6,6,6,6,4
+target1242,Saint Joseph,ESTIFANOS From East,Right,08:00-08:15,211,223,222,221,221,221,221.6,10.6
+target1242,Saint Joseph,ESTIFANOS From East,Right,08:15-08:30,254,197,204,199,198,199,199.4,-54.6
+target1242,Saint Joseph,ESTIFANOS From East,Right,08:30-08:45,215,204,198,206,206,202,203.2,-11.8
+target1242,Saint Joseph,ESTIFANOS From East,Right,08:45-09:00,193,218,219,216,213,216,216.4,23.4
+target1242,Saint Joseph,ESTIFANOS From East,Through,08:00-08:15,336,275,271,271,272,276,273,-63
+target1242,Saint Joseph,ESTIFANOS From East,Through,08:15-08:30,352,258,277,281,280,270,273.2,-78.8
+target1242,Saint Joseph,ESTIFANOS From East,Through,08:30-08:45,325,274,259,267,263,261,264.8,-60.2
+target1242,Saint Joseph,ESTIFANOS From East,Through,08:45-09:00,299,268,248,241,255,247,251.8,-47.2
+target1242,Saint Joseph,ESTIFANOS From East,Left,08:00-08:15,70,61,61,59,59,60,60,-10
+target1242,Saint Joseph,ESTIFANOS From East,Left,08:15-08:30,117,75,75,80,75,76,76.2,-40.8
+target1242,Saint Joseph,ESTIFANOS From East,Left,08:30-08:45,87,52,53,50,55,51,52.2,-34.8
+target1242,Saint Joseph,ESTIFANOS From East,Left,08:45-09:00,73,76,75,74,70,72,73.4,0.4
+target1242,Saint Joseph,GOTERA From South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GOTERA From South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GOTERA From South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GOTERA From South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+target1242,Saint Joseph,GOTERA From South,Right,08:00-08:15,57,55,55,55,55,55,55,-2
+target1242,Saint Joseph,GOTERA From South,Right,08:15-08:30,56,57,57,57,57,57,57,1
+target1242,Saint Joseph,GOTERA From South,Right,08:30-08:45,40,41,41,41,41,41,41,1
+target1242,Saint Joseph,GOTERA From South,Right,08:45-09:00,45,45,45,45,45,45,45,0
+target1242,Saint Joseph,GOTERA From South,Through,08:00-08:15,109,85,86,85,86,85,85.4,-23.6
+target1242,Saint Joseph,GOTERA From South,Through,08:15-08:30,110,68,69,67,65,68,67.4,-42.6
+target1242,Saint Joseph,GOTERA From South,Through,08:30-08:45,77,88,87,87,87,87,87.2,10.2
+target1242,Saint Joseph,GOTERA From South,Through,08:45-09:00,84,87,89,87,89,88,88,4
+target1242,Saint Joseph,GOTERA From South,Left,08:00-08:15,71,76,75,73,74,74,74.4,3.4
+target1242,Saint Joseph,GOTERA From South,Left,08:15-08:30,65,60,60,62,62,62,61.2,-3.8
+target1242,Saint Joseph,GOTERA From South,Left,08:30-08:45,49,65,67,65,65,65,65.4,16.4
+target1242,Saint Joseph,GOTERA From South,Left,08:45-09:00,56,66,65,64,64,65,64.8,8.8
+target1242,Legehar,mexico From West,U-turn,08:00-08:15,7,7,7,7,7,7,7,0
+target1242,Legehar,mexico From West,U-turn,08:15-08:30,9,9,9,9,9,9,9,0
+target1242,Legehar,mexico From West,U-turn,08:30-08:45,8,7,7,7,7,7,7,-1
+target1242,Legehar,mexico From West,U-turn,08:45-09:00,10,11,11,11,11,11,11,1
+target1242,Legehar,mexico From West,Right,08:00-08:15,19,18,18,18,18,18,18,-1
+target1242,Legehar,mexico From West,Right,08:15-08:30,20,21,21,21,21,21,21,1
+target1242,Legehar,mexico From West,Right,08:30-08:45,15,15,15,15,15,15,15,0
+target1242,Legehar,mexico From West,Right,08:45-09:00,15,15,15,16,16,16,15.6,0.6
+target1242,Legehar,mexico From West,Through,08:00-08:15,260,180,181,180,181,180,180.4,-79.6
+target1242,Legehar,mexico From West,Through,08:15-08:30,214,156,155,156,155,156,155.6,-58.4
+target1242,Legehar,mexico From West,Through,08:30-08:45,229,154,154,154,154,154,154,-75
+target1242,Legehar,mexico From West,Through,08:45-09:00,250,166,167,167,167,168,167,-83
+target1242,Legehar,mexico From West,Left,08:00-08:15,51,54,55,55,55,55,54.8,3.8
+target1242,Legehar,mexico From West,Left,08:15-08:30,52,55,55,55,55,55,55,3
+target1242,Legehar,mexico From West,Left,08:30-08:45,53,45,44,44,44,45,44.4,-8.6
+target1242,Legehar,mexico From West,Left,08:45-09:00,48,50,51,51,52,50,50.8,2.8
+target1242,Legehar,beharaw From North,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+target1242,Legehar,beharaw From North,U-turn,08:15-08:30,7,6,6,6,6,6,6,-1
+target1242,Legehar,beharaw From North,U-turn,08:30-08:45,8,8,8,8,8,8,8,0
+target1242,Legehar,beharaw From North,U-turn,08:45-09:00,5,6,6,6,6,6,6,1
+target1242,Legehar,beharaw From North,Right,08:00-08:15,26,30,30,30,30,30,30,4
+target1242,Legehar,beharaw From North,Right,08:15-08:30,54,41,40,42,40,40,40.6,-13.4
+target1242,Legehar,beharaw From North,Right,08:30-08:45,68,73,67,72,74,68,70.8,2.8
+target1242,Legehar,beharaw From North,Right,08:45-09:00,78,81,72,81,81,63,75.6,-2.4
+target1242,Legehar,beharaw From North,Through,08:00-08:15,68,68,68,68,68,68,68,0
+target1242,Legehar,beharaw From North,Through,08:15-08:30,100,74,75,75,75,72,74.2,-25.8
+target1242,Legehar,beharaw From North,Through,08:30-08:45,71,87,76,86,86,77,82.4,11.4
+target1242,Legehar,beharaw From North,Through,08:45-09:00,90,88,77,85,83,79,82.4,-7.6
+target1242,Legehar,beharaw From North,Left,08:00-08:15,167,121,123,123,122,122,122.2,-44.8
+target1242,Legehar,beharaw From North,Left,08:15-08:30,209,161,160,160,161,161,160.6,-48.4
+target1242,Legehar,beharaw From North,Left,08:30-08:45,160,137,137,137,137,137,137,-23
+target1242,Legehar,beharaw From North,Left,08:45-09:00,184,153,153,153,153,153,153,-31
+target1242,Legehar,stadium East,U-turn,08:00-08:15,10,2,2,2,2,3,2.2,-7.8
+target1242,Legehar,stadium East,U-turn,08:15-08:30,8,0,0,0,0,0,0,-8
+target1242,Legehar,stadium East,U-turn,08:30-08:45,20,0,0,0,0,0,0,-20
+target1242,Legehar,stadium East,U-turn,08:45-09:00,15,0,0,0,0,0,0,-15
+target1242,Legehar,stadium East,Right,08:00-08:15,98,50,51,48,50,48,49.4,-48.6
+target1242,Legehar,stadium East,Right,08:15-08:30,48,62,63,67,64,62,63.6,15.6
+target1242,Legehar,stadium East,Right,08:30-08:45,80,66,61,60,57,60,60.8,-19.2
+target1242,Legehar,stadium East,Right,08:45-09:00,75,59,65,60,65,60,61.8,-13.2
+target1242,Legehar,stadium East,Through,08:00-08:15,288,257,249,247,255,258,253.2,-34.8
+target1242,Legehar,stadium East,Through,08:15-08:30,252,240,250,248,246,241,245,-7
+target1242,Legehar,stadium East,Through,08:30-08:45,280,235,237,235,237,236,236,-44
+target1242,Legehar,stadium East,Through,08:45-09:00,302,231,222,229,219,226,225.4,-76.6
+target1242,Legehar,stadium East,Left,08:00-08:15,131,97,99,99,93,100,97.6,-33.4
+target1242,Legehar,stadium East,Left,08:15-08:30,76,95,106,106,107,101,103,27
+target1242,Legehar,stadium East,Left,08:30-08:45,142,87,81,83,84,86,84.2,-57.8
+target1242,Legehar,stadium East,Left,08:45-09:00,80,100,90,84,96,87,91.4,11.4
+target1242,Legehar,cherkos From south,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+target1242,Legehar,cherkos From south,U-turn,08:15-08:30,5,4,4,4,4,4,4,-1
+target1242,Legehar,cherkos From south,U-turn,08:30-08:45,3,3,3,3,3,3,3,0
+target1242,Legehar,cherkos From south,U-turn,08:45-09:00,7,8,8,8,8,8,8,1
+target1242,Legehar,cherkos From south,Right,08:00-08:15,8,7,7,7,7,7,7,-1
+target1242,Legehar,cherkos From south,Right,08:15-08:30,5,4,4,4,4,4,4,-1
+target1242,Legehar,cherkos From south,Right,08:30-08:45,10,7,7,7,7,7,7,-3
+target1242,Legehar,cherkos From south,Right,08:45-09:00,9,8,8,8,8,8,8,-1
+target1242,Legehar,cherkos From south,Through,08:00-08:15,124,133,133,134,133,134,133.4,9.4
+target1242,Legehar,cherkos From south,Through,08:15-08:30,115,101,102,102,102,101,101.6,-13.4
+target1242,Legehar,cherkos From south,Through,08:30-08:45,128,126,125,125,125,126,125.4,-2.6
+target1242,Legehar,cherkos From south,Through,08:45-09:00,165,168,168,168,168,168,168,3
+target1242,Legehar,cherkos From south,Left,08:00-08:15,39,37,38,38,37,37,37.4,-1.6
+target1242,Legehar,cherkos From south,Left,08:15-08:30,41,38,37,37,38,38,37.6,-3.4
+target1242,Legehar,cherkos From south,Left,08:30-08:45,30,33,33,33,33,33,33,3
+target1242,Legehar,cherkos From south,Left,08:45-09:00,56,56,56,56,56,56,56,0
+proportional,Saint Estifanos,STADIUM West,U-turn,08:00-08:15,5,10,10,10,10,10,10,5
+proportional,Saint Estifanos,STADIUM West,U-turn,08:15-08:30,6,10,9,9,9,9,9.2,3.2
+proportional,Saint Estifanos,STADIUM West,U-turn,08:30-08:45,4,3,4,4,4,4,3.8,-0.2
+proportional,Saint Estifanos,STADIUM West,U-turn,08:45-09:00,5,2,2,1,1,2,1.6,-3.4
+proportional,Saint Estifanos,STADIUM West,Right,08:00-08:15,200,228,227,229,225,226,227,27
+proportional,Saint Estifanos,STADIUM West,Right,08:15-08:30,255,252,252,252,257,252,253,-2
+proportional,Saint Estifanos,STADIUM West,Right,08:30-08:45,271,220,224,222,222,221,221.8,-49.2
+proportional,Saint Estifanos,STADIUM West,Right,08:45-09:00,300,228,226,232,227,225,227.6,-72.4
+proportional,Saint Estifanos,STADIUM West,Through,08:00-08:15,169,215,214,221,215,218,216.6,47.6
+proportional,Saint Estifanos,STADIUM West,Through,08:15-08:30,210,228,230,228,230,231,229.4,19.4
+proportional,Saint Estifanos,STADIUM West,Through,08:30-08:45,218,210,211,209,208,212,210,-8
+proportional,Saint Estifanos,STADIUM West,Through,08:45-09:00,247,204,202,204,205,202,203.4,-43.6
+proportional,Saint Estifanos,STADIUM West,Left,08:00-08:15,31,52,54,53,53,52,52.8,21.8
+proportional,Saint Estifanos,STADIUM West,Left,08:15-08:30,45,51,49,47,42,49,47.6,2.6
+proportional,Saint Estifanos,STADIUM West,Left,08:30-08:45,53,41,43,45,48,43,44,-9
+proportional,Saint Estifanos,STADIUM West,Left,08:45-09:00,52,40,40,39,41,40,40,-12
+proportional,Saint Estifanos,4 KILO North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,4 KILO North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,4 KILO North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,4 KILO North,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,4 KILO North,Right,08:00-08:15,108,124,124,124,124,124,124,16
+proportional,Saint Estifanos,4 KILO North,Right,08:15-08:30,99,105,105,105,105,105,105,6
+proportional,Saint Estifanos,4 KILO North,Right,08:30-08:45,96,116,116,116,115,116,115.8,19.8
+proportional,Saint Estifanos,4 KILO North,Right,08:45-09:00,121,134,133,134,135,133,133.8,12.8
+proportional,Saint Estifanos,4 KILO North,Through,08:00-08:15,127,136,137,136,138,138,137,10
+proportional,Saint Estifanos,4 KILO North,Through,08:15-08:30,126,110,110,111,110,111,110.4,-15.6
+proportional,Saint Estifanos,4 KILO North,Through,08:30-08:45,125,127,126,125,126,125,125.8,0.8
+proportional,Saint Estifanos,4 KILO North,Through,08:45-09:00,155,146,147,149,147,146,147,-8
+proportional,Saint Estifanos,4 KILO North,Left,08:00-08:15,41,34,34,34,34,34,34,-7
+proportional,Saint Estifanos,4 KILO North,Left,08:15-08:30,28,31,30,31,31,31,30.8,2.8
+proportional,Saint Estifanos,4 KILO North,Left,08:30-08:45,24,25,26,26,25,25,25.4,1.4
+proportional,Saint Estifanos,4 KILO North,Left,08:45-09:00,34,35,35,34,35,35,34.8,0.8
+proportional,Saint Estifanos,Megenagna East,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,Megenagna East,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,Megenagna East,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,Megenagna East,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,Megenagna East,Right,08:00-08:15,29,27,27,27,27,27,27,-2
+proportional,Saint Estifanos,Megenagna East,Right,08:15-08:30,28,26,29,28,27,28,27.6,-0.4
+proportional,Saint Estifanos,Megenagna East,Right,08:30-08:45,30,30,26,28,29,28,28.2,-1.8
+proportional,Saint Estifanos,Megenagna East,Right,08:45-09:00,29,26,26,25,26,26,25.8,-3.2
+proportional,Saint Estifanos,Megenagna East,Through,08:00-08:15,225,240,276,253,245,250,252.8,27.8
+proportional,Saint Estifanos,Megenagna East,Through,08:15-08:30,205,244,252,249,254,250,249.8,44.8
+proportional,Saint Estifanos,Megenagna East,Through,08:30-08:45,228,265,242,257,249,258,254.2,26.2
+proportional,Saint Estifanos,Megenagna East,Through,08:45-09:00,214,237,229,225,244,231,233.2,19.2
+proportional,Saint Estifanos,Megenagna East,Left,08:00-08:15,22,20,20,20,20,20,20,-2
+proportional,Saint Estifanos,Megenagna East,Left,08:15-08:30,37,37,37,37,37,37,37,0
+proportional,Saint Estifanos,Megenagna East,Left,08:30-08:45,36,31,30,31,31,31,30.8,-5.2
+proportional,Saint Estifanos,Megenagna East,Left,08:45-09:00,34,35,36,36,35,36,35.6,1.6
+proportional,Saint Estifanos,BOLE South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,BOLE South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,BOLE South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,BOLE South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+proportional,Saint Estifanos,BOLE South,Right,08:00-08:15,2,2,2,2,2,2,2,0
+proportional,Saint Estifanos,BOLE South,Right,08:15-08:30,3,3,3,3,3,3,3,0
+proportional,Saint Estifanos,BOLE South,Right,08:30-08:45,2,1,1,1,1,1,1,-1
+proportional,Saint Estifanos,BOLE South,Right,08:45-09:00,5,5,5,5,5,5,5,0
+proportional,Saint Estifanos,BOLE South,Through,08:00-08:15,123,131,130,130,130,130,130.2,7.2
+proportional,Saint Estifanos,BOLE South,Through,08:15-08:30,164,143,144,143,142,143,143,-21
+proportional,Saint Estifanos,BOLE South,Through,08:30-08:45,112,120,119,120,121,120,120,8
+proportional,Saint Estifanos,BOLE South,Through,08:45-09:00,130,133,133,133,133,133,133,3
+proportional,Saint Estifanos,BOLE South,Left,08:00-08:15,187,159,142,156,151,162,154,-33
+proportional,Saint Estifanos,BOLE South,Left,08:15-08:30,220,201,211,202,205,196,203,-17
+proportional,Saint Estifanos,BOLE South,Left,08:30-08:45,176,195,196,199,201,187,195.6,19.6
+proportional,Saint Estifanos,BOLE South,Left,08:45-09:00,177,197,203,208,197,199,200.8,23.8
+proportional,Saint Joseph,STADIUM From West,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,STADIUM From West,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,STADIUM From West,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,STADIUM From West,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,STADIUM From West,Right,08:00-08:15,28,31,30,30,30,30,30.2,2.2
+proportional,Saint Joseph,STADIUM From West,Right,08:15-08:30,32,29,29,29,30,30,29.4,-2.6
+proportional,Saint Joseph,STADIUM From West,Right,08:30-08:45,25,24,24,24,23,23,23.6,-1.4
+proportional,Saint Joseph,STADIUM From West,Right,08:45-09:00,28,33,32,33,33,32,32.6,4.6
+proportional,Saint Joseph,STADIUM From West,Through,08:00-08:15,243,305,306,310,302,306,305.8,62.8
+proportional,Saint Joseph,STADIUM From West,Through,08:15-08:30,290,304,302,304,308,303,304.2,14.2
+proportional,Saint Joseph,STADIUM From West,Through,08:30-08:45,310,261,267,265,262,262,263.4,-46.6
+proportional,Saint Joseph,STADIUM From West,Through,08:45-09:00,286,284,279,280,280,281,280.8,-5.2
+proportional,Saint Joseph,STADIUM From West,Left,08:00-08:15,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,STADIUM From West,Left,08:15-08:30,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,STADIUM From West,Left,08:30-08:45,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,STADIUM From West,Left,08:45-09:00,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GION From North,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GION From North,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GION From North,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GION From North,U-turn,08:45-09:00,1,1,1,1,1,1,1,0
+proportional,Saint Joseph,GION From North,Right,08:00-08:15,30,41,41,41,41,41,41,11
+proportional,Saint Joseph,GION From North,Right,08:15-08:30,36,45,45,45,45,45,45,9
+proportional,Saint Joseph,GION From North,Right,08:30-08:45,30,41,41,41,41,41,41,11
+proportional,Saint Joseph,GION From North,Right,08:45-09:00,29,35,35,35,35,35,35,6
+proportional,Saint Joseph,GION From North,Through,08:00-08:15,45,39,39,39,39,39,39,-6
+proportional,Saint Joseph,GION From North,Through,08:15-08:30,39,40,40,40,40,41,40.2,1.2
+proportional,Saint Joseph,GION From North,Through,08:30-08:45,35,37,37,37,38,36,37,2
+proportional,Saint Joseph,GION From North,Through,08:45-09:00,35,38,38,38,37,38,37.8,2.8
+proportional,Saint Joseph,GION From North,Left,08:00-08:15,134,129,129,129,129,130,129.2,-4.8
+proportional,Saint Joseph,GION From North,Left,08:15-08:30,177,184,182,183,185,183,183.4,6.4
+proportional,Saint Joseph,GION From North,Left,08:30-08:45,144,170,172,171,169,171,170.6,26.6
+proportional,Saint Joseph,GION From North,Left,08:45-09:00,142,153,153,153,153,153,153,11
+proportional,Saint Joseph,ESTIFANOS From East,U-turn,08:00-08:15,2,3,3,3,3,3,3,1
+proportional,Saint Joseph,ESTIFANOS From East,U-turn,08:15-08:30,3,0,0,0,0,0,0,-3
+proportional,Saint Joseph,ESTIFANOS From East,U-turn,08:30-08:45,3,2,2,2,2,2,2,-1
+proportional,Saint Joseph,ESTIFANOS From East,U-turn,08:45-09:00,2,6,6,6,6,6,6,4
+proportional,Saint Joseph,ESTIFANOS From East,Right,08:00-08:15,211,219,229,223,215,217,220.6,9.6
+proportional,Saint Joseph,ESTIFANOS From East,Right,08:15-08:30,254,204,191,199,202,203,199.8,-54.2
+proportional,Saint Joseph,ESTIFANOS From East,Right,08:30-08:45,215,198,203,202,201,205,201.8,-13.2
+proportional,Saint Joseph,ESTIFANOS From East,Right,08:45-09:00,193,219,214,217,220,209,215.8,22.8
+proportional,Saint Joseph,ESTIFANOS From East,Through,08:00-08:15,336,271,285,266,262,262,269.2,-66.8
+proportional,Saint Joseph,ESTIFANOS From East,Through,08:15-08:30,352,278,287,276,276,282,279.8,-72.2
+proportional,Saint Joseph,ESTIFANOS From East,Through,08:30-08:45,325,252,248,261,262,256,255.8,-69.2
+proportional,Saint Joseph,ESTIFANOS From East,Through,08:45-09:00,299,248,240,245,258,237,245.6,-53.4
+proportional,Saint Joseph,ESTIFANOS From East,Left,08:00-08:15,70,73,70,71,73,72,71.8,1.8
+proportional,Saint Joseph,ESTIFANOS From East,Left,08:15-08:30,117,93,97,97,94,96,95.4,-21.6
+proportional,Saint Joseph,ESTIFANOS From East,Left,08:30-08:45,87,68,68,68,70,67,68.2,-18.8
+proportional,Saint Joseph,ESTIFANOS From East,Left,08:45-09:00,73,96,96,93,91,98,94.8,21.8
+proportional,Saint Joseph,GOTERA From South,U-turn,08:00-08:15,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GOTERA From South,U-turn,08:15-08:30,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GOTERA From South,U-turn,08:30-08:45,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GOTERA From South,U-turn,08:45-09:00,0,0,0,0,0,0,0,0
+proportional,Saint Joseph,GOTERA From South,Right,08:00-08:15,57,51,51,51,51,51,51,-6
+proportional,Saint Joseph,GOTERA From South,Right,08:15-08:30,56,53,53,53,53,53,53,-3
+proportional,Saint Joseph,GOTERA From South,Right,08:30-08:45,40,47,47,47,47,47,47,7
+proportional,Saint Joseph,GOTERA From South,Right,08:45-09:00,45,51,51,51,51,51,51,6
+proportional,Saint Joseph,GOTERA From South,Through,08:00-08:15,109,84,84,83,85,85,84.2,-24.8
+proportional,Saint Joseph,GOTERA From South,Through,08:15-08:30,110,61,64,63,62,64,62.8,-47.2
+proportional,Saint Joseph,GOTERA From South,Through,08:30-08:45,77,79,80,80,74,78,78.2,1.2
+proportional,Saint Joseph,GOTERA From South,Through,08:45-09:00,84,90,87,87,88,86,87.6,3.6
+proportional,Saint Joseph,GOTERA From South,Left,08:00-08:15,71,78,77,77,76,77,77,6
+proportional,Saint Joseph,GOTERA From South,Left,08:15-08:30,65,68,66,67,66,66,66.6,1.6
+proportional,Saint Joseph,GOTERA From South,Left,08:30-08:45,49,81,84,82,85,84,83.2,34.2
+proportional,Saint Joseph,GOTERA From South,Left,08:45-09:00,56,67,67,67,67,67,67,11
+proportional,Legehar,mexico From West,U-turn,08:00-08:15,7,7,8,7,8,7,7.4,0.4
+proportional,Legehar,mexico From West,U-turn,08:15-08:30,9,9,8,9,9,9,8.8,-0.2
+proportional,Legehar,mexico From West,U-turn,08:30-08:45,8,7,7,7,6,7,6.8,-1.2
+proportional,Legehar,mexico From West,U-turn,08:45-09:00,10,11,11,11,11,11,11,1
+proportional,Legehar,mexico From West,Right,08:00-08:15,19,18,18,18,18,18,18,-1
+proportional,Legehar,mexico From West,Right,08:15-08:30,20,21,21,21,21,21,21,1
+proportional,Legehar,mexico From West,Right,08:30-08:45,15,15,15,15,15,15,15,0
+proportional,Legehar,mexico From West,Right,08:45-09:00,15,16,16,15,16,15,15.6,0.6
+proportional,Legehar,mexico From West,Through,08:00-08:15,260,186,186,185,187,186,186,-74
+proportional,Legehar,mexico From West,Through,08:15-08:30,214,161,160,162,160,161,160.8,-53.2
+proportional,Legehar,mexico From West,Through,08:30-08:45,229,170,171,170,170,170,170.2,-58.8
+proportional,Legehar,mexico From West,Through,08:45-09:00,250,172,171,173,172,173,172.2,-77.8
+proportional,Legehar,mexico From West,Left,08:00-08:15,51,54,56,55,56,55,55.2,4.2
+proportional,Legehar,mexico From West,Left,08:15-08:30,52,55,54,55,55,55,54.8,2.8
+proportional,Legehar,mexico From West,Left,08:30-08:45,53,44,45,45,43,44,44.2,-8.8
+proportional,Legehar,mexico From West,Left,08:45-09:00,48,51,50,50,50,51,50.4,2.4
+proportional,Legehar,beharaw From North,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+proportional,Legehar,beharaw From North,U-turn,08:15-08:30,7,6,6,6,6,6,6,-1
+proportional,Legehar,beharaw From North,U-turn,08:30-08:45,8,8,8,8,8,8,8,0
+proportional,Legehar,beharaw From North,U-turn,08:45-09:00,5,6,6,6,6,6,6,1
+proportional,Legehar,beharaw From North,Right,08:00-08:15,26,30,30,30,30,30,30,4
+proportional,Legehar,beharaw From North,Right,08:15-08:30,54,40,37,39,37,40,38.6,-15.4
+proportional,Legehar,beharaw From North,Right,08:30-08:45,68,75,75,76,75,74,75,7
+proportional,Legehar,beharaw From North,Right,08:45-09:00,78,80,83,80,73,81,79.4,1.4
+proportional,Legehar,beharaw From North,Through,08:00-08:15,68,68,68,68,68,68,68,0
+proportional,Legehar,beharaw From North,Through,08:15-08:30,100,73,72,75,72,74,73.2,-26.8
+proportional,Legehar,beharaw From North,Through,08:30-08:45,71,86,79,85,78,87,83,12
+proportional,Legehar,beharaw From North,Through,08:45-09:00,90,85,95,84,96,86,89.2,-0.8
+proportional,Legehar,beharaw From North,Left,08:00-08:15,167,112,113,111,111,111,111.6,-55.4
+proportional,Legehar,beharaw From North,Left,08:15-08:30,209,138,138,140,140,140,139.2,-69.8
+proportional,Legehar,beharaw From North,Left,08:30-08:45,160,119,119,119,119,119,119,-41
+proportional,Legehar,beharaw From North,Left,08:45-09:00,184,136,135,135,135,135,135.2,-48.8
+proportional,Legehar,stadium East,U-turn,08:00-08:15,10,11,11,11,11,10,10.8,0.8
+proportional,Legehar,stadium East,U-turn,08:15-08:30,8,9,9,10,9,11,9.6,1.6
+proportional,Legehar,stadium East,U-turn,08:30-08:45,20,7,7,6,7,7,6.8,-13.2
+proportional,Legehar,stadium East,U-turn,08:45-09:00,15,8,7,8,8,9,8,-7
+proportional,Legehar,stadium East,Right,08:00-08:15,98,50,51,44,46,48,47.8,-50.2
+proportional,Legehar,stadium East,Right,08:15-08:30,48,61,62,65,65,57,62,14
+proportional,Legehar,stadium East,Right,08:30-08:45,80,53,53,55,58,53,54.4,-25.6
+proportional,Legehar,stadium East,Right,08:45-09:00,75,55,54,62,59,57,57.4,-17.6
+proportional,Legehar,stadium East,Through,08:00-08:15,288,243,254,244,244,246,246.2,-41.8
+proportional,Legehar,stadium East,Through,08:15-08:30,252,233,240,243,247,221,236.8,-15.2
+proportional,Legehar,stadium East,Through,08:30-08:45,280,230,215,230,232,246,230.6,-49.4
+proportional,Legehar,stadium East,Through,08:45-09:00,302,211,224,222,227,208,218.4,-83.6
+proportional,Legehar,stadium East,Left,08:00-08:15,131,93,91,92,90,88,90.8,-40.2
+proportional,Legehar,stadium East,Left,08:15-08:30,76,93,103,100,99,97,98.4,22.4
+proportional,Legehar,stadium East,Left,08:30-08:45,142,79,74,82,81,79,79,-63
+proportional,Legehar,stadium East,Left,08:45-09:00,80,100,97,95,97,97,97.2,17.2
+proportional,Legehar,cherkos From south,U-turn,08:00-08:15,4,4,4,4,4,4,4,0
+proportional,Legehar,cherkos From south,U-turn,08:15-08:30,5,4,4,4,4,4,4,-1
+proportional,Legehar,cherkos From south,U-turn,08:30-08:45,3,3,3,3,3,3,3,0
+proportional,Legehar,cherkos From south,U-turn,08:45-09:00,7,8,8,8,8,8,8,1
+proportional,Legehar,cherkos From south,Right,08:00-08:15,8,5,5,5,5,5,5,-3
+proportional,Legehar,cherkos From south,Right,08:15-08:30,5,4,4,4,4,4,4,-1
+proportional,Legehar,cherkos From south,Right,08:30-08:45,10,7,7,7,7,7,7,-3
+proportional,Legehar,cherkos From south,Right,08:45-09:00,9,8,8,8,8,8,8,-1
+proportional,Legehar,cherkos From south,Through,08:00-08:15,124,133,133,134,133,134,133.4,9.4
+proportional,Legehar,cherkos From south,Through,08:15-08:30,115,101,101,101,102,102,101.4,-13.6
+proportional,Legehar,cherkos From south,Through,08:30-08:45,128,126,126,126,125,125,125.6,-2.4
+proportional,Legehar,cherkos From south,Through,08:45-09:00,165,168,168,168,168,168,168,3
+proportional,Legehar,cherkos From south,Left,08:00-08:15,39,38,38,38,38,37,37.8,-1.2
+proportional,Legehar,cherkos From south,Left,08:15-08:30,41,37,37,37,37,38,37.2,-3.8
+proportional,Legehar,cherkos From south,Left,08:30-08:45,30,33,33,33,33,33,33,3
+proportional,Legehar,cherkos From south,Left,08:45-09:00,56,56,56,56,56,56,56,0

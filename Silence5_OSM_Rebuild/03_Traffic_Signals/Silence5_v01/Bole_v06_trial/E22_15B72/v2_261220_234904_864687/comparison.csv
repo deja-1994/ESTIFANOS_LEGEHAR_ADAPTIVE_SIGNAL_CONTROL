@@ -1,0 +1,9 @@
+﻿plan,seed,inserted,running,waiting_to_insert,teleports,collisions,Stephen-outgoing_entry_jam_s,St.Joseph-Outgoing_entry_jam_s,Legehar-Outgoing_entry_jam_s,arrived,unaccounted,main_completed_waitingTime,main_completed_timeLoss,main_completed_duration,main_completed_departDelay,Megenagna_Joseph_thru_n,Megenagna_Joseph_thru_s,Bole_Joseph_thru_n,Bole_Joseph_thru_s,Bole_Joseph_Gotera_n,Bole_Joseph_Gotera_s,Joseph_Stephen_EW_n,Joseph_Stephen_EW_s,Joseph_Legehar_thru_n,Joseph_Legehar_thru_s,passages,mapped_cell_MAE,status,target_changes,scheduled_to_arrival_s,folder
+trial_0,60017,10806,0,0,0,0,504,0,0,10806,0,154.89,192.98,259.81,72.97,614,154.83,432,171.82,287,124.78,540,70.33,585,147.42,15279,14.62,screen only,0,332.78,trial_0_60017
+trial_30,60017,10806,0,0,0,1,76,0,0,10806,0,124.89,155.09,221.92,105.73,723,163.43,334,139.97,293,93.57,538,57.95,590,146.57,15319,15.21,review,0,327.65,trial_30_60017
+trial_0,60029,10806,0,0,0,0,403,0,0,10806,0,152.15,189.1,255.64,78.53,639,133.27,438,159.37,288,125.43,539,66.93,611,147.46,15346,14.27,screen only,0,334.17,trial_0_60029
+trial_30,60029,10806,0,0,0,0,160,0,0,10806,0,129.36,161.51,228.05,106.94,689,184.67,332,176.03,297,95.14,540,60.27,556,149.59,15223,15.77,screen only,0,334.99,trial_30_60029
+trial_0,60037,10806,0,0,0,0,409,0,0,10806,0,154.76,193.56,260.27,80.98,615,155.75,422,175.27,287,124.67,540,74.7,583,146.52,15236,14.5,screen only,0,341.25,trial_0_60037
+trial_30,60037,10806,0,0,0,0,106,0,0,10806,0,120.94,150.66,217.36,102.94,720,171.16,338,151.98,298,93.14,540,61.65,585,148.95,15350,15.19,screen only,0,320.3,trial_30_60037
+trial_0,60041,10806,0,0,0,1,360,0,0,10806,0,148.07,185.07,251.57,74.38,631,146.67,431,158.14,288,124.87,542,71.4,590,149.86,15342,14.25,review,0,325.95,trial_0_60041
+trial_30,60041,10806,0,0,0,0,97,0,0,10806,0,125.31,155.6,222.1,102.72,723,174.25,340,149.57,297,93.4,542,57.44,594,147.09,15351,15.22,screen only,0,324.82,trial_30_60041

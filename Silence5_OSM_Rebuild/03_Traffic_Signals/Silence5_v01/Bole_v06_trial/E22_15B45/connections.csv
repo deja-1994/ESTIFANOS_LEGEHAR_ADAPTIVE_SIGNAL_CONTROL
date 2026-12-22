@@ -1,0 +1,10 @@
+from_edge,to_edge,fromLane,toLane,direction,tls,linkIndex,uncontrolled,via
+Mexico-Incoming,Stadium-Outgoing,0,0,s,Legehar,9,,:Legehar_13_0
+Mexico-Incoming,Stadium-Outgoing,1,1,s,Legehar,10,,:Legehar_13_1
+Stadium-Outgoing,1176305611#0,0,0,s,,,,:clusterJ10_cluster533591126_cluster10922141943_1740751627_4_0
+Stadium-Outgoing,1176305611#0,1,1,s,,,,:clusterJ10_cluster533591126_cluster10922141943_1740751627_4_1
+Stadium-Outgoing,1176305611#0,2,2,s,,,,:clusterJ10_cluster533591126_cluster10922141943_1740751627_4_2
+1176305611#0,Legehar-Incoming,0,0,s,,,,:clustercluster1656605665_5170751740_cluster271723034_5170751741_4_0
+1176305611#0,Legehar-Incoming,1,1,s,,,,:clustercluster1656605665_5170751740_cluster271723034_5170751741_4_1
+1176305611#0,Legehar-Incoming,2,2,s,,,,:clustercluster1656605665_5170751740_cluster271723034_5170751741_4_2
+Legehar-Incoming,Gotera-Outgoing,0,0,r,,,1,:St.Joseph_10_0

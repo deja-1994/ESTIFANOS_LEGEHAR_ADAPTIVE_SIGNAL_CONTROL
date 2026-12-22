@@ -1,0 +1,10 @@
+Warning: Vehicle 'pre273'; side collision with vehicle 'pre265', lane=':5736089086_0_0', gap=-1.00, time=142.00, stage=laneChange.
+Warning: Vehicle 'pre836'; junction collision with vehicle 'pre813', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=401.00, stage=move.
+Warning: Vehicle 'main4046'; side collision with vehicle 'main3738', lane=':533591046_0_0', gap=-1.00, time=2014.00, stage=laneChange.
+Warning: Vehicle 'main3938'; junction collision with vehicle 'main3738', lane=':533591046_0_0', gap=-1.00, time=2015.00, stage=move.
+Warning: Vehicle 'main3606'; side collision with vehicle 'main4046', lane=':533591046_2_0', gap=-1.00, time=2018.00, stage=laneChange.
+Warning: Vehicle 'main6806'; side collision with vehicle 'main5432', lane=':533591046_2_3', gap=-1.00, time=2969.00, stage=laneChange.
+Warning: Vehicle 'main9759'; side collision with vehicle 'main8041', lane=':533591046_2_0', gap=-1.00, time=4278.00, stage=laneChange.
+Warning: Vehicle 'main9867'; side collision with vehicle 'main8532', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=4411.00, stage=laneChange.
+Warning: Vehicle 'main10580'; junction collision with vehicle 'main10002', lane=':St.Joseph_8_1', gap=-1.00, time=4644.00, stage=move.
+Warning: Vehicle 'main9874'; junction collision with vehicle 'main10284', lane=':Legehar_28_0', gap=-1.00, time=5605.00, stage=move.

@@ -1,0 +1,9 @@
+Warning: Vehicle 'pre273'; side collision with vehicle 'pre265', lane=':5736089086_0_0', gap=-1.00, time=142.00, stage=laneChange.
+Warning: Vehicle 'main2373'; side collision with vehicle 'main2299', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=1086.00, stage=laneChange.
+Warning: Vehicle 'main2338'; side collision with vehicle 'main2373', lane=':cluster14181439513_1642556856_3305993139_2_0', gap=-1.00, time=1139.00, stage=laneChange.
+Warning: Vehicle 'main2908'; side collision with vehicle 'main2731', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=1364.00, stage=laneChange.
+Warning: Vehicle 'main4539'; side collision with vehicle 'main4311', lane=':533591046_2_0', gap=-1.00, time=2052.00, stage=laneChange.
+Warning: Vehicle 'main6982'; side collision with vehicle 'main6460', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=3190.00, stage=laneChange.
+Warning: Vehicle 'main6982'; side collision with vehicle 'main6488', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=3210.00, stage=laneChange.
+Warning: Vehicle 'main8559'; junction collision with vehicle 'main7159', lane=':St.Stephen_18_0', gap=-1.00, time=3779.00, stage=move.
+Warning: Vehicle 'main7375'; side collision with vehicle 'main8591', lane=':St.Stephen_7_0', gap=-1.00, time=3828.00, stage=laneChange.

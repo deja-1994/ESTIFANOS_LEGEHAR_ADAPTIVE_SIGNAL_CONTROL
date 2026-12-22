@@ -1,0 +1,6 @@
+Warning: Vehicle 'pre1949'; side collision with vehicle 'pre1919', lane=':5736089086_0_0', gap=-1.00, time=881.00, stage=laneChange.
+Warning: Vehicle 'main5918'; side collision with vehicle 'main4778', lane=':533591046_2_0', gap=-1.00, time=2617.00, stage=laneChange.
+Warning: Vehicle 'main5331'; side collision with vehicle 'main5369', lane=':533591046_0_0', gap=-1.00, time=2769.00, stage=laneChange.
+Warning: Vehicle 'main4283'; side collision with vehicle 'main6910', lane=':533591046_2_2', gap=-1.00, time=2970.00, stage=laneChange.
+Warning: Vehicle 'main4380'; side collision with vehicle 'main8315', lane=':St.Joseph_11_1', gap=-1.00, time=3643.00, stage=laneChange.
+Warning: Vehicle 'main9084'; side collision with vehicle 'main7278', lane=':St.Stephen_16_0', gap=-1.00, time=3947.00, stage=laneChange.

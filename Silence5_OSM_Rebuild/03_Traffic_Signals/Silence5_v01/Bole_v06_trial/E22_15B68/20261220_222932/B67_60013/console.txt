@@ -1,0 +1,19 @@
+Warning: Vehicle 'pre1012'; side collision with vehicle 'pre909', lane=':5736089086_0_0', gap=-1.00, time=467.00, stage=laneChange.
+Warning: Vehicle 'main2257'; side collision with vehicle 'pre1873', lane=':5736089086_0_0', gap=-1.00, time=1023.00, stage=laneChange.
+Warning: Vehicle 'main2638'; side collision with vehicle 'main2446', lane=':5736089086_0_0', gap=-1.00, time=1183.00, stage=laneChange.
+Warning: Vehicle 'main2494'; side collision with vehicle 'main2462', lane=':533591046_0_0', gap=-1.00, time=1455.00, stage=laneChange.
+Warning: Vehicle 'main2498'; junction collision with vehicle 'main2462', lane=':533591046_0_0', gap=-1.00, time=1456.00, stage=move.
+Warning: Vehicle 'main3536'; side collision with vehicle 'main3212', lane=':5736089086_0_0', gap=-1.00, time=1563.00, stage=laneChange.
+Warning: Vehicle 'main4248'; side collision with vehicle 'main3927', lane=':5736089086_0_0', gap=-1.00, time=1953.00, stage=laneChange.
+Warning: Vehicle 'main4726'; side collision with vehicle 'main4361', lane=':5736089086_0_0', gap=-1.00, time=2309.00, stage=laneChange.
+Warning: Vehicle 'main4958'; side collision with vehicle 'main4760', lane=':5736089086_0_0', gap=-1.00, time=2471.00, stage=laneChange.
+Warning: Vehicle 'main5279'; side collision with vehicle 'main5086', lane=':5736089086_0_0', gap=-1.00, time=2666.00, stage=laneChange.
+Warning: Vehicle 'main5420'; side collision with vehicle 'main5169', lane=':5736089086_0_0', gap=-1.00, time=2847.00, stage=laneChange.
+Warning: Vehicle 'main5262'; side collision with vehicle 'main5420', lane=':5736089086_2_0', gap=-1.00, time=3036.00, stage=laneChange.
+Warning: Vehicle 'main5429'; side collision with vehicle 'main6770', lane=':533591046_2_2', gap=-1.00, time=3137.00, stage=laneChange.
+Warning: Vehicle 'main5429'; junction collision with vehicle 'main6910', lane=':533591046_2_2', gap=-1.00, time=3209.00, stage=move.
+Warning: Vehicle 'main6034'; side collision with vehicle 'main5907', lane=':533591046_0_0', gap=-1.00, time=3325.00, stage=laneChange.
+Warning: Vehicle 'main6299'; side collision with vehicle 'main5917', lane=':5736089086_0_0', gap=-1.00, time=3417.00, stage=laneChange.
+Warning: Vehicle 'main6842'; side collision with vehicle 'main5776', lane=':St.Stephen_0_1', gap=-1.00, time=3717.00, stage=laneChange.
+Warning: Vehicle 'main8490'; side collision with vehicle 'main6972', lane=':cluster14181439513_1642556856_3305993139_0_0', gap=-1.00, time=3746.00, stage=laneChange.
+Interrupt signal received, trying to exit gracefully.

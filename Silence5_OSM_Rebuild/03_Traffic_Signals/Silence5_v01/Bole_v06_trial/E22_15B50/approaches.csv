@@ -1,0 +1,37 @@
+case,site,approach,observed,mean,residual,GEH
+warm,Saint Estifanos,STADIUM West,2071,2061.6,-9.4,0.207
+warm,Saint Estifanos,4 KILO North,1084,1130.4,46.4,1.394
+warm,Saint Estifanos,Megenagna East,1117,1124.2,7.2,0.215
+warm,Saint Estifanos,BOLE South,1301,1270.2,-30.8,0.859
+warm,Saint Joseph,STADIUM From West,1242,1387.8,145.8,4.021
+warm,Saint Joseph,GION From North,877,884.0,7.0,0.236
+warm,Saint Joseph,ESTIFANOS From East,2542,2108.8,-433.2,8.983
+warm,Saint Joseph,GOTERA From South,819,786.2,-32.8,1.158
+warm,Legehar,mexico From West,1260,1128.2,-131.8,3.814
+warm,Legehar,beharaw From North,1299,1080.6,-218.4,6.332
+warm,Legehar,stadium East,1905,1497.0,-408.0,9.893
+warm,Legehar,cherkos From south,749,743.0,-6.0,0.22
+no_bherawi_e12,Saint Estifanos,STADIUM West,2071,2054.4,-16.6,0.366
+no_bherawi_e12,Saint Estifanos,4 KILO North,1084,1130.8,46.8,1.406
+no_bherawi_e12,Saint Estifanos,Megenagna East,1117,1104.4,-12.6,0.378
+no_bherawi_e12,Saint Estifanos,BOLE South,1301,1276.6,-24.4,0.68
+no_bherawi_e12,Saint Joseph,STADIUM From West,1242,1378.6,136.6,3.774
+no_bherawi_e12,Saint Joseph,GION From North,877,884.0,7.0,0.236
+no_bherawi_e12,Saint Joseph,ESTIFANOS From East,2542,2084.0,-458.0,9.523
+no_bherawi_e12,Saint Joseph,GOTERA From South,819,785.0,-34.0,1.201
+no_bherawi_e12,Legehar,mexico From West,1260,1127.4,-132.6,3.838
+no_bherawi_e12,Legehar,beharaw From North,1299,1069.2,-229.8,6.678
+no_bherawi_e12,Legehar,stadium East,1905,1477.0,-428.0,10.408
+no_bherawi_e12,Legehar,cherkos From south,749,743.0,-6.0,0.22
+all_bherawi_e12,Saint Estifanos,STADIUM West,2071,2046.8,-24.2,0.533
+all_bherawi_e12,Saint Estifanos,4 KILO North,1084,1130.4,46.4,1.394
+all_bherawi_e12,Saint Estifanos,Megenagna East,1117,1105.6,-11.4,0.342
+all_bherawi_e12,Saint Estifanos,BOLE South,1301,1276.0,-25.0,0.696
+all_bherawi_e12,Saint Joseph,STADIUM From West,1242,1377.8,135.8,3.752
+all_bherawi_e12,Saint Joseph,GION From North,877,884.0,7.0,0.236
+all_bherawi_e12,Saint Joseph,ESTIFANOS From East,2542,2091.0,-451.0,9.37
+all_bherawi_e12,Saint Joseph,GOTERA From South,819,784.2,-34.8,1.229
+all_bherawi_e12,Legehar,mexico From West,1260,1128.0,-132.0,3.82
+all_bherawi_e12,Legehar,beharaw From North,1299,1059.4,-239.6,6.977
+all_bherawi_e12,Legehar,stadium East,1905,1484.0,-421.0,10.227
+all_bherawi_e12,Legehar,cherkos From south,749,743.0,-6.0,0.22

@@ -1,0 +1,337 @@
+﻿seed,offset,site,approach,movement,in_edge,out_edge,target,actual,error,main_minus_target,main_total,early,main_in,scheduled_late,inserted_late,entered_before_cut_passed_late,other_in
+60017,0,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,37,17,17,37,0,36,0,0,1,1
+60017,0,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1010,-16,0,1026,0,964,0,0,62,46
+60017,0,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,859,15,1,845,0,806,0,1,38,53
+60017,0,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,174,-7,0,181,0,159,0,0,22,15
+60017,0,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,482,58,58,482,0,480,0,1,1,2
+60017,0,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,518,-15,0,533,0,513,0,0,20,5
+60017,0,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,125,-2,0,127,0,125,0,0,2,0
+60017,0,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,109,-7,0,116,0,109,0,0,7,0
+60017,0,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,879,7,127,999,0,830,0,50,119,49
+60017,0,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,124,-5,0,129,0,124,0,0,5,0
+60017,0,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,11,-1,0,12,0,11,0,0,1,0
+60017,0,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,527,-2,0,529,0,516,0,0,13,11
+60017,0,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,719,-41,105,865,0,705,0,123,37,14
+60017,0,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,128,15,15,128,0,120,0,0,8,8
+60017,0,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1298,169,157,1286,0,1224,0,1,61,74
+60017,0,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60017,0,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60017,0,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60017,0,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,595,-2,0,597,0,591,0,0,6,4
+60017,0,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60017,0,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,742,-131,-108,765,0,719,0,1,45,23
+60017,0,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1057,-255,0,1312,0,962,0,173,177,95
+60017,0,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,286,-61,-49,298,0,269,0,0,29,17
+60017,0,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60017,0,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,316,-64,0,380,0,297,0,64,19,19
+60017,0,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,297,56,71,312,0,293,0,10,9,4
+60017,0,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60017,0,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60017,0,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,781,-172,-186,767,0,754,0,1,12,27
+60017,0,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,205,1,0,204,0,196,0,0,8,9
+60017,0,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60017,0,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,224,-2,0,226,0,219,0,0,7,5
+60017,0,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,316,-13,0,329,0,314,0,0,15,2
+60017,0,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,572,-148,-144,576,0,571,0,0,5,1
+60017,0,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,41,-12,-9,44,0,39,0,0,5,2
+60017,0,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,233,-68,0,301,0,219,0,41,41,14
+60017,0,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,895,-227,-48,1074,0,790,0,125,159,105
+60017,0,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,364,-65,0,429,0,322,0,35,72,42
+60017,0,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60017,0,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60017,0,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,529,-3,0,532,0,516,0,1,15,13
+60017,0,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0
+60017,30,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,38,18,17,37,0,37,0,0,0,1
+60017,30,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1012,-14,0,1026,0,966,0,0,60,46
+60017,30,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,837,-7,1,845,0,791,0,1,53,46
+60017,30,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,182,1,0,181,0,170,0,0,11,12
+60017,30,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,483,59,58,482,0,481,0,1,0,2
+60017,30,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,518,-15,0,533,0,516,0,0,17,2
+60017,30,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,130,3,0,127,0,127,0,0,0,3
+60017,30,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,115,-1,0,116,0,115,0,0,1,0
+60017,30,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,994,122,127,999,0,956,0,0,43,38
+60017,30,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,125,-4,0,129,0,125,0,0,4,0
+60017,30,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,12,0,0,12,0,12,0,0,0,0
+60017,30,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,525,-4,0,529,0,521,0,0,8,4
+60017,30,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,627,-133,105,865,0,590,0,249,26,37
+60017,30,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,128,15,15,128,0,120,0,0,8,8
+60017,30,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1294,165,157,1286,0,1220,0,1,65,74
+60017,30,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60017,30,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60017,30,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60017,30,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,595,-2,0,597,0,591,0,0,6,4
+60017,30,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60017,30,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,752,-121,-108,765,0,737,0,1,27,15
+60017,30,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1076,-236,0,1312,0,975,0,236,101,101
+60017,30,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,283,-64,-49,298,0,267,0,13,18,16
+60017,30,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60017,30,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,314,-66,0,380,0,295,0,66,19,19
+60017,30,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,295,54,71,312,0,291,0,10,11,4
+60017,30,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60017,30,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60017,30,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,779,-174,-186,767,0,752,0,1,14,27
+60017,30,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,205,1,0,204,0,196,0,0,8,9
+60017,30,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60017,30,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,219,-7,0,226,0,214,0,3,9,5
+60017,30,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,315,-14,0,329,0,313,0,1,15,2
+60017,30,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,572,-148,-144,576,0,571,0,0,5,1
+60017,30,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,39,-14,-9,44,0,37,0,0,7,2
+60017,30,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,229,-72,0,301,0,214,0,53,34,15
+60017,30,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,899,-223,-48,1074,0,790,0,168,116,109
+60017,30,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,372,-57,0,429,0,330,0,51,48,42
+60017,30,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60017,30,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60017,30,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,529,-3,0,532,0,516,0,1,15,13
+60017,30,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0
+60029,0,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,37,17,17,37,0,36,0,0,1,1
+60029,0,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1018,-8,0,1026,0,970,0,0,56,48
+60029,0,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,859,15,1,845,0,806,0,1,38,53
+60029,0,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,178,-3,0,181,0,166,0,0,15,12
+60029,0,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,483,59,58,482,0,481,0,1,0,2
+60029,0,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,519,-14,0,533,0,514,0,0,19,5
+60029,0,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,125,-2,0,127,0,125,0,0,2,0
+60029,0,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,108,-8,0,116,0,108,0,0,8,0
+60029,0,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,902,30,127,999,0,854,0,19,126,48
+60029,0,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,124,-5,0,129,0,124,0,0,5,0
+60029,0,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,11,-1,0,12,0,11,0,0,1,0
+60029,0,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,526,-3,0,529,0,516,0,0,13,10
+60029,0,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,726,-34,105,865,0,707,0,117,41,19
+60029,0,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,129,16,15,128,0,121,0,0,7,8
+60029,0,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1301,172,157,1286,0,1226,0,1,59,75
+60029,0,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60029,0,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60029,0,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60029,0,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,595,-2,0,597,0,591,0,0,6,4
+60029,0,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60029,0,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,743,-130,-108,765,0,721,0,1,43,22
+60029,0,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1097,-215,0,1312,0,997,0,136,179,100
+60029,0,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,288,-59,-49,298,0,270,0,0,28,18
+60029,0,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60029,0,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,316,-64,0,380,0,297,0,64,19,19
+60029,0,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,297,56,71,312,0,293,0,10,9,4
+60029,0,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60029,0,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60029,0,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,780,-173,-186,767,0,753,0,1,13,27
+60029,0,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,206,2,0,204,0,197,0,0,7,9
+60029,0,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60029,0,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,211,-15,0,226,0,206,0,13,7,5
+60029,0,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,300,-29,0,329,0,298,0,14,17,2
+60029,0,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,572,-148,-144,576,0,571,0,0,5,1
+60029,0,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,39,-14,-9,44,0,37,0,0,7,2
+60029,0,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,224,-77,0,301,0,210,0,38,53,14
+60029,0,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,902,-220,-48,1074,0,796,0,118,160,106
+60029,0,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,375,-54,0,429,0,328,0,28,73,47
+60029,0,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60029,0,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60029,0,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,529,-3,0,532,0,516,0,1,15,13
+60029,0,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0
+60029,30,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,37,17,17,37,0,36,0,0,1,1
+60029,30,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1018,-8,0,1026,0,968,0,0,58,50
+60029,30,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,838,-6,1,845,0,791,0,1,53,47
+60029,30,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,181,0,0,181,0,169,0,0,12,12
+60029,30,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,483,59,58,482,0,481,0,1,0,2
+60029,30,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,515,-18,0,533,0,513,0,0,20,2
+60029,30,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,130,3,0,127,0,127,0,0,0,3
+60029,30,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,114,-2,0,116,0,114,0,0,2,0
+60029,30,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,957,85,127,999,0,920,0,0,79,37
+60029,30,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,125,-4,0,129,0,125,0,0,4,0
+60029,30,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,12,0,0,12,0,12,0,0,0,0
+60029,30,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,525,-4,0,529,0,521,0,0,8,4
+60029,30,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,629,-131,105,865,0,585,0,255,25,44
+60029,30,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,130,17,15,128,0,121,0,0,7,9
+60029,30,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1303,174,157,1286,0,1226,0,1,59,77
+60029,30,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60029,30,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60029,30,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60029,30,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,595,-2,0,597,0,591,0,0,6,4
+60029,30,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60029,30,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,751,-122,-108,765,0,732,0,1,32,19
+60029,30,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1020,-292,0,1312,0,920,0,248,144,100
+60029,30,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,287,-60,-49,298,0,269,0,7,22,18
+60029,30,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60029,30,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,315,-65,0,380,0,295,0,66,19,20
+60029,30,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,296,55,71,312,0,292,0,10,10,4
+60029,30,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60029,30,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60029,30,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,780,-173,-186,767,0,753,0,1,13,27
+60029,30,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,206,2,0,204,0,197,0,0,7,9
+60029,30,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60029,30,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,225,-1,0,226,0,220,0,0,6,5
+60029,30,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,315,-14,0,329,0,313,0,0,16,2
+60029,30,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,572,-148,-144,576,0,571,0,0,5,1
+60029,30,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,39,-14,-9,44,0,37,0,0,7,2
+60029,30,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,224,-77,0,301,0,212,0,51,38,12
+60029,30,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,880,-242,-48,1074,0,774,0,170,130,106
+60029,30,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,366,-63,0,429,0,325,0,52,52,41
+60029,30,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60029,30,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60029,30,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,529,-3,0,532,0,516,0,1,15,13
+60029,30,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0
+60037,0,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,37,17,17,37,0,36,0,0,1,1
+60037,0,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1016,-10,0,1026,0,969,0,0,57,47
+60037,0,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,858,14,1,845,0,806,0,1,38,52
+60037,0,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,177,-4,0,181,0,162,0,0,19,15
+60037,0,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,482,58,58,482,0,481,0,1,0,1
+60037,0,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,519,-14,0,533,0,514,0,0,19,5
+60037,0,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,125,-2,0,127,0,125,0,0,2,0
+60037,0,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,108,-8,0,116,0,108,0,0,8,0
+60037,0,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,878,6,127,999,0,830,0,42,127,48
+60037,0,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,124,-5,0,129,0,124,0,0,5,0
+60037,0,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,11,-1,0,12,0,11,0,0,1,0
+60037,0,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,526,-3,0,529,0,516,0,0,13,10
+60037,0,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,709,-51,105,865,0,698,0,130,37,11
+60037,0,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,129,16,15,128,0,121,0,0,7,8
+60037,0,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1302,173,157,1286,0,1228,0,1,57,74
+60037,0,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60037,0,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60037,0,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60037,0,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,595,-2,0,597,0,591,0,0,6,4
+60037,0,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60037,0,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,745,-128,-108,765,0,723,0,1,41,22
+60037,0,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1053,-259,0,1312,0,954,0,172,186,99
+60037,0,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,285,-62,-49,298,0,268,0,0,30,17
+60037,0,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60037,0,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,311,-69,0,380,0,293,0,68,19,18
+60037,0,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,295,54,71,312,0,291,0,10,11,4
+60037,0,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60037,0,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60037,0,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,780,-173,-186,767,0,753,0,1,13,27
+60037,0,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,205,1,0,204,0,196,0,0,8,9
+60037,0,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60037,0,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,201,-25,0,226,0,196,0,19,11,5
+60037,0,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,298,-31,0,329,0,296,0,20,13,2
+60037,0,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,573,-147,-144,576,0,571,0,0,5,2
+60037,0,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,42,-11,-9,44,0,40,0,0,4,2
+60037,0,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,227,-74,0,301,0,214,0,37,50,13
+60037,0,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,898,-224,-48,1074,0,794,0,120,160,104
+60037,0,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,372,-57,0,429,0,331,0,36,62,41
+60037,0,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60037,0,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60037,0,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,529,-3,0,532,0,516,0,1,15,13
+60037,0,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0
+60037,30,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,37,17,17,37,0,36,0,0,1,1
+60037,30,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1017,-9,0,1026,0,969,0,0,57,48
+60037,30,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,836,-8,1,845,0,791,0,1,53,45
+60037,30,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,182,1,0,181,0,170,0,0,11,12
+60037,30,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,482,58,58,482,0,481,0,1,0,1
+60037,30,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,519,-14,0,533,0,517,0,0,16,2
+60037,30,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,130,3,0,127,0,127,0,0,0,3
+60037,30,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,115,-1,0,116,0,115,0,0,1,0
+60037,30,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,991,119,127,999,0,953,0,0,46,38
+60037,30,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,124,-5,0,129,0,124,0,0,5,0
+60037,30,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,12,0,0,12,0,12,0,0,0,0
+60037,30,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,525,-4,0,529,0,521,0,0,8,4
+60037,30,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,636,-124,105,865,0,595,0,245,25,41
+60037,30,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,129,16,15,128,0,121,0,0,7,8
+60037,30,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1302,173,157,1286,0,1228,0,1,57,74
+60037,30,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60037,30,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60037,30,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60037,30,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,595,-2,0,597,0,591,0,0,6,4
+60037,30,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60037,30,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,751,-122,-108,765,0,737,0,1,27,14
+60037,30,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1067,-245,0,1312,0,969,0,240,103,98
+60037,30,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,288,-59,-49,298,0,272,0,5,21,16
+60037,30,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60037,30,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,314,-66,0,380,0,295,0,66,19,19
+60037,30,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,296,55,71,312,0,292,0,10,10,4
+60037,30,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60037,30,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60037,30,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,780,-173,-186,767,0,753,0,1,13,27
+60037,30,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,205,1,0,204,0,196,0,0,8,9
+60037,30,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60037,30,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,222,-4,0,226,0,217,0,2,7,5
+60037,30,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,312,-17,0,329,0,310,0,2,17,2
+60037,30,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,573,-147,-144,576,0,571,0,0,5,2
+60037,30,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,42,-11,-9,44,0,40,0,0,4,2
+60037,30,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,230,-71,0,301,0,219,0,50,32,11
+60037,30,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,904,-218,-48,1074,0,799,0,163,112,105
+60037,30,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,379,-50,0,429,0,334,0,51,44,45
+60037,30,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60037,30,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60037,30,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,529,-3,0,532,0,516,0,1,15,13
+60037,30,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0
+60041,0,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,37,17,17,37,0,36,0,0,1,1
+60041,0,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1019,-7,0,1026,0,971,0,0,55,48
+60041,0,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,860,16,1,845,0,808,0,1,36,52
+60041,0,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,182,1,0,181,0,167,0,0,14,15
+60041,0,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,481,57,58,482,0,479,0,1,2,2
+60041,0,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,517,-16,0,533,0,512,0,0,21,5
+60041,0,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,125,-2,0,127,0,125,0,0,2,0
+60041,0,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,108,-8,0,116,0,108,0,0,8,0
+60041,0,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,896,24,127,999,0,847,0,32,120,49
+60041,0,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,124,-5,0,129,0,124,0,0,5,0
+60041,0,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,11,-1,0,12,0,11,0,0,1,0
+60041,0,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,526,-3,0,529,0,516,0,0,13,10
+60041,0,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,719,-41,105,865,0,701,0,126,38,18
+60041,0,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,129,16,15,128,0,121,0,0,7,8
+60041,0,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1304,175,157,1286,0,1229,0,1,56,75
+60041,0,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60041,0,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60041,0,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60041,0,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,596,-1,0,597,0,591,0,0,6,5
+60041,0,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60041,0,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,743,-130,-108,765,0,719,0,1,45,24
+60041,0,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1070,-242,0,1312,0,971,0,158,183,99
+60041,0,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,285,-62,-49,298,0,268,0,0,30,17
+60041,0,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60041,0,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,311,-69,0,380,0,293,0,68,19,18
+60041,0,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,295,54,71,312,0,291,0,10,11,4
+60041,0,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60041,0,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60041,0,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,780,-173,-186,767,0,753,0,1,13,27
+60041,0,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,206,2,0,204,0,197,0,0,7,9
+60041,0,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60041,0,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,214,-12,0,226,0,209,0,6,11,5
+60041,0,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,311,-18,0,329,0,309,0,7,13,2
+60041,0,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,573,-147,-144,576,0,571,0,0,5,2
+60041,0,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,41,-12,-9,44,0,39,0,0,5,2
+60041,0,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,238,-63,0,301,0,223,0,31,47,15
+60041,0,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,920,-202,-48,1074,0,810,0,103,161,110
+60041,0,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,366,-63,0,429,0,328,0,35,66,38
+60041,0,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60041,0,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60041,0,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,529,-3,0,532,0,516,0,1,15,13
+60041,0,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0
+60041,30,Saint Estifanos,STADIUM West,U-turn,St.Joseph-Incoming,Stephen-outgoing,20,38,18,17,37,0,37,0,0,0,1
+60041,30,Saint Estifanos,STADIUM West,Right,St.Joseph-Incoming,Bole-Outgoing,1026,1020,-6,0,1026,0,972,0,0,54,48
+60041,30,Saint Estifanos,STADIUM West,Through,St.Joseph-Incoming,Megenagna-Outgoing,844,837,-7,1,845,0,790,0,1,54,47
+60041,30,Saint Estifanos,STADIUM West,Left,St.Joseph-Incoming,4Kilo-outgoing,181,182,1,0,181,0,170,0,0,11,12
+60041,30,Saint Estifanos,4 KILO North,Right,151430192#0,4kilo-R,424,483,59,58,482,0,481,0,1,0,2
+60041,30,Saint Estifanos,4 KILO North,Through,4Kilo-Incoming,Bole-Outgoing,533,518,-15,0,533,0,516,0,0,17,2
+60041,30,Saint Estifanos,4 KILO North,Left,4Kilo-Incoming,Megenagna-Outgoing,127,130,3,0,127,0,127,0,0,0,3
+60041,30,Saint Estifanos,Megenagna East,Right,678126832,Megenagna-R,116,115,-1,0,116,0,115,0,0,1,0
+60041,30,Saint Estifanos,Megenagna East,Through,Megenagna-Incoming,Stephen-outgoing,872,994,122,127,999,0,956,0,0,43,38
+60041,30,Saint Estifanos,Megenagna East,Left,Megenagna-Incoming,Bole-Outgoing,129,124,-5,0,129,0,124,0,0,5,0
+60041,30,Saint Estifanos,BOLE South,Right,Bole-Incoming.57,Megenagna-Outgoing,12,12,0,0,12,0,12,0,0,0,0
+60041,30,Saint Estifanos,BOLE South,Through,Bole-Incoming.57,4Kilo-outgoing,529,525,-4,0,529,0,521,0,0,8,4
+60041,30,Saint Estifanos,BOLE South,Left,Bole-Incoming.57,Stephen-outgoing,760,637,-123,105,865,0,597,0,245,23,40
+60041,30,Saint Joseph,STADIUM From West,Right,Legehar-Incoming,Gotera-Outgoing,113,129,16,15,128,0,121,0,0,7,8
+60041,30,Saint Joseph,STADIUM From West,Through,Legehar-Incoming,St.Joseph-Outgoing,1129,1304,175,157,1286,0,1229,0,1,56,75
+60041,30,Saint Joseph,GION From North,U-turn,Ghion-Incoming,Ghion-Outgoing,1,1,0,0,1,0,1,0,0,0,0
+60041,30,Saint Joseph,GION From North,Right,E0,Ghion-R,125,126,1,0,125,0,125,0,0,0,1
+60041,30,Saint Joseph,GION From North,Through,Ghion-Incoming,Gotera-Outgoing,154,154,0,0,154,0,153,0,0,1,1
+60041,30,Saint Joseph,GION From North,Left,Ghion-Incoming,St.Joseph-Outgoing,597,595,-2,0,597,0,591,0,0,6,4
+60041,30,Saint Joseph,ESTIFANOS From East,U-turn,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,-2,8,0,8,0,0,0,1
+60041,30,Saint Joseph,ESTIFANOS From East,Right,St.Stephen-Incoming,E4,873,755,-118,-108,765,0,737,0,1,27,18
+60041,30,Saint Joseph,ESTIFANOS From East,Through,St.Stephen-incoming,Legehar-Outgoing,1312,1074,-238,0,1312,0,973,0,238,101,101
+60041,30,Saint Joseph,ESTIFANOS From East,Left,St.Stephen-incoming,Gotera-Outgoing,347,281,-66,-49,298,0,266,0,7,25,15
+60041,30,Saint Joseph,GOTERA From South,Right,1231041677,Gotera-R,198,198,0,0,198,0,198,0,0,0,0
+60041,30,Saint Joseph,GOTERA From South,Through,Gotera-Incoming,Ghion-Outgoing,380,315,-65,0,380,0,296,0,65,19,19
+60041,30,Saint Joseph,GOTERA From South,Left,Gotera-Incoming,Legehar-Outgoing,241,296,55,71,312,0,292,0,10,10,4
+60041,30,Legehar,mexico From West,U-turn,Mexico-Incoming,Mexico-Outgoing,34,34,0,0,34,0,33,0,0,1,1
+60041,30,Legehar,mexico From West,Right,Mexico-Incoming,Cherkos-Outgoing,69,69,0,0,69,0,68,0,0,1,1
+60041,30,Legehar,mexico From West,Through,Mexico-Incoming,Stadium-Outgoing,953,781,-172,-186,767,0,754,0,1,12,27
+60041,30,Legehar,mexico From West,Left,Mexico-Incoming,Bherawi-Outgoing,204,206,2,0,204,0,197,0,0,7,9
+60041,30,Legehar,beharaw From North,U-turn,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,0,24,0,24,0,0,0,0
+60041,30,Legehar,beharaw From North,Right,Bherawi-Incoming,Mexico-Outgoing,226,222,-4,0,226,0,217,0,2,7,5
+60041,30,Legehar,beharaw From North,Through,Bherawi-Incoming,Cherkos-Outgoing,329,313,-16,0,329,0,311,0,1,17,2
+60041,30,Legehar,beharaw From North,Left,Bherawi-Incoming,Stadium-Outgoing,720,573,-147,-144,576,0,571,0,0,5,2
+60041,30,Legehar,stadium East,U-turn,Stadium-Incoming,Stadium-Outgoing,53,41,-12,-9,44,0,39,0,0,5,2
+60041,30,Legehar,stadium East,Right,1175387137#1,Stadium-R,301,222,-79,0,301,0,209,0,53,39,13
+60041,30,Legehar,stadium East,Through,Stadium-Incoming,Mexico-Outgoing,1122,904,-218,-48,1074,0,791,0,170,113,113
+60041,30,Legehar,stadium East,Left,Stadium-Incoming,Cherkos-Outgoing,429,371,-58,0,429,0,332,0,51,46,39
+60041,30,Legehar,cherkos From south,U-turn,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,0,19,0,19,0,0,0,0
+60041,30,Legehar,cherkos From south,Right,Cherkos-Incoming,Stadium-Outgoing,32,28,-4,-5,27,0,27,0,0,0,1
+60041,30,Legehar,cherkos From south,Through,Cherkos-Incoming,Bherawi-Outgoing,532,528,-4,0,532,0,516,0,1,15,12
+60041,30,Legehar,cherkos From south,Left,Cherkos-Incoming,Mexico-Outgoing,166,164,-2,0,166,0,164,0,0,2,0

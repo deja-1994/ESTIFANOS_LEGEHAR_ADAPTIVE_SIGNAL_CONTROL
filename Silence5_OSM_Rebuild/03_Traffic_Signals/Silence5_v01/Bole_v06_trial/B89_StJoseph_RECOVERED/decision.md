@@ -1,0 +1,9 @@
+# B89 decision record
+
+Keep the B88 original as the provisional reference. Keep Extend as a separate fixed-time alternative pending verification of observed signal timings, movement demand, queue lengths and travel times. The new timing has a measurable cost downstream. No real-world safety or validation conclusion follows from this experiment.
+
+Across eight paired simulations, scheduled departure to arrival improved by 11.19 seconds on average (approximate paired 95% interval for the reduction 3.48 to 18.90). The trial served all 11,084 assigned trips in each seed. It produced no collision or teleport records. One simulated emergency braking warning occurred at 3387.5 s in seed 84001 on link 7 at Legehar from Cherkos towards Bherawi. See events/Extend_84001.xml.
+
+The 111 s green applies only to links 0 and 1. The change leaves the Gotera turn at 24 s. The supplied Classical network instead has a 73 + 3 + 14 s overlap with permissive turns during its first two phases, a 90 s cycle at Estifanos and an extra edge on 1,731 B88 routes. It was compared structurally only. No vehicles or junctions were removed.
+
+For the 1391 matched westbound main trips per seed, mean stopped seconds across the seven monitored sections rose from 85.49 to 121.94. The first two priority clusters A and B accounted for only 0.19 and 0.69 s combined respectively. Vehicles can queue before entering those junctions. The intervening link rose from 14.61 to 28.66 s, and the approach to A rose from 3.95 to 22.16 s. The split at 533591046 and Stadium-Incoming showed substantial concurrent halting. A causal test must preserve side-road demand, check downstream storage and compare arrival rates with Legehar discharge by signal cycle before changing topology. The two clusters were inferred from the westbound path. Zero route assignments are not evidence of zero field demand.

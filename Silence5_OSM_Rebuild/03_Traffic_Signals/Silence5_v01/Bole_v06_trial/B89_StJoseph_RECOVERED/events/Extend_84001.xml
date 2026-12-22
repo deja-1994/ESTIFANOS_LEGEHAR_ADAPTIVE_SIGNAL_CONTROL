@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<evidence run="Extend_84001">
+  <warnings>Warning: Vehicle 'main7461' performs emergency braking on lane ':Legehar_7_2' with decel=9.0000, wished=4.5000, severity=1.0002, time=3387.500.
+</warnings>
+</evidence>

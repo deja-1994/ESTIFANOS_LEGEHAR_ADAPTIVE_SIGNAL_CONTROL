@@ -1,0 +1,9 @@
+B56 Junctions | compact reproduction kit
+Storage fallback for E22_15B56_Junctions.zip. The complete archive includes runnable cases and compressed evidence. This kit contains code and results tables. Use the full archive if available.
+
+To rebuild with SUMO 1.27.1 and Python 3.12, SciPy 1.17.0 and NumPy, extract this kit to a fresh folder. Copy outer, balanced, model, observations.csv and mapping.csv from E22_15B55.zip. Copy networks/authoritative.net.xml from E22_15B56_RouteCompatibility_Pilot_v01.zip to live/authoritative.net.xml. Then run these commands from the kit folder.
+  python caps.py
+  python build.py
+  python transfer.py
+  python lane_test.py
+Follow the reproduction sequence in README.txt starting with python run.py and ending with python overview.py. Then run python breakdown.py and python incremental.py. The saved manifest and verify.py refer only to the full evidence archive. Use python audit.py after rebuilding instead. The pilot42.csv table is separate and generated from the three original route compatibility pilot runs using seed 42.

@@ -1,0 +1,3 @@
+timing Optimization terminated successfully. (HiGHS Status 7: Optimal) 0.004838223015610248
+joint Optimization terminated successfully. (HiGHS Status 7: Optimal) 0.004923341625442925
+metered Optimization terminated successfully. (HiGHS Status 7: Optimal) 0.00299911163496646

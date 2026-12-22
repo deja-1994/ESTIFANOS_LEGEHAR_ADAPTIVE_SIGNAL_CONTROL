@@ -1,0 +1,4 @@
+case,through,left,stadium_E,through_exposure_s,left_exposure_s,hour,pending_cut,cell_MAE,movement_MAE,depart_delay_s,travel_s,waiting_s,loss_s
+outer,877.8,341.2,1489.6,497.6,99.4,15484.4,192.0,12.8563,41.3524,63.3346,235.5192,132.4708,167.8814
+left_only,822,332,1413.6,0,0,15276.8,301.0,13.3479,44.4381,92.0854,240.444,137.3366,172.802
+through_only,760.6,211.4,1204.4,36.8,111.8,14837.4,443.2,14.8698,53.8524,132.8444,310.1132,203.1952,242.4764

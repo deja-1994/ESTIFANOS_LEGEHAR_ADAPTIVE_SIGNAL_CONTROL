@@ -1,0 +1,4 @@
+case,main,pre,unique_passing,passages,bias,carry,main_late,cell_MAE,movement_MAE,pending_cut,GEH_under5,flagged_runs
+outer,8555,2115,8437.2,15484.4,-781.6,679.8,1461.4,12.856,41.352,192,8,0
+left_only,8555,2115,8333.4,15276.8,-989.2,713,1702.2,13.348,44.438,301,8,0
+through_only,8555,2115,8195.4,14837.4,-1428.6,695.8,2124.4,14.87,53.852,443.2,7,0

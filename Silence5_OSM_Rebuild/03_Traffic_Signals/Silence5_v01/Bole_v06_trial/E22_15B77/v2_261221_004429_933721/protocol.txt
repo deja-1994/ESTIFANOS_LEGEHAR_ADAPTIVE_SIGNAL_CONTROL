@@ -1,0 +1,1 @@
+B75 time step sensitivity. B76 B75 controls at 1 second vs 0.5 seconds. Same seed, network, vehicle file and detectors. Report changes in collisions, local changes, counts and time measures. No field validation.

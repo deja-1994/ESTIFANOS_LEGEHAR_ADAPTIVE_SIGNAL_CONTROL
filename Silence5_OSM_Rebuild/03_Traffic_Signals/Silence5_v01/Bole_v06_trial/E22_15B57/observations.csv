@@ -1,0 +1,193 @@
+site,approach,movement,date,interval,cell,count,excel_v1,excel_v2,date_source
+Saint Estifanos,STADIUM West,U-turn,2026-02-03,08:00-08:15,B11,5,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,U-turn,2026-02-03,08:15-08:30,B12,6,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,U-turn,2026-02-03,08:30-08:45,B13,4,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,U-turn,2026-02-03,08:45-09:00,B14,5,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Right,2026-02-03,08:00-08:15,C11,200,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Right,2026-02-03,08:15-08:30,C12,255,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Right,2026-02-03,08:30-08:45,C13,271,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Right,2026-02-03,08:45-09:00,C14,300,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Through,2026-02-03,08:00-08:15,D11,169,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Through,2026-02-03,08:15-08:30,D12,210,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Through,2026-02-03,08:30-08:45,D13,218,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Through,2026-02-03,08:45-09:00,D14,247,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Left,2026-02-03,08:00-08:15,E11,31,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Left,2026-02-03,08:15-08:30,E12,45,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Left,2026-02-03,08:30-08:45,E13,53,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,STADIUM West,Left,2026-02-03,08:45-09:00,E14,52,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,U-turn,2026-02-03,08:00-08:15,F11,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,U-turn,2026-02-03,08:15-08:30,F12,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,U-turn,2026-02-03,08:30-08:45,F13,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,U-turn,2026-02-03,08:45-09:00,F14,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Right,2026-02-03,08:00-08:15,G11,108,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Right,2026-02-03,08:15-08:30,G12,99,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Right,2026-02-03,08:30-08:45,G13,96,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Right,2026-02-03,08:45-09:00,G14,121,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Through,2026-02-03,08:00-08:15,H11,127,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Through,2026-02-03,08:15-08:30,H12,126,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Through,2026-02-03,08:30-08:45,H13,125,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Through,2026-02-03,08:45-09:00,H14,155,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Left,2026-02-03,08:00-08:15,I11,41,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Left,2026-02-03,08:15-08:30,I12,28,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Left,2026-02-03,08:30-08:45,I13,24,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,4 KILO North,Left,2026-02-03,08:45-09:00,I14,34,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,U-turn,2026-02-03,08:00-08:15,J11,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,U-turn,2026-02-03,08:15-08:30,J12,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,U-turn,2026-02-03,08:30-08:45,J13,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,U-turn,2026-02-03,08:45-09:00,J14,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Right,2026-02-03,08:00-08:15,K11,29,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Right,2026-02-03,08:15-08:30,K12,28,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Right,2026-02-03,08:30-08:45,K13,30,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Right,2026-02-03,08:45-09:00,K14,29,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Through,2026-02-03,08:00-08:15,L11,225,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Through,2026-02-03,08:15-08:30,L12,205,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Through,2026-02-03,08:30-08:45,L13,228,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Through,2026-02-03,08:45-09:00,L14,214,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Left,2026-02-03,08:00-08:15,M11,22,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Left,2026-02-03,08:15-08:30,M12,37,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Left,2026-02-03,08:30-08:45,M13,36,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,Megenagna East,Left,2026-02-03,08:45-09:00,M14,34,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,U-turn,2026-02-03,08:00-08:15,N11,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,U-turn,2026-02-03,08:15-08:30,N12,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,U-turn,2026-02-03,08:30-08:45,N13,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,U-turn,2026-02-03,08:45-09:00,N14,0,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Right,2026-02-03,08:00-08:15,O11,2,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Right,2026-02-03,08:15-08:30,O12,3,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Right,2026-02-03,08:30-08:45,O13,2,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Right,2026-02-03,08:45-09:00,O14,5,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Through,2026-02-03,08:00-08:15,P11,123,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Through,2026-02-03,08:15-08:30,P12,164,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Through,2026-02-03,08:30-08:45,P13,112,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Through,2026-02-03,08:45-09:00,P14,130,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Left,2026-02-03,08:00-08:15,Q11,187,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Left,2026-02-03,08:15-08:30,Q12,220,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Left,2026-02-03,08:30-08:45,Q13,176,2026-04-02,2026-03-02,Researcher confirmation
+Saint Estifanos,BOLE South,Left,2026-02-03,08:45-09:00,Q14,177,2026-04-02,2026-03-02,Researcher confirmation
+Saint Joseph,STADIUM From West,U-turn,2026-02-04,08:00-08:15,B11,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,U-turn,2026-02-04,08:15-08:30,B12,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,U-turn,2026-02-04,08:30-08:45,B13,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,U-turn,2026-02-04,08:45-09:00,B14,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Right,2026-02-04,08:00-08:15,C11,28,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Right,2026-02-04,08:15-08:30,C12,32,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Right,2026-02-04,08:30-08:45,C13,25,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Right,2026-02-04,08:45-09:00,C14,28,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Through,2026-02-04,08:00-08:15,D11,243,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Through,2026-02-04,08:15-08:30,D12,290,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Through,2026-02-04,08:30-08:45,D13,310,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Through,2026-02-04,08:45-09:00,D14,286,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Left,2026-02-04,08:00-08:15,E11,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Left,2026-02-04,08:15-08:30,E12,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Left,2026-02-04,08:30-08:45,E13,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,STADIUM From West,Left,2026-02-04,08:45-09:00,E14,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,U-turn,2026-02-04,08:00-08:15,F11,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,U-turn,2026-02-04,08:15-08:30,F12,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,U-turn,2026-02-04,08:30-08:45,F13,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,U-turn,2026-02-04,08:45-09:00,F14,1,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Right,2026-02-04,08:00-08:15,G11,30,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Right,2026-02-04,08:15-08:30,G12,36,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Right,2026-02-04,08:30-08:45,G13,30,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Right,2026-02-04,08:45-09:00,G14,29,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Through,2026-02-04,08:00-08:15,H11,45,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Through,2026-02-04,08:15-08:30,H12,39,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Through,2026-02-04,08:30-08:45,H13,35,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Through,2026-02-04,08:45-09:00,H14,35,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Left,2026-02-04,08:00-08:15,I11,134,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Left,2026-02-04,08:15-08:30,I12,177,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Left,2026-02-04,08:30-08:45,I13,144,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GION From North,Left,2026-02-04,08:45-09:00,I14,142,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,U-turn,2026-02-04,08:00-08:15,J11,2,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,U-turn,2026-02-04,08:15-08:30,J12,3,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,U-turn,2026-02-04,08:30-08:45,J13,3,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,U-turn,2026-02-04,08:45-09:00,J14,2,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Right,2026-02-04,08:00-08:15,K11,211,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Right,2026-02-04,08:15-08:30,K12,254,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Right,2026-02-04,08:30-08:45,K13,215,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Right,2026-02-04,08:45-09:00,K14,193,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Through,2026-02-04,08:00-08:15,L11,336,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Through,2026-02-04,08:15-08:30,L12,352,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Through,2026-02-04,08:30-08:45,L13,325,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Through,2026-02-04,08:45-09:00,L14,299,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Left,2026-02-04,08:00-08:15,M11,70,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Left,2026-02-04,08:15-08:30,M12,117,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Left,2026-02-04,08:30-08:45,M13,87,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,ESTIFANOS From East,Left,2026-02-04,08:45-09:00,M14,73,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,U-turn,2026-02-04,08:00-08:15,N11,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,U-turn,2026-02-04,08:15-08:30,N12,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,U-turn,2026-02-04,08:30-08:45,N13,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,U-turn,2026-02-04,08:45-09:00,N14,0,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Right,2026-02-04,08:00-08:15,O11,57,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Right,2026-02-04,08:15-08:30,O12,56,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Right,2026-02-04,08:30-08:45,O13,40,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Right,2026-02-04,08:45-09:00,O14,45,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Through,2026-02-04,08:00-08:15,P11,109,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Through,2026-02-04,08:15-08:30,P12,110,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Through,2026-02-04,08:30-08:45,P13,77,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Through,2026-02-04,08:45-09:00,P14,84,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Left,2026-02-04,08:00-08:15,Q11,71,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Left,2026-02-04,08:15-08:30,Q12,65,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Left,2026-02-04,08:30-08:45,Q13,49,2026-04-02,2026-04-02,Researcher confirmation
+Saint Joseph,GOTERA From South,Left,2026-02-04,08:45-09:00,Q14,56,2026-04-02,2026-04-02,Researcher confirmation
+Legehar,mexico From West,U-turn,2026-02-05,08:00-08:15,B11,7,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,U-turn,2026-02-05,08:15-08:30,B12,9,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,U-turn,2026-02-05,08:30-08:45,B13,8,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,U-turn,2026-02-05,08:45-09:00,B14,10,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Right,2026-02-05,08:00-08:15,C11,19,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Right,2026-02-05,08:15-08:30,C12,20,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Right,2026-02-05,08:30-08:45,C13,15,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Right,2026-02-05,08:45-09:00,C14,15,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Through,2026-02-05,08:00-08:15,D11,260,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Through,2026-02-05,08:15-08:30,D12,214,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Through,2026-02-05,08:30-08:45,D13,229,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Through,2026-02-05,08:45-09:00,D14,250,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Left,2026-02-05,08:00-08:15,E11,51,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Left,2026-02-05,08:15-08:30,E12,52,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Left,2026-02-05,08:30-08:45,E13,53,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,mexico From West,Left,2026-02-05,08:45-09:00,E14,48,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,U-turn,2026-02-05,08:00-08:15,F11,4,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,U-turn,2026-02-05,08:15-08:30,F12,7,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,U-turn,2026-02-05,08:30-08:45,F13,8,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,U-turn,2026-02-05,08:45-09:00,F14,5,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Right,2026-02-05,08:00-08:15,G11,26,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Right,2026-02-05,08:15-08:30,G12,54,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Right,2026-02-05,08:30-08:45,G13,68,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Right,2026-02-05,08:45-09:00,G14,78,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Through,2026-02-05,08:00-08:15,H11,68,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Through,2026-02-05,08:15-08:30,H12,100,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Through,2026-02-05,08:30-08:45,H13,71,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Through,2026-02-05,08:45-09:00,H14,90,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Left,2026-02-05,08:00-08:15,I11,167,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Left,2026-02-05,08:15-08:30,I12,209,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Left,2026-02-05,08:30-08:45,I13,160,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,beharaw From North,Left,2026-02-05,08:45-09:00,I14,184,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,U-turn,2026-02-05,08:00-08:15,J11,10,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,U-turn,2026-02-05,08:15-08:30,J12,8,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,U-turn,2026-02-05,08:30-08:45,J13,20,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,U-turn,2026-02-05,08:45-09:00,J14,15,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Right,2026-02-05,08:00-08:15,K11,98,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Right,2026-02-05,08:15-08:30,K12,48,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Right,2026-02-05,08:30-08:45,K13,80,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Right,2026-02-05,08:45-09:00,K14,75,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Through,2026-02-05,08:00-08:15,L11,288,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Through,2026-02-05,08:15-08:30,L12,252,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Through,2026-02-05,08:30-08:45,L13,280,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Through,2026-02-05,08:45-09:00,L14,302,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Left,2026-02-05,08:00-08:15,M11,131,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Left,2026-02-05,08:15-08:30,M12,76,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Left,2026-02-05,08:30-08:45,M13,142,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,stadium East,Left,2026-02-05,08:45-09:00,M14,80,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,U-turn,2026-02-05,08:00-08:15,N11,4,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,U-turn,2026-02-05,08:15-08:30,N12,5,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,U-turn,2026-02-05,08:30-08:45,N13,3,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,U-turn,2026-02-05,08:45-09:00,N14,7,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Right,2026-02-05,08:00-08:15,O11,8,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Right,2026-02-05,08:15-08:30,O12,5,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Right,2026-02-05,08:30-08:45,O13,10,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Right,2026-02-05,08:45-09:00,O14,9,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Through,2026-02-05,08:00-08:15,P11,124,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Through,2026-02-05,08:15-08:30,P12,115,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Through,2026-02-05,08:30-08:45,P13,128,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Through,2026-02-05,08:45-09:00,P14,165,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Left,2026-02-05,08:00-08:15,Q11,39,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Left,2026-02-05,08:15-08:30,Q12,41,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Left,2026-02-05,08:30-08:45,Q13,30,2026-04-02,2026-05-02,Researcher confirmation
+Legehar,cherkos From south,Left,2026-02-05,08:45-09:00,Q14,56,2026-04-02,2026-05-02,Researcher confirmation

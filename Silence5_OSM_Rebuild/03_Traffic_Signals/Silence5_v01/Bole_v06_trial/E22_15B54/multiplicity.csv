@@ -1,0 +1,13 @@
+case,passages_per_trip,main_trips,scheduled_passages
+outer,1,3586,3586
+outer,2,2288,4576
+outer,3,2620,7860
+outer,4,61,244
+left_only,1,3586,3586
+left_only,2,2288,4576
+left_only,3,2620,7860
+left_only,4,61,244
+through_only,1,3586,3586
+through_only,2,2288,4576
+through_only,3,2620,7860
+through_only,4,61,244

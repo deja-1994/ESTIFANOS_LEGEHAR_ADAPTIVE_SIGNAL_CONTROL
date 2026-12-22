@@ -1,0 +1,40 @@
+section,role,from_edge,to_edge,site,approach,movement,field,scheduled
+Joseph_E,feed,151430192#0,4kilo-R,Saint Estifanos,4 KILO North,Right,424,424
+Joseph_E,feed,Bole-Incoming.57,Stephen-outgoing,Saint Estifanos,BOLE South,Left,760,760
+Joseph_E,feed,Megenagna-Incoming,Stephen-outgoing,Saint Estifanos,Megenagna East,Through,872,872
+Joseph_E,feed,St.Joseph-Incoming,Stephen-outgoing,Saint Estifanos,STADIUM West,U-turn,20,20
+Joseph_E,count,St.Stephen-Incoming,E4,Saint Joseph,ESTIFANOS From East,Right,873,476
+Joseph_E,count,St.Stephen-incoming,Gotera-Outgoing,Saint Joseph,ESTIFANOS From East,Left,347,339
+Joseph_E,count,St.Stephen-incoming,Legehar-Outgoing,Saint Joseph,ESTIFANOS From East,Through,1312,1251
+Joseph_E,count,St.Stephen-incoming,St.Joseph-Outgoing,Saint Joseph,ESTIFANOS From East,U-turn,10,10
+Estifanos_W,feed,1231041677,Gotera-R,Saint Joseph,GOTERA From South,Right,198,198
+Estifanos_W,feed,Ghion-Incoming,St.Joseph-Outgoing,Saint Joseph,GION From North,Left,597,597
+Estifanos_W,feed,Legehar-Incoming,St.Joseph-Outgoing,Saint Joseph,STADIUM From West,Through,1129,1399
+Estifanos_W,feed,St.Stephen-incoming,St.Joseph-Outgoing,Saint Joseph,ESTIFANOS From East,U-turn,10,10
+Estifanos_W,count,St.Joseph-Incoming,4Kilo-outgoing,Saint Estifanos,STADIUM West,Left,181,181
+Estifanos_W,count,St.Joseph-Incoming,Bole-Outgoing,Saint Estifanos,STADIUM West,Right,1026,1046
+Estifanos_W,count,St.Joseph-Incoming,Megenagna-Outgoing,Saint Estifanos,STADIUM West,Through,844,957
+Estifanos_W,count,St.Joseph-Incoming,Stephen-outgoing,Saint Estifanos,STADIUM West,U-turn,20,20
+Legehar_E,feed,E0,Ghion-R,Saint Joseph,GION From North,Right,125,125
+Legehar_E,feed,Gotera-Incoming,Legehar-Outgoing,Saint Joseph,GOTERA From South,Left,241,241
+Legehar_E,feed,St.Stephen-incoming,Legehar-Outgoing,Saint Joseph,ESTIFANOS From East,Through,1312,1251
+Legehar_E,count,1175387137#1,Stadium-R,Legehar,stadium East,Right,301,301
+Legehar_E,count,Stadium-Incoming,Cherkos-Outgoing,Legehar,stadium East,Left,429,369
+Legehar_E,count,Stadium-Incoming,Mexico-Outgoing,Legehar,stadium East,Through,1122,444
+Legehar_E,count,Stadium-Incoming,Stadium-Outgoing,Legehar,stadium East,U-turn,53,53
+Legehar_E,side_in,-E12,1175387137#1,,,,,0
+Legehar_E,side_in,163598660#0,1176305612#2,,,,,0
+Legehar_E,side_in,51001223,717920971#2,,,,,0
+Legehar_E,side_out,1176305612#2,E12,,,,,215
+Legehar_E,side_out,717920971#1,-51001223,,,,,0
+Legehar_E,side_out,717920971#2,-163598660#1,,,,,235
+Joseph_W,feed,Bherawi-Incoming,Stadium-Outgoing,Legehar,beharaw From North,Left,720,720
+Joseph_W,feed,Cherkos-Incoming,Stadium-Outgoing,Legehar,cherkos From south,Right,32,32
+Joseph_W,feed,Mexico-Incoming,Stadium-Outgoing,Legehar,mexico From West,Through,953,953
+Joseph_W,feed,Stadium-Incoming,Stadium-Outgoing,Legehar,stadium East,U-turn,53,53
+Joseph_W,count,Legehar-Incoming,Gotera-Outgoing,Saint Joseph,STADIUM From West,Right,113,306
+Joseph_W,count,Legehar-Incoming,St.Joseph-Outgoing,Saint Joseph,STADIUM From West,Through,1129,1399
+Joseph_W,side_in,-E12,1176305611#0,,,,,0
+Joseph_W,side_in,163598660#0,Legehar-Incoming,,,,,0
+Joseph_W,side_out,1176305611#0,-163598660#1,,,,,0
+Joseph_W,side_out,Stadium-Outgoing,E12,,,,,0

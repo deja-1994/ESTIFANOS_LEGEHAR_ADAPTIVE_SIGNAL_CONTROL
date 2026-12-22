@@ -1,0 +1,37 @@
+B48 | Fixed-time reconstruction | 30 simulations on SUMO 1.27.1
+Decision: NOT ACCEPTED as a field baseline. Use coupled for diagnostic inspection.
+Compare against partial to assess dependence on an unobserved origin-turn pairing.
+
+Main-hour journey estimates range from 8,588 to 9,131 across three assumptions.
+These are scenario outputs, not bounds or a confidence interval. All were constrained
+to schedule 16,266 passages over complete main routes. None achieved the target in
+the observation window. The best in-sample fit (coupled) uses 8,602 external starts,
+22 assumed -E12 starts and 34 E12 exits. It adds 2,115 synthetic pre-period trips
+separately. Of 8,624 main trips, 3,670 have one mapped visit, 2,324 have two,
+2,572 have three and 58 have four. Revisits count when a trip returns to a site.
+
+The five coupled seeds yielded 15,096 to 15,343 passages. Mean was 15,181.4
+(93.33% of the composite target), with 8,376 distinct passing IDs including
+pre-period vehicles. No end backlog, discards, collisions, teleports or emergency
+braking/stops were reported across 30 runs. Completion includes the drainage hour.
+The mean passage identity is 16,266 + 747 carry - 804.6 pending-related late
+- 1,027 running-related late = 15,181.4. At the cutoff, 329.8 vehicles on average
+were still awaiting insertion. Vehicle counts and passage counts have different units.
+
+Largest coupled approach deficits (mean observations minus simulation)
+Approach                Observed   Scheduled   Simulated   Gap     GEH
+Joseph from Estifanos      2542       2371       2084.6   457.4   9.510
+Legehar from Stadium       1905       1724       1480.8   424.2  10.310
+Legehar from Bherawi       1299       1188       1083.8   215.2   6.235
+Joseph from the west has a surplus of 167.2. The aggregate gap masks cancellation.
+Nine of twelve approaches have GEH below five. The 192-cell MAE is 12.576.
+Changing only route pairing in the partial case changes mean passages by 486.4.
+The best case was chosen after inspection. No claim of true OD or control benefit.
+
+Next tests
+Check E4 and Stadium-R count-line definitions against field sheets or video.
+Obtain simultaneous counts on both ends of the two eastern approaches, E12 side
+flows, matched turns and pre-hour queue measurements if possible. Check E1 (120.4
+pending vehicles), Gotera (78.4) and Bherawi (74.2) for entry and lane restrictions.
+Do not add the residual as new trips. Test other routing seeds and independent days
+before accepting a fixed-time field baseline. Keep the controllers inactive.

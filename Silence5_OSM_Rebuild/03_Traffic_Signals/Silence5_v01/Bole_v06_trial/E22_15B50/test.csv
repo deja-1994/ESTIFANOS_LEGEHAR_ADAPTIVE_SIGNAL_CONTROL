@@ -1,0 +1,4 @@
+case,bherawi_to_E12_scheduled,bherawi_left_hour,second_left_hour,passages,cell_MAE,pending_at_cut,delta_passages,delta_cell_MAE,delta_pending
+warm,14,527,12,15202.0,12.2125,280.6,0.0,0.0,0.0
+no_bherawi_e12,0,520.4,0,15114.4,12.4729,314.4,-87.6,0.2604,33.8
+all_bherawi_e12,34,511.2,28.8,15110.2,12.5052,321.6,-91.8,0.2927,41.0

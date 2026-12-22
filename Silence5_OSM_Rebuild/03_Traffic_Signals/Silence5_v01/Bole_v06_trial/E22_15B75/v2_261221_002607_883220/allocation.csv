@@ -1,0 +1,43 @@
+﻿site,approach,turn,target,original,candidate
+Saint Estifanos,STADIUM West,U-turn,20,37,36
+Saint Estifanos,STADIUM West,Right,1026,1026,1040
+Saint Estifanos,STADIUM West,Through,844,845,856
+Saint Estifanos,STADIUM West,Left,181,181,184
+Saint Estifanos,4 KILO North,Right,424,482,475
+Saint Estifanos,4 KILO North,Through,533,533,537
+Saint Estifanos,4 KILO North,Left,127,127,128
+Saint Estifanos,Megenagna East,Right,116,116,117
+Saint Estifanos,Megenagna East,Through,872,999,977
+Saint Estifanos,Megenagna East,Left,129,129,130
+Saint Estifanos,BOLE South,Right,12,12,12
+Saint Estifanos,BOLE South,Through,529,529,533
+Saint Estifanos,BOLE South,Left,760,865,851
+Saint Joseph,STADIUM From West,Right,113,128,133
+Saint Joseph,STADIUM From West,Through,1129,1286,1318
+Saint Joseph,GION From North,U-turn,1,1,1
+Saint Joseph,GION From North,Right,125,125,130
+Saint Joseph,GION From North,Through,154,154,155
+Saint Joseph,GION From North,Left,597,597,593
+Saint Joseph,ESTIFANOS From East,U-turn,10,8,8
+Saint Joseph,ESTIFANOS From East,Right,873,765,774
+Saint Joseph,ESTIFANOS From East,Through,1312,1312,1249
+Saint Joseph,ESTIFANOS From East,Left,347,298,308
+Saint Joseph,GOTERA From South,Right,198,198,197
+Saint Joseph,GOTERA From South,Through,380,380,383
+Saint Joseph,GOTERA From South,Left,241,312,282
+Legehar,mexico From West,U-turn,34,34,34
+Legehar,mexico From West,Right,69,69,70
+Legehar,mexico From West,Through,953,767,788
+Legehar,mexico From West,Left,204,204,206
+Legehar,beharaw From North,U-turn,24,24,24
+Legehar,beharaw From North,Right,226,226,228
+Legehar,beharaw From North,Through,329,329,331
+Legehar,beharaw From North,Left,720,576,595
+Legehar,stadium East,U-turn,53,44,42
+Legehar,stadium East,Right,301,301,281
+Legehar,stadium East,Through,1122,1074,1049
+Legehar,stadium East,Left,429,429,401
+Legehar,cherkos From south,U-turn,19,19,19
+Legehar,cherkos From south,Right,32,27,26
+Legehar,cherkos From south,Through,532,532,536
+Legehar,cherkos From south,Left,166,166,167

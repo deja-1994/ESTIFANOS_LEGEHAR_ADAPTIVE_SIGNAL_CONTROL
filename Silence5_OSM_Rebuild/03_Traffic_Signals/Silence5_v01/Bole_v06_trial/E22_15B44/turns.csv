@@ -1,0 +1,193 @@
+case,site,approach,movement,observed,scheduled,gap
+current,Saint Estifanos,STADIUM West,U-turn,20,20,0
+current,Saint Estifanos,STADIUM West,Right,1026,1046,-20
+current,Saint Estifanos,STADIUM West,Through,844,957,-113
+current,Saint Estifanos,STADIUM West,Left,181,181,0
+current,Saint Estifanos,4 KILO North,U-turn,0,0,0
+current,Saint Estifanos,4 KILO North,Right,424,424,0
+current,Saint Estifanos,4 KILO North,Through,533,533,0
+current,Saint Estifanos,4 KILO North,Left,127,127,0
+current,Saint Estifanos,Megenagna East,U-turn,0,0,0
+current,Saint Estifanos,Megenagna East,Right,116,116,0
+current,Saint Estifanos,Megenagna East,Through,872,872,0
+current,Saint Estifanos,Megenagna East,Left,129,129,0
+current,Saint Estifanos,BOLE South,U-turn,0,0,0
+current,Saint Estifanos,BOLE South,Right,12,12,0
+current,Saint Estifanos,BOLE South,Through,529,529,0
+current,Saint Estifanos,BOLE South,Left,760,760,0
+current,Saint Joseph,STADIUM From West,U-turn,0,0,0
+current,Saint Joseph,STADIUM From West,Right,113,306,-193
+current,Saint Joseph,STADIUM From West,Through,1129,1399,-270
+current,Saint Joseph,STADIUM From West,Left,0,0,0
+current,Saint Joseph,GION From North,U-turn,1,1,0
+current,Saint Joseph,GION From North,Right,125,125,0
+current,Saint Joseph,GION From North,Through,154,154,0
+current,Saint Joseph,GION From North,Left,597,597,0
+current,Saint Joseph,ESTIFANOS From East,U-turn,10,10,0
+current,Saint Joseph,ESTIFANOS From East,Right,873,476,397
+current,Saint Joseph,ESTIFANOS From East,Through,1312,1251,61
+current,Saint Joseph,ESTIFANOS From East,Left,347,339,8
+current,Saint Joseph,GOTERA From South,U-turn,0,0,0
+current,Saint Joseph,GOTERA From South,Right,198,198,0
+current,Saint Joseph,GOTERA From South,Through,380,380,0
+current,Saint Joseph,GOTERA From South,Left,241,241,0
+current,Legehar,mexico From West,U-turn,34,34,0
+current,Legehar,mexico From West,Right,69,69,0
+current,Legehar,mexico From West,Through,953,953,0
+current,Legehar,mexico From West,Left,204,204,0
+current,Legehar,beharaw From North,U-turn,24,24,0
+current,Legehar,beharaw From North,Right,226,226,0
+current,Legehar,beharaw From North,Through,329,329,0
+current,Legehar,beharaw From North,Left,720,720,0
+current,Legehar,stadium East,U-turn,53,53,0
+current,Legehar,stadium East,Right,301,301,0
+current,Legehar,stadium East,Through,1122,444,678
+current,Legehar,stadium East,Left,429,369,60
+current,Legehar,cherkos From south,U-turn,19,19,0
+current,Legehar,cherkos From south,Right,32,32,0
+current,Legehar,cherkos From south,Through,532,532,0
+current,Legehar,cherkos From south,Left,166,166,0
+proportional,Saint Estifanos,STADIUM West,U-turn,20,20,0
+proportional,Saint Estifanos,STADIUM West,Right,1026,1167,-141
+proportional,Saint Estifanos,STADIUM West,Through,844,961,-117
+proportional,Saint Estifanos,STADIUM West,Left,181,204,-23
+proportional,Saint Estifanos,4 KILO North,U-turn,0,0,0
+proportional,Saint Estifanos,4 KILO North,Right,424,424,0
+proportional,Saint Estifanos,4 KILO North,Through,533,533,0
+proportional,Saint Estifanos,4 KILO North,Left,127,127,0
+proportional,Saint Estifanos,Megenagna East,U-turn,0,0,0
+proportional,Saint Estifanos,Megenagna East,Right,116,116,0
+proportional,Saint Estifanos,Megenagna East,Through,872,872,0
+proportional,Saint Estifanos,Megenagna East,Left,129,129,0
+proportional,Saint Estifanos,BOLE South,U-turn,0,0,0
+proportional,Saint Estifanos,BOLE South,Right,12,12,0
+proportional,Saint Estifanos,BOLE South,Through,529,529,0
+proportional,Saint Estifanos,BOLE South,Left,760,760,0
+proportional,Saint Joseph,STADIUM From West,U-turn,0,0,0
+proportional,Saint Joseph,STADIUM From West,Right,113,158,-45
+proportional,Saint Joseph,STADIUM From West,Through,1129,1547,-418
+proportional,Saint Joseph,STADIUM From West,Left,0,0,0
+proportional,Saint Joseph,GION From North,U-turn,1,1,0
+proportional,Saint Joseph,GION From North,Right,125,125,0
+proportional,Saint Joseph,GION From North,Through,154,154,0
+proportional,Saint Joseph,GION From North,Left,597,597,0
+proportional,Saint Joseph,ESTIFANOS From East,U-turn,10,10,0
+proportional,Saint Joseph,ESTIFANOS From East,Right,873,712,161
+proportional,Saint Joseph,ESTIFANOS From East,Through,1312,1075,237
+proportional,Saint Joseph,ESTIFANOS From East,Left,347,279,68
+proportional,Saint Joseph,GOTERA From South,U-turn,0,0,0
+proportional,Saint Joseph,GOTERA From South,Right,198,198,0
+proportional,Saint Joseph,GOTERA From South,Through,380,380,0
+proportional,Saint Joseph,GOTERA From South,Left,241,241,0
+proportional,Legehar,mexico From West,U-turn,34,34,0
+proportional,Legehar,mexico From West,Right,69,69,0
+proportional,Legehar,mexico From West,Through,953,953,0
+proportional,Legehar,mexico From West,Left,204,204,0
+proportional,Legehar,beharaw From North,U-turn,24,24,0
+proportional,Legehar,beharaw From North,Right,226,226,0
+proportional,Legehar,beharaw From North,Through,329,329,0
+proportional,Legehar,beharaw From North,Left,720,720,0
+proportional,Legehar,stadium East,U-turn,53,53,0
+proportional,Legehar,stadium East,Right,301,151,150
+proportional,Legehar,stadium East,Through,1122,574,548
+proportional,Legehar,stadium East,Left,429,213,216
+proportional,Legehar,cherkos From south,U-turn,19,19,0
+proportional,Legehar,cherkos From south,Right,32,32,0
+proportional,Legehar,cherkos From south,Through,532,532,0
+proportional,Legehar,cherkos From south,Left,166,166,0
+balanced,Saint Estifanos,STADIUM West,U-turn,20,20,0
+balanced,Saint Estifanos,STADIUM West,Right,1026,958,68
+balanced,Saint Estifanos,STADIUM West,Through,844,788,56
+balanced,Saint Estifanos,STADIUM West,Left,181,168,13
+balanced,Saint Estifanos,4 KILO North,U-turn,0,0,0
+balanced,Saint Estifanos,4 KILO North,Right,424,424,0
+balanced,Saint Estifanos,4 KILO North,Through,533,533,0
+balanced,Saint Estifanos,4 KILO North,Left,127,127,0
+balanced,Saint Estifanos,Megenagna East,U-turn,0,0,0
+balanced,Saint Estifanos,Megenagna East,Right,116,116,0
+balanced,Saint Estifanos,Megenagna East,Through,872,872,0
+balanced,Saint Estifanos,Megenagna East,Left,129,129,0
+balanced,Saint Estifanos,BOLE South,U-turn,0,0,0
+balanced,Saint Estifanos,BOLE South,Right,12,12,0
+balanced,Saint Estifanos,BOLE South,Through,529,529,0
+balanced,Saint Estifanos,BOLE South,Left,760,760,0
+balanced,Saint Joseph,STADIUM From West,U-turn,0,0,0
+balanced,Saint Joseph,STADIUM From West,Right,113,113,0
+balanced,Saint Joseph,STADIUM From West,Through,1129,1129,0
+balanced,Saint Joseph,STADIUM From West,Left,0,0,0
+balanced,Saint Joseph,GION From North,U-turn,1,1,0
+balanced,Saint Joseph,GION From North,Right,125,125,0
+balanced,Saint Joseph,GION From North,Through,154,154,0
+balanced,Saint Joseph,GION From North,Left,597,597,0
+balanced,Saint Joseph,ESTIFANOS From East,U-turn,10,10,0
+balanced,Saint Joseph,ESTIFANOS From East,Right,873,712,161
+balanced,Saint Joseph,ESTIFANOS From East,Through,1312,1075,237
+balanced,Saint Joseph,ESTIFANOS From East,Left,347,279,68
+balanced,Saint Joseph,GOTERA From South,U-turn,0,0,0
+balanced,Saint Joseph,GOTERA From South,Right,198,198,0
+balanced,Saint Joseph,GOTERA From South,Through,380,380,0
+balanced,Saint Joseph,GOTERA From South,Left,241,241,0
+balanced,Legehar,mexico From West,U-turn,34,34,0
+balanced,Legehar,mexico From West,Right,69,69,0
+balanced,Legehar,mexico From West,Through,953,953,0
+balanced,Legehar,mexico From West,Left,204,204,0
+balanced,Legehar,beharaw From North,U-turn,24,24,0
+balanced,Legehar,beharaw From North,Right,226,226,0
+balanced,Legehar,beharaw From North,Through,329,329,0
+balanced,Legehar,beharaw From North,Left,720,720,0
+balanced,Legehar,stadium East,U-turn,53,53,0
+balanced,Legehar,stadium East,Right,301,223,78
+balanced,Legehar,stadium East,Through,1122,849,273
+balanced,Legehar,stadium East,Left,429,316,113
+balanced,Legehar,cherkos From south,U-turn,19,19,0
+balanced,Legehar,cherkos From south,Right,32,32,0
+balanced,Legehar,cherkos From south,Through,532,532,0
+balanced,Legehar,cherkos From south,Left,166,166,0
+priority,Saint Estifanos,STADIUM West,U-turn,20,20,0
+priority,Saint Estifanos,STADIUM West,Right,1026,1026,0
+priority,Saint Estifanos,STADIUM West,Through,844,844,0
+priority,Saint Estifanos,STADIUM West,Left,181,181,0
+priority,Saint Estifanos,4 KILO North,U-turn,0,0,0
+priority,Saint Estifanos,4 KILO North,Right,424,424,0
+priority,Saint Estifanos,4 KILO North,Through,533,533,0
+priority,Saint Estifanos,4 KILO North,Left,127,127,0
+priority,Saint Estifanos,Megenagna East,U-turn,0,0,0
+priority,Saint Estifanos,Megenagna East,Right,116,116,0
+priority,Saint Estifanos,Megenagna East,Through,872,872,0
+priority,Saint Estifanos,Megenagna East,Left,129,129,0
+priority,Saint Estifanos,BOLE South,U-turn,0,0,0
+priority,Saint Estifanos,BOLE South,Right,12,12,0
+priority,Saint Estifanos,BOLE South,Through,529,529,0
+priority,Saint Estifanos,BOLE South,Left,760,760,0
+priority,Saint Joseph,STADIUM From West,U-turn,0,0,0
+priority,Saint Joseph,STADIUM From West,Right,113,113,0
+priority,Saint Joseph,STADIUM From West,Through,1129,1266,-137
+priority,Saint Joseph,STADIUM From West,Left,0,0,0
+priority,Saint Joseph,GION From North,U-turn,1,1,0
+priority,Saint Joseph,GION From North,Right,125,125,0
+priority,Saint Joseph,GION From North,Through,154,154,0
+priority,Saint Joseph,GION From North,Left,597,597,0
+priority,Saint Joseph,ESTIFANOS From East,U-turn,10,10,0
+priority,Saint Joseph,ESTIFANOS From East,Right,873,542,331
+priority,Saint Joseph,ESTIFANOS From East,Through,1312,1312,0
+priority,Saint Joseph,ESTIFANOS From East,Left,347,212,135
+priority,Saint Joseph,GOTERA From South,U-turn,0,0,0
+priority,Saint Joseph,GOTERA From South,Right,198,198,0
+priority,Saint Joseph,GOTERA From South,Through,380,380,0
+priority,Saint Joseph,GOTERA From South,Left,241,241,0
+priority,Legehar,mexico From West,U-turn,34,34,0
+priority,Legehar,mexico From West,Right,69,69,0
+priority,Legehar,mexico From West,Through,953,953,0
+priority,Legehar,mexico From West,Left,204,204,0
+priority,Legehar,beharaw From North,U-turn,24,24,0
+priority,Legehar,beharaw From North,Right,226,226,0
+priority,Legehar,beharaw From North,Through,329,329,0
+priority,Legehar,beharaw From North,Left,720,720,0
+priority,Legehar,stadium East,U-turn,53,53,0
+priority,Legehar,stadium East,Right,301,259,42
+priority,Legehar,stadium East,Through,1122,994,128
+priority,Legehar,stadium East,Left,429,372,57
+priority,Legehar,cherkos From south,U-turn,19,19,0
+priority,Legehar,cherkos From south,Right,32,32,0
+priority,Legehar,cherkos From south,Through,532,532,0
+priority,Legehar,cherkos From south,Left,166,166,0

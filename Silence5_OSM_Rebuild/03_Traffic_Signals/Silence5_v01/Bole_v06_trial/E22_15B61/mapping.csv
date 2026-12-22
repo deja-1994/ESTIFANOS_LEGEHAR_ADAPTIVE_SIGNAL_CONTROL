@@ -1,0 +1,49 @@
+site,approach,movement,method,incoming,outgoing,observed
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,20
+Saint Estifanos,STADIUM West,Right,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,1026
+Saint Estifanos,STADIUM West,Through,controlled,St.Joseph-Incoming,Megenagna-Outgoing,844
+Saint Estifanos,STADIUM West,Left,controlled,St.Joseph-Incoming,4Kilo-outgoing,181
+Saint Estifanos,4 KILO North,U-turn,"no match, zero target",,,0
+Saint Estifanos,4 KILO North,Right,branch proxy,151430192#0,4kilo-R,424
+Saint Estifanos,4 KILO North,Through,controlled,4Kilo-Incoming,Bole-Outgoing,533
+Saint Estifanos,4 KILO North,Left,controlled,4Kilo-Incoming,Megenagna-Outgoing,127
+Saint Estifanos,Megenagna East,U-turn,"no match, zero target",,,0
+Saint Estifanos,Megenagna East,Right,branch proxy,678126832,Megenagna-R,116
+Saint Estifanos,Megenagna East,Through,controlled,Megenagna-Incoming,Stephen-outgoing,872
+Saint Estifanos,Megenagna East,Left,controlled,Megenagna-Incoming,Bole-Outgoing,129
+Saint Estifanos,BOLE South,U-turn,"no match, zero target",,,0
+Saint Estifanos,BOLE South,Right,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,12
+Saint Estifanos,BOLE South,Through,controlled,Bole-Incoming.57,4Kilo-outgoing,529
+Saint Estifanos,BOLE South,Left,controlled,Bole-Incoming.57,Stephen-outgoing,760
+Saint Joseph,STADIUM From West,U-turn,"no match, zero target",,,0
+Saint Joseph,STADIUM From West,Right,uncontrolled,Legehar-Incoming,Gotera-Outgoing,113
+Saint Joseph,STADIUM From West,Through,controlled,Legehar-Incoming,St.Joseph-Outgoing,1129
+Saint Joseph,STADIUM From West,Left,"no match, zero target",,,0
+Saint Joseph,GION From North,U-turn,uncontrolled,Ghion-Incoming,Ghion-Outgoing,1
+Saint Joseph,GION From North,Right,branch proxy,E0,Ghion-R,125
+Saint Joseph,GION From North,Through,controlled,Ghion-Incoming,Gotera-Outgoing,154
+Saint Joseph,GION From North,Left,controlled,Ghion-Incoming,St.Joseph-Outgoing,597
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,10
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,St.Stephen-Incoming,E4,873
+Saint Joseph,ESTIFANOS From East,Through,controlled,St.Stephen-incoming,Legehar-Outgoing,1312
+Saint Joseph,ESTIFANOS From East,Left,controlled,St.Stephen-incoming,Gotera-Outgoing,347
+Saint Joseph,GOTERA From South,U-turn,"no match, zero target",,,0
+Saint Joseph,GOTERA From South,Right,branch proxy,1231041677,Gotera-R,198
+Saint Joseph,GOTERA From South,Through,controlled,Gotera-Incoming,Ghion-Outgoing,380
+Saint Joseph,GOTERA From South,Left,controlled,Gotera-Incoming,Legehar-Outgoing,241
+Legehar,mexico From West,U-turn,uncontrolled,Mexico-Incoming,Mexico-Outgoing,34
+Legehar,mexico From West,Right,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,69
+Legehar,mexico From West,Through,controlled,Mexico-Incoming,Stadium-Outgoing,953
+Legehar,mexico From West,Left,controlled,Mexico-Incoming,Bherawi-Outgoing,204
+Legehar,beharaw From North,U-turn,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,24
+Legehar,beharaw From North,Right,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,226
+Legehar,beharaw From North,Through,controlled,Bherawi-Incoming,Cherkos-Outgoing,329
+Legehar,beharaw From North,Left,controlled,Bherawi-Incoming,Stadium-Outgoing,720
+Legehar,stadium East,U-turn,uncontrolled,Stadium-Incoming,Stadium-Outgoing,53
+Legehar,stadium East,Right,branch proxy,1175387137#1,Stadium-R,301
+Legehar,stadium East,Through,controlled,Stadium-Incoming,Mexico-Outgoing,1122
+Legehar,stadium East,Left,controlled,Stadium-Incoming,Cherkos-Outgoing,429
+Legehar,cherkos From south,U-turn,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,19
+Legehar,cherkos From south,Right,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,32
+Legehar,cherkos From south,Through,controlled,Cherkos-Incoming,Bherawi-Outgoing,532
+Legehar,cherkos From south,Left,controlled,Cherkos-Incoming,Mexico-Outgoing,166

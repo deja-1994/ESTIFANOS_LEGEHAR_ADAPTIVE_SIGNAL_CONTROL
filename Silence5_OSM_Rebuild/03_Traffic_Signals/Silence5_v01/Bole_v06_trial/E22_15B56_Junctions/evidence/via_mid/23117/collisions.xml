@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-18T20:58:06.201653+09:00 by Eclipse SUMO sumo 1.27.1
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="Critical.net.xml"/>
+        <route-files value="Silence5.rou.xml"/>
+        <additional-files value="Bole.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="outputs/summary.xml"/>
+        <tripinfo-output value="outputs/tripinfo.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <vehroute-output value="outputs/vehroute.xml"/>
+        <vehroute-output.exit-times value="true"/>
+        <vehroute-output.write-unfinished value="true"/>
+        <vehroute-output.internal value="true"/>
+        <lanechange-output value="outputs/lanechanges.xml"/>
+        <collision-output value="outputs/collisions.xml"/>
+        <statistic-output value="outputs/statistics.xml"/>
+    </output>
+
+    <time>
+        <end value="8140"/>
+    </time>
+
+    <processing>
+        <collision.action value="warn"/>
+        <collision.check-junctions value="true"/>
+        <time-to-teleport value="-1"/>
+    </processing>
+
+    <report>
+        <error-log value="outputs/warnings.log"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="23117"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<collisions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/collision_file.xsd">
+    <collision time="4566.00" type="junction" lane=":St.Stephen_12_1" pos="43.97" collider="main7165" victim="main7898" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="3.74" victimSpeed="0.00" colliderFront="1472.93,719.65" colliderBack="1467.94,719.57" victimFront="1469.39,719.13" victimBack="1473.07,715.60"/>
+    <collision time="4567.00" type="junction" lane=":St.Stephen_7_1" pos="47.74" collider="main10998" victim="main10437" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="2.41" victimSpeed="0.00" colliderFront="1455.19,726.88" colliderBack="1459.19,723.88" victimFront="1455.93,726.70" victimBack="1451.32,724.76"/>
+    <collision time="4597.00" type="junction" lane=":St.Stephen_12_1" pos="40.39" collider="main10637" victim="main7898" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="2.53" victimSpeed="0.00" colliderFront="1469.35,719.57" colliderBack="1464.37,719.60" victimFront="1469.39,719.13" victimBack="1473.07,715.60"/>
+    <collision time="4835.00" type="side" lane=":St.Stephen_7_2" pos="42.58" collider="main11058" victim="main7044" colliderType="DEFAULT_VEHTYPE" victimType="DEFAULT_VEHTYPE" colliderSpeed="0.00" victimSpeed="0.00" colliderFront="1458.19,720.81" colliderBack="1462.09,717.85" victimFront="1458.38,719.65" victimBack="1453.39,719.69"/>
+</collisions>

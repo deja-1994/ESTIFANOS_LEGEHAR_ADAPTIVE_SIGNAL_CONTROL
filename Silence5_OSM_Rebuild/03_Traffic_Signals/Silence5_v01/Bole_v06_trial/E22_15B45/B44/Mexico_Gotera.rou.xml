@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes><vehicle id="0_161" depart="71.74" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_177" depart="76.86" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_218" depart="94.94" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_418" depart="177.46" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_424" depart="181.38" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_500" depart="214.46" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_550" depart="234.04" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_579" depart="248.01" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_580" depart="248.33" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_586" depart="252.30" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_611" depart="263.39" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_651" depart="279.21" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_700" depart="299.18" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_777" depart="326.93" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_899" depart="376.55" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_973" depart="405.32" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1245" depart="529.19" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1272" depart="540.23" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1337" depart="568.24" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1375" depart="583.47" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1393" depart="595.21" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1484" depart="627.45" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1651" depart="705.96" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1661" depart="716.02" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1718" depart="738.76" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1792" depart="772.49" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1836" depart="791.64" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1864" depart="806.00" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1865" depart="806.12" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_1918" depart="830.19" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_2066" depart="890.55" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="0_2075" depart="894.90" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_117" depart="943.20" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_122" depart="944.66" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_190" depart="969.84" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_380" depart="1051.55" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_381" depart="1051.67" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_383" depart="1053.77" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_418" depart="1069.64" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_543" depart="1127.20" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_583" depart="1137.31" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_772" depart="1210.75" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_824" depart="1231.11" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_860" depart="1245.70" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_1076" depart="1329.04" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_1184" depart="1373.26" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_1223" depart="1391.27" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_1234" depart="1396.49" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_1244" depart="1400.45" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_1546" depart="1524.96" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_1873" depart="1653.96" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="900_2157" depart="1770.66" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_279" depart="1936.54" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_377" depart="1985.80" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_392" depart="1998.90" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_447" depart="2019.29" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_451" depart="2020.59" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_587" depart="2088.33" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_916" depart="2235.98" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_992" depart="2269.69" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_1013" depart="2274.77" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_1293" depart="2389.07" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_1410" depart="2445.60" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_1422" depart="2448.61" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_1518" depart="2486.86" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_1585" depart="2515.46" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="1800_1739" depart="2595.47" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_127" depart="2759.25" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_185" depart="2777.20" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_261" depart="2809.81" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_325" depart="2839.19" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_469" depart="2896.16" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_483" depart="2901.32" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_520" depart="2913.04" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_561" depart="2931.48" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_663" depart="2969.33" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_670" depart="2972.66" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_821" depart="3032.88" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_850" depart="3044.80" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_891" depart="3059.56" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_906" depart="3069.10" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1136" depart="3155.21" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1154" depart="3164.35" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1183" depart="3178.66" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1321" depart="3232.58" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1380" depart="3259.50" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1606" depart="3350.38" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1793" depart="3428.25" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1822" depart="3438.84" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1828" depart="3441.01" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1872" depart="3462.58" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_1945" depart="3497.51" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_2043" depart="3535.90" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  <vehicle id="2700_2107" depart="3559.03" color="1,0.35,0">
+    <route edges="Mexico-Incoming Stadium-Outgoing 1176305611#0 Legehar-Incoming Gotera-Outgoing" />
+  </vehicle>
+  </routes>

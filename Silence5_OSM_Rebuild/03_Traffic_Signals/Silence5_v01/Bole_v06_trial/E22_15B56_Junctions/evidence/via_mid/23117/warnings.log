@@ -1,0 +1,4 @@
+Warning: Vehicle 'main7165'; junction collision with vehicle 'main7898', lane=':St.Stephen_12_1', gap=-1.00, time=4566.00, stage=move.
+Warning: Vehicle 'main10998'; junction collision with vehicle 'main10437', lane=':St.Stephen_7_1', gap=-1.00, time=4567.00, stage=move.
+Warning: Vehicle 'main10637'; junction collision with vehicle 'main7898', lane=':St.Stephen_12_1', gap=-1.00, time=4597.00, stage=move.
+Warning: Vehicle 'main11058'; side collision with vehicle 'main7044', lane=':St.Stephen_7_2', gap=-1.00, time=4835.00, stage=laneChange.

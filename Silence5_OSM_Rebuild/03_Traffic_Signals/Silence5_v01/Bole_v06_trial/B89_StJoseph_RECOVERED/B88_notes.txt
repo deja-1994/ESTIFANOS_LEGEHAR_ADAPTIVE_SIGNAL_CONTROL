@@ -1,0 +1,30 @@
+B88 | Estifanos and St Joseph paired fixed-time experiment
+Use the results in tables first. Only model/ contains the unchanged B87 inputs. B84_notes.txt gives the origin and limitations of this simulation baseline.
+ 
+Plan definitions (s within a 188 s cycle)
+Base   Original B87 with all offsets zero.
+E      Estifanos stage order 1,4,2,3 in original one-based numbering.
+J20    Original sequence, St Joseph offset 20 s.
+J94    Original sequence, St Joseph offset 94 s.
+EJ20   E with St Joseph offset 20 s.
+Estifanos E moves the Bole-to-St Joseph group from [145,185) to [69,109). St Joseph Gotera green is [87,111) in Base and E, [107,131) with offset 20 and [181,188) plus [0,17) with offset 94. Legehar is unchanged. These are exploratory timing alternatives. No search for a global optimum. All green states retain their original durations and matching 3 s yellows. No clearance was added. The simulated transitions have not been approved for field use.
+ 
+Reproduction
+Extract to a short directory. Requirements are SUMO 1.27.1 on PATH, Python 3.12 with pandas 2.2.3 and NumPy. Use normal Python with assertions enabled. Allow 7 GB of free disk space and use a new output path. Run in order from the extracted folder in PowerShell. Eight workers were used on Linux. The example below uses two. Avoid reusing partial folders because run.py skips existing seed directories. Only run check.py after successful completion as it waits for the statistics files.
+python run.py C:\B88_runs 2
+python check.py C:\B88_runs
+python summary.py C:\B88_runs
+The generated directories contain per-run inputs, signal states, floating car data, simulator XML and logs, individual derived data and summary tables. The bundle keeps the derived tables and selected vehicle records. Raw simulator outputs are reproducible with these commands.
+ 
+Interpretation
+Each plan uses identical inputs except the specified signals. The observation hour is [940,4540) s, with full runs from 0 to 8140 s at 0.5 s steps. All times in seconds. The primary comparison fixes the same 8969 scheduled main trips, including trips delayed beyond the counting hour. The model includes synthetic demand and a local lane-change restriction. New random draws do not provide independent field validation.
+ 
+means.csv averages replications. replications.csv includes 3 site counts, network means and route results. BG = Bole to Gotera, BL = Bole towards Legehar, ML = Megenagna towards Legehar. These movements use the corresponding outgoing edge at St Joseph. The route can continue beyond it. Route fields ending in final cover stopped time on the 51.60 m final approach. Corridor stopped time includes the three external sections and two internal connectors between the intersections. Both sum samples at speeds below 0.1 m/s including zero-stop journeys. Segment travel time is the difference between exit timestamps on the incoming approaches of the two junctions. It includes driving. Stop fraction measures any stop on the final approach.
+ 
+route_means.csv and route_runs.csv separate main (fixed scheduled trips) from hour (Estifanos releases within the measurement hour, membership varies as in B87). Seed means have equal weight. The decomposition adds insertion delay, time from actual departure to Estifanos release, segment travel time and time after crossing to route completion. The last term begins at exit from the St Joseph approach. Network scheduled_to_arrival sums departure delay and duration. Waiting time and time loss overlap.
+ 
+paired.csv, route_deltas.csv and movement_deltas.csv give trial minus Base by seed. Lower and upper are approximate two-sided 95% paired t limits with 7 degrees of freedom, descriptive and unadjusted for multiple comparisons. lower_seeds counts strictly negative changes. first4 and last4 compare seeds 76001 to 76004 and 84001 to 84004. Movement groups describe full journeys containing a mapped edge pair and overlap across movements. Never sum their journey counts.
+ 
+intervals.csv compares movement passages in four 900 s periods against archived targets and the earlier simulation. hourly.csv aggregates each movement before calculating GEH. The original B86 intervals.csv, runs.csv and B87.csv are reference inputs. Estimated counts, synthetic inputs and field targets have different meanings. Under5 is a screening count out of 42.
+ 
+Upstream measures time with at least one halted vehicle front in the first 12 m of Stephen-outgoing. Simultaneous also requires halted vehicles on each of the next two sections at that instant. These measures cannot prove that a continuous queue blocked Estifanos. Time-based teleporting was disabled. Modelled collisions and warnings are checked separately. The code verifies static state traces against the offset programme at every half-second.

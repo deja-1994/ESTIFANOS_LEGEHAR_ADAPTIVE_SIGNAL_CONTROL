@@ -1,0 +1,5 @@
+Warning: Vehicle 'main6345'; junction collision with vehicle 'main4743', lane=':clustercluster1656605665_5170751740_cluster271723034_5170751741_1_1', gap=-1.00, time=2824.00, stage=move.
+Warning: Vehicle 'main6508'; junction collision with vehicle 'main4743', lane=':clustercluster1656605665_5170751740_cluster271723034_5170751741_1_1', gap=-1.00, time=2867.00, stage=move.
+Warning: Vehicle 'main6706'; junction collision with vehicle 'main4743', lane=':clustercluster1656605665_5170751740_cluster271723034_5170751741_1_1', gap=-1.00, time=2872.00, stage=move.
+Warning: Vehicle 'main6627'; junction collision with vehicle 'main4743', lane=':clustercluster1656605665_5170751740_cluster271723034_5170751741_1_1', gap=-1.00, time=2874.00, stage=move.
+Warning: Vehicle 'main4830'; junction collision with vehicle 'main4743', lane=':clustercluster1656605665_5170751740_cluster271723034_5170751741_1_1', gap=-1.00, time=2876.00, stage=move.

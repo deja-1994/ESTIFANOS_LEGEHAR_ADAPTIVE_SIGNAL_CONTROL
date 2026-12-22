@@ -1,0 +1,4 @@
+case,internal_lanes,tls_links,simultaneous_G_foes,internal_nodes
+outer,23,16,0,2
+left_only,22,15,0,2
+through_only,22,15,0,2

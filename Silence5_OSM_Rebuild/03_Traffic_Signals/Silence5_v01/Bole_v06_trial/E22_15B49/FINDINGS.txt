@@ -1,0 +1,38 @@
+B49 | Fixed-time diagnostics | SUMO 1.27.1
+Field baseline NOT ACCEPTED. Preserve B48 coupled as the computational reference.
+Keep warm as the leading sensitivity case for movement fit. No controller changes.
+
+The archived reference and five new variants each have five matched seeds. All
+30 records passed completion checks with no reported collisions, emergency braking,
+emergency stops or teleports. Every vehicle finished by 8,140 s, including drainage.
+This does not imply all trips entered or passed the count lines by 09:00.
+
+The warm case changes only the initial route mix. It lowers quarter-hour movement
+MAE from 12.576 to 12.212 and hourly movement MAE from 39.319 to 37.752.
+Both errors fell on all five seeds. The aggregate change is less consistent.
+Hourly passage differences were -11, +134, +235, -206 and -49. On the last two
+seeds the mean fell from 15,286 to 15,158.5. Mean across all five is 15,202,
+1,064 below the 16,266 composite. The GEH count stays at 9 of 12 in every case.
+No warm-up profile is independently measured. Only one randomized warm mix was tested.
+
+Moving side flows produced the highest aggregate, 15,221.4, but slightly increased
+both mean errors. No evidence supports moving the branch. Specified Bherawi lanes
+did not resolve the approach gap. Time-dependent slot swaps increased cell MAE to
+14.005. Their approximate travel lags do not predict the actual response reliably.
+The combined case also worsened movement fit. Do not advance either timing variant.
+
+Warm case passage accounting at 09:00 (means across seeds)
+Movement                    Target  Planned  Carry  Pending  Upstream  Local*   Hour
+Joseph east through           1312     1292  100.4    139.6     169.6    10.4 1072.8
+Legehar Stadium through       1122     1012  101.8     88.2     133.0     6.4  886.2
+Legehar Bherawi left           720      604    1.0     60.0       0.0    18.0  527.0
+*Approach or connector, not an observed queue. Late status at one instant cannot
+identify the whole cause or exclude earlier downstream blockage. A trip may appear
+in more than one row. At Joseph 104.6 of 139.6 pending through passages originate
+on E1. Of 169.6 upstream, 121.0 originate on 678126832 (Megenagna).
+Bherawi left already has a scheduled shortfall of 116 before dynamics.
+
+Next experiment: trace E1 and Megenagna release, insertion and downstream arrivals
+by cycle at Estifanos and Joseph. Inspect Bherawi turning allocation against counts.
+Use independent queue and pre-hour measurements if available. Do not convert passage
+deficits into additional vehicles. Keep control and geometry fixed for diagnosis.

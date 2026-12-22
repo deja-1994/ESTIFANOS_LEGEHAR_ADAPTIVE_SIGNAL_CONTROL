@@ -1,0 +1,13 @@
+case,passages_per_trip,main_trips,scheduled_passages
+warm,1,3670,3670
+warm,2,2324,4648
+warm,3,2572,7716
+warm,4,58,232
+no_bherawi_e12,1,3670,3670
+no_bherawi_e12,2,2324,4648
+no_bherawi_e12,3,2572,7716
+no_bherawi_e12,4,58,232
+all_bherawi_e12,1,3674,3674
+all_bherawi_e12,2,2319,4638
+all_bherawi_e12,3,2570,7710
+all_bherawi_e12,4,61,244

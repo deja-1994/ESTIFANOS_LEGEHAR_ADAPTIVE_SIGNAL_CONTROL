@@ -1,0 +1,9 @@
+<neteditConfiguration>
+ <input>
+  <additional-files value="Bole.add.xml"/>
+  <route-files value="Silence5.rou.xml"/>
+  <sumo-net-file value="Critical.net.xml"/>
+ </input>
+ <processing><offset.disable-normalization value="true"/></processing>
+ <junctions><no-turnarounds value="true"/></junctions>
+</neteditConfiguration>

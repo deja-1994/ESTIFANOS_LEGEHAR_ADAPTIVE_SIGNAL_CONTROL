@@ -1,0 +1,49 @@
+site,approach,movement,recorded,planned,difference
+Saint Estifanos,STADIUM West,U-turn,20,20,0
+Saint Estifanos,STADIUM West,Right,1026,1065,39
+Saint Estifanos,STADIUM West,Through,844,876,32
+Saint Estifanos,STADIUM West,Left,181,188,7
+Saint Estifanos,4 KILO North,U-turn,0,0,0
+Saint Estifanos,4 KILO North,Right,424,481,57
+Saint Estifanos,4 KILO North,Through,533,533,0
+Saint Estifanos,4 KILO North,Left,127,127,0
+Saint Estifanos,Megenagna East,U-turn,0,0,0
+Saint Estifanos,Megenagna East,Right,116,116,0
+Saint Estifanos,Megenagna East,Through,872,990,118
+Saint Estifanos,Megenagna East,Left,129,129,0
+Saint Estifanos,BOLE South,U-turn,0,0,0
+Saint Estifanos,BOLE South,Right,12,12,0
+Saint Estifanos,BOLE South,Through,529,530,1
+Saint Estifanos,BOLE South,Left,760,863,103
+Saint Joseph,STADIUM From West,U-turn,0,0,0
+Saint Joseph,STADIUM From West,Right,113,141,28
+Saint Joseph,STADIUM From West,Through,1129,1372,243
+Saint Joseph,STADIUM From West,Left,0,0,0
+Saint Joseph,GION From North,U-turn,1,1,0
+Saint Joseph,GION From North,Right,125,139,14
+Saint Joseph,GION From North,Through,154,154,0
+Saint Joseph,GION From North,Left,597,576,-21
+Saint Joseph,ESTIFANOS From East,U-turn,10,10,0
+Saint Joseph,ESTIFANOS From East,Right,873,756,-117
+Saint Joseph,ESTIFANOS From East,Through,1312,1287,-25
+Saint Joseph,ESTIFANOS From East,Left,347,301,-46
+Saint Joseph,GOTERA From South,U-turn,0,0,0
+Saint Joseph,GOTERA From South,Right,198,191,-7
+Saint Joseph,GOTERA From South,Through,380,380,0
+Saint Joseph,GOTERA From South,Left,241,269,28
+Legehar,mexico From West,U-turn,34,34,0
+Legehar,mexico From West,Right,69,69,0
+Legehar,mexico From West,Through,953,716,-237
+Legehar,mexico From West,Left,204,204,0
+Legehar,beharaw From North,U-turn,24,24,0
+Legehar,beharaw From North,Right,226,226,0
+Legehar,beharaw From North,Through,329,329,0
+Legehar,beharaw From North,Left,720,720,0
+Legehar,stadium East,U-turn,53,53,0
+Legehar,stadium East,Right,301,267,-34
+Legehar,stadium East,Through,1122,995,-127
+Legehar,stadium East,Left,429,380,-49
+Legehar,cherkos From south,U-turn,19,19,0
+Legehar,cherkos From south,Right,32,24,-8
+Legehar,cherkos From south,Through,532,533,1
+Legehar,cherkos From south,Left,166,166,0

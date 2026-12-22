@@ -1,0 +1,15 @@
+step,id,lane,position_m,speed_m_s,length_m,minGap_m,signal14,collision_vehicles
+1786.0,main2801,St.Joseph-Incoming_4,226.469,3.7069,5.0,2.5,G,0
+1786.0,main3575,St.Joseph-Incoming_3,227.6531,3.0155,5.0,2.5,G,0
+1787.0,main2801,St.Joseph-Incoming_4,231.1103,4.6413,5.0,2.5,G,0
+1787.0,main3575,St.Joseph-Incoming_3,228.279,0.6259,5.0,2.5,G,0
+1788.0,main2801,St.Joseph-Incoming_4,236.2557,5.1454,5.0,2.5,G,0
+1788.0,main3575,St.Joseph-Incoming_4,228.279,0.0,5.0,2.5,G,0
+1789.0,main2801,St.Joseph-Incoming_4,236.829,0.5733,5.0,2.5,y,2
+1789.0,main3575,St.Joseph-Incoming_4,229.355,1.076,5.0,2.5,y,2
+1790.0,main2801,St.Joseph-Incoming_4,236.829,0.0,5.0,2.5,y,0
+1790.0,main3575,St.Joseph-Incoming_4,229.355,0.0,5.0,2.5,y,0
+1791.0,main2801,St.Joseph-Incoming_4,236.829,0.0,5.0,2.5,y,0
+1791.0,main3575,St.Joseph-Incoming_4,229.355,0.0,5.0,2.5,y,0
+1792.0,main2801,St.Joseph-Incoming_4,236.829,0.0,5.0,2.5,r,0
+1792.0,main3575,St.Joseph-Incoming_4,229.355,0.0,5.0,2.5,r,0

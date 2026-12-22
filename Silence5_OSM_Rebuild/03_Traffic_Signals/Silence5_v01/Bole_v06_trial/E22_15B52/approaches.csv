@@ -1,0 +1,13 @@
+case,site,approach,observed,mean,residual,GEH
+anchor,Saint Estifanos,STADIUM West,2071,2044.0,-27.0,0.595
+anchor,Saint Estifanos,4 KILO North,1084,1120.0,36.0,1.084
+anchor,Saint Estifanos,Megenagna East,1117,1116.4,-0.6,0.018
+anchor,Saint Estifanos,BOLE South,1301,1278.0,-23.0,0.64
+anchor,Saint Joseph,STADIUM From West,1242,1393.8,151.8,4.181
+anchor,Saint Joseph,GION From North,877,869.2,-7.8,0.264
+anchor,Saint Joseph,ESTIFANOS From East,2542,2100.8,-441.2,9.157
+anchor,Saint Joseph,GOTERA From South,819,778.4,-40.6,1.437
+anchor,Legehar,mexico From West,1260,1039.8,-220.2,6.494
+anchor,Legehar,beharaw From North,1299,1115.8,-183.2,5.272
+anchor,Legehar,stadium East,1905,1487.8,-417.2,10.129
+anchor,Legehar,cherkos From south,749,737.2,-11.8,0.433

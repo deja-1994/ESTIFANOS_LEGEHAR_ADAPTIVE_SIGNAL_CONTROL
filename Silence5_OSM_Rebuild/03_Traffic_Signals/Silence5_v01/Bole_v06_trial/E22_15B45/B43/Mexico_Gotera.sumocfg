@@ -1,0 +1,1 @@
+<sumoConfiguration><input><net-file value="Critical.net.xml"/><route-files value="Mexico_Gotera.rou.xml"/></input><time><end value="7200"/></time><random_number><seed value="16183"/></random_number></sumoConfiguration>

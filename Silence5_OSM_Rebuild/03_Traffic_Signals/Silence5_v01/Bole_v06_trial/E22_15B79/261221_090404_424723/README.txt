@@ -1,0 +1,1 @@
+Provisional fixed-time simulation reference. No field validation claim. B75 demand, 0.5 s step. Use run_SEED/fixed.sumocfg for replay. Each seed has isolated outputs. Root SJ8_Research.sumocfg is provenance only. Copy a run directory before replaying to preserve existing outputs. Warm-up [0,940), count window [940,4540), end 8140. Seed 76004 has a recorded warm-up collision.

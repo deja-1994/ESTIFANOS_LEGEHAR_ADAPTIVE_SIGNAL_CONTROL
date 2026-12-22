@@ -1,0 +1,169 @@
+﻿site,approach,movement,method,start_s,observed,simulated,error
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,940,5,12,7
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,1840,6,15,9
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,2740,4,6,2
+Saint Estifanos,STADIUM West,U-turn,uncontrolled,3640,5,3,-2
+Saint Estifanos,STADIUM West,Right,uncontrolled,940,200,245,45
+Saint Estifanos,STADIUM West,Right,uncontrolled,1840,255,286,31
+Saint Estifanos,STADIUM West,Right,uncontrolled,2740,271,249,-22
+Saint Estifanos,STADIUM West,Right,uncontrolled,3640,300,251,-49
+Saint Estifanos,STADIUM West,Through,controlled,940,169,222,53
+Saint Estifanos,STADIUM West,Through,controlled,1840,210,233,23
+Saint Estifanos,STADIUM West,Through,controlled,2740,218,211,-7
+Saint Estifanos,STADIUM West,Through,controlled,3640,247,204,-43
+Saint Estifanos,STADIUM West,Left,controlled,940,31,52,21
+Saint Estifanos,STADIUM West,Left,controlled,1840,45,48,3
+Saint Estifanos,STADIUM West,Left,controlled,2740,53,40,-13
+Saint Estifanos,STADIUM West,Left,controlled,3640,52,44,-8
+Saint Estifanos,4 KILO North,Right,branch proxy,940,108,121,13
+Saint Estifanos,4 KILO North,Right,branch proxy,1840,99,108,9
+Saint Estifanos,4 KILO North,Right,branch proxy,2740,96,110,14
+Saint Estifanos,4 KILO North,Right,branch proxy,3640,121,137,16
+Saint Estifanos,4 KILO North,Through,controlled,940,127,129,2
+Saint Estifanos,4 KILO North,Through,controlled,1840,126,115,-11
+Saint Estifanos,4 KILO North,Through,controlled,2740,125,125,0
+Saint Estifanos,4 KILO North,Through,controlled,3640,155,158,3
+Saint Estifanos,4 KILO North,Left,controlled,940,41,34,-7
+Saint Estifanos,4 KILO North,Left,controlled,1840,28,32,4
+Saint Estifanos,4 KILO North,Left,controlled,2740,24,26,2
+Saint Estifanos,4 KILO North,Left,controlled,3640,34,34,0
+Saint Estifanos,Megenagna East,Right,branch proxy,940,29,28,-1
+Saint Estifanos,Megenagna East,Right,branch proxy,1840,28,28,0
+Saint Estifanos,Megenagna East,Right,branch proxy,2740,30,32,2
+Saint Estifanos,Megenagna East,Right,branch proxy,3640,29,27,-2
+Saint Estifanos,Megenagna East,Through,controlled,940,225,267,42
+Saint Estifanos,Megenagna East,Through,controlled,1840,205,230,25
+Saint Estifanos,Megenagna East,Through,controlled,2740,228,242,14
+Saint Estifanos,Megenagna East,Through,controlled,3640,214,242,28
+Saint Estifanos,Megenagna East,Left,controlled,940,22,20,-2
+Saint Estifanos,Megenagna East,Left,controlled,1840,37,39,2
+Saint Estifanos,Megenagna East,Left,controlled,2740,36,30,-6
+Saint Estifanos,Megenagna East,Left,controlled,3640,34,36,2
+Saint Estifanos,BOLE South,Right,uncontrolled,940,2,2,0
+Saint Estifanos,BOLE South,Right,uncontrolled,1840,3,3,0
+Saint Estifanos,BOLE South,Right,uncontrolled,2740,2,1,-1
+Saint Estifanos,BOLE South,Right,uncontrolled,3640,5,5,0
+Saint Estifanos,BOLE South,Through,controlled,940,123,131,8
+Saint Estifanos,BOLE South,Through,controlled,1840,164,146,-18
+Saint Estifanos,BOLE South,Through,controlled,2740,112,118,6
+Saint Estifanos,BOLE South,Through,controlled,3640,130,136,6
+Saint Estifanos,BOLE South,Left,controlled,940,187,170,-17
+Saint Estifanos,BOLE South,Left,controlled,1840,220,225,5
+Saint Estifanos,BOLE South,Left,controlled,2740,176,179,3
+Saint Estifanos,BOLE South,Left,controlled,3640,177,223,46
+Saint Joseph,STADIUM From West,Right,uncontrolled,940,28,36,8
+Saint Joseph,STADIUM From West,Right,uncontrolled,1840,32,36,4
+Saint Joseph,STADIUM From West,Right,uncontrolled,2740,25,26,1
+Saint Joseph,STADIUM From West,Right,uncontrolled,3640,28,38,10
+Saint Joseph,STADIUM From West,Through,controlled,940,243,348,105
+Saint Joseph,STADIUM From West,Through,controlled,1840,290,357,67
+Saint Joseph,STADIUM From West,Through,controlled,2740,310,310,0
+Saint Joseph,STADIUM From West,Through,controlled,3640,286,321,35
+Saint Joseph,GION From North,U-turn,uncontrolled,940,0,0,0
+Saint Joseph,GION From North,U-turn,uncontrolled,1840,0,0,0
+Saint Joseph,GION From North,U-turn,uncontrolled,2740,0,0,0
+Saint Joseph,GION From North,U-turn,uncontrolled,3640,1,1,0
+Saint Joseph,GION From North,Right,branch proxy,940,30,31,1
+Saint Joseph,GION From North,Right,branch proxy,1840,36,37,1
+Saint Joseph,GION From North,Right,branch proxy,2740,30,33,3
+Saint Joseph,GION From North,Right,branch proxy,3640,29,30,1
+Saint Joseph,GION From North,Through,controlled,940,45,39,-6
+Saint Joseph,GION From North,Through,controlled,1840,39,42,3
+Saint Joseph,GION From North,Through,controlled,2740,35,37,2
+Saint Joseph,GION From North,Through,controlled,3640,35,37,2
+Saint Joseph,GION From North,Left,controlled,940,134,117,-17
+Saint Joseph,GION From North,Left,controlled,1840,177,173,-4
+Saint Joseph,GION From North,Left,controlled,2740,144,155,11
+Saint Joseph,GION From North,Left,controlled,3640,142,146,4
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,940,2,2,0
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,1840,3,0,-3
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,2740,3,2,-1
+Saint Joseph,ESTIFANOS From East,U-turn,uncontrolled,3640,2,5,3
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,940,211,201,-10
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,1840,254,176,-78
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,2740,215,183,-32
+Saint Joseph,ESTIFANOS From East,Right,branch proxy,3640,193,205,12
+Saint Joseph,ESTIFANOS From East,Through,controlled,940,336,318,-18
+Saint Joseph,ESTIFANOS From East,Through,controlled,1840,352,301,-51
+Saint Joseph,ESTIFANOS From East,Through,controlled,2740,325,263,-62
+Saint Joseph,ESTIFANOS From East,Through,controlled,3640,299,306,7
+Saint Joseph,ESTIFANOS From East,Left,controlled,940,70,69,-1
+Saint Joseph,ESTIFANOS From East,Left,controlled,1840,117,86,-31
+Saint Joseph,ESTIFANOS From East,Left,controlled,2740,87,57,-30
+Saint Joseph,ESTIFANOS From East,Left,controlled,3640,73,85,12
+Saint Joseph,GOTERA From South,Right,branch proxy,940,57,50,-7
+Saint Joseph,GOTERA From South,Right,branch proxy,1840,56,55,-1
+Saint Joseph,GOTERA From South,Right,branch proxy,2740,40,45,5
+Saint Joseph,GOTERA From South,Right,branch proxy,3640,45,47,2
+Saint Joseph,GOTERA From South,Through,controlled,940,109,97,-12
+Saint Joseph,GOTERA From South,Through,controlled,1840,110,75,-35
+Saint Joseph,GOTERA From South,Through,controlled,2740,77,99,22
+Saint Joseph,GOTERA From South,Through,controlled,3640,84,97,13
+Saint Joseph,GOTERA From South,Left,controlled,940,71,78,7
+Saint Joseph,GOTERA From South,Left,controlled,1840,65,64,-1
+Saint Joseph,GOTERA From South,Left,controlled,2740,49,67,18
+Saint Joseph,GOTERA From South,Left,controlled,3640,56,65,9
+Legehar,mexico From West,U-turn,uncontrolled,940,7,8,1
+Legehar,mexico From West,U-turn,uncontrolled,1840,9,8,-1
+Legehar,mexico From West,U-turn,uncontrolled,2740,8,7,-1
+Legehar,mexico From West,U-turn,uncontrolled,3640,10,11,1
+Legehar,mexico From West,Right,uncontrolled,940,19,18,-1
+Legehar,mexico From West,Right,uncontrolled,1840,20,21,1
+Legehar,mexico From West,Right,uncontrolled,2740,15,15,0
+Legehar,mexico From West,Right,uncontrolled,3640,15,17,2
+Legehar,mexico From West,Through,controlled,940,260,217,-43
+Legehar,mexico From West,Through,controlled,1840,214,194,-20
+Legehar,mexico From West,Through,controlled,2740,229,190,-39
+Legehar,mexico From West,Through,controlled,3640,250,202,-48
+Legehar,mexico From West,Left,controlled,940,51,53,2
+Legehar,mexico From West,Left,controlled,1840,52,54,2
+Legehar,mexico From West,Left,controlled,2740,53,45,-8
+Legehar,mexico From West,Left,controlled,3640,48,53,5
+Legehar,beharaw From North,U-turn,uncontrolled,940,4,4,0
+Legehar,beharaw From North,U-turn,uncontrolled,1840,7,6,-1
+Legehar,beharaw From North,U-turn,uncontrolled,2740,8,8,0
+Legehar,beharaw From North,U-turn,uncontrolled,3640,5,6,1
+Legehar,beharaw From North,Right,uncontrolled,940,26,30,4
+Legehar,beharaw From North,Right,uncontrolled,1840,54,42,-12
+Legehar,beharaw From North,Right,uncontrolled,2740,68,73,5
+Legehar,beharaw From North,Right,uncontrolled,3640,78,81,3
+Legehar,beharaw From North,Through,controlled,940,68,69,1
+Legehar,beharaw From North,Through,controlled,1840,100,78,-22
+Legehar,beharaw From North,Through,controlled,2740,71,86,15
+Legehar,beharaw From North,Through,controlled,3640,90,88,-2
+Legehar,beharaw From North,Left,controlled,940,167,129,-38
+Legehar,beharaw From North,Left,controlled,1840,209,166,-43
+Legehar,beharaw From North,Left,controlled,2740,160,140,-20
+Legehar,beharaw From North,Left,controlled,3640,184,156,-28
+Legehar,stadium East,U-turn,uncontrolled,940,10,12,2
+Legehar,stadium East,U-turn,uncontrolled,1840,8,11,3
+Legehar,stadium East,U-turn,uncontrolled,2740,20,8,-12
+Legehar,stadium East,U-turn,uncontrolled,3640,15,9,-6
+Legehar,stadium East,Right,branch proxy,940,98,57,-41
+Legehar,stadium East,Right,branch proxy,1840,48,71,23
+Legehar,stadium East,Right,branch proxy,2740,80,54,-26
+Legehar,stadium East,Right,branch proxy,3640,75,74,-1
+Legehar,stadium East,Through,controlled,940,288,260,-28
+Legehar,stadium East,Through,controlled,1840,252,245,-7
+Legehar,stadium East,Through,controlled,2740,280,233,-47
+Legehar,stadium East,Through,controlled,3640,302,240,-62
+Legehar,stadium East,Left,controlled,940,131,101,-30
+Legehar,stadium East,Left,controlled,1840,76,102,26
+Legehar,stadium East,Left,controlled,2740,142,84,-58
+Legehar,stadium East,Left,controlled,3640,80,99,19
+Legehar,cherkos From south,U-turn,uncontrolled,940,4,4,0
+Legehar,cherkos From south,U-turn,uncontrolled,1840,5,4,-1
+Legehar,cherkos From south,U-turn,uncontrolled,2740,3,3,0
+Legehar,cherkos From south,U-turn,uncontrolled,3640,7,8,1
+Legehar,cherkos From south,Right,uncontrolled,940,8,7,-1
+Legehar,cherkos From south,Right,uncontrolled,1840,5,4,-1
+Legehar,cherkos From south,Right,uncontrolled,2740,10,7,-3
+Legehar,cherkos From south,Right,uncontrolled,3640,9,9,0
+Legehar,cherkos From south,Through,controlled,940,124,134,10
+Legehar,cherkos From south,Through,controlled,1840,115,103,-12
+Legehar,cherkos From south,Through,controlled,2740,128,126,-2
+Legehar,cherkos From south,Through,controlled,3640,165,169,4
+Legehar,cherkos From south,Left,controlled,940,39,40,1
+Legehar,cherkos From south,Left,controlled,1840,41,36,-5
+Legehar,cherkos From south,Left,controlled,2740,30,33,3
+Legehar,cherkos From south,Left,controlled,3640,56,56,0

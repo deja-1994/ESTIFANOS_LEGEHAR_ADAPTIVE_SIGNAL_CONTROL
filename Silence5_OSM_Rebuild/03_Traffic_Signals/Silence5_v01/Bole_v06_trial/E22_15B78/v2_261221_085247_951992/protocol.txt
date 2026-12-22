@@ -1,0 +1,1 @@
+Half-second demand comparison. B72 original vs B75 reassigned from B77. Differences are B75 minus B72. Same seeds, fixed 188 s signals and detectors. Compare mean absolute error over 168 interval counts and check hourly movement errors. Segment comparisons exclude reassigned IDs. No independent field validation.

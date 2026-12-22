@@ -1,0 +1,145 @@
+case,site,approach,movement,observed,scheduled,allocation_gap,carry,late_pending,late_running,mean_hour,residual
+warm,Saint Estifanos,STADIUM West,U-turn,20,20,0,0.0,0.0,1.4,18.6,-1.4
+warm,Saint Estifanos,STADIUM West,Right,1026,1050,24,46.2,24.0,45.4,1026.8,0.8
+warm,Saint Estifanos,STADIUM West,Through,844,864,20,50.4,27.2,45.8,841.4,-2.6
+warm,Saint Estifanos,STADIUM West,Left,181,185,4,7.8,3.2,14.8,174.8,-6.2
+warm,Saint Estifanos,4 KILO North,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+warm,Saint Estifanos,4 KILO North,Right,424,485,61,2.2,0.0,6.8,480.4,56.4
+warm,Saint Estifanos,4 KILO North,Through,533,538,5,11.8,0.0,26.8,523.0,-10.0
+warm,Saint Estifanos,4 KILO North,Left,127,128,1,0.0,0.0,1.0,127.0,0.0
+warm,Saint Estifanos,Megenagna East,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+warm,Saint Estifanos,Megenagna East,Right,116,117,1,0.0,0.2,7.8,109.0,-7.0
+warm,Saint Estifanos,Megenagna East,Through,872,997,125,51.0,36.8,124.2,887.0,15.0
+warm,Saint Estifanos,Megenagna East,Left,129,130,1,4.0,0.0,5.8,128.2,-0.8
+warm,Saint Estifanos,BOLE South,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+warm,Saint Estifanos,BOLE South,Right,12,12,0,0.0,0.0,1.0,11.0,-1.0
+warm,Saint Estifanos,BOLE South,Through,529,534,5,2.0,1.0,12.0,523.0,-6.0
+warm,Saint Estifanos,BOLE South,Left,760,869,109,12.8,104.6,41.0,736.2,-23.8
+warm,Saint Joseph,STADIUM From West,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+warm,Saint Joseph,STADIUM From West,Right,113,133,20,5.0,6.4,8.2,123.4,10.4
+warm,Saint Joseph,STADIUM From West,Through,1129,1317,188,65.8,52.4,66.0,1264.4,135.4
+warm,Saint Joseph,STADIUM From West,Left,0,0,0,0.0,0.0,0.0,0.0,0.0
+warm,Saint Joseph,GION From North,U-turn,1,1,0,0.0,0.0,0.0,1.0,0.0
+warm,Saint Joseph,GION From North,Right,125,140,15,0.0,1.0,0.0,139.0,14.0
+warm,Saint Joseph,GION From North,Through,154,156,2,1.0,0.0,2.0,155.0,1.0
+warm,Saint Joseph,GION From North,Left,597,595,-2,0.0,1.0,5.0,589.0,-8.0
+warm,Saint Joseph,ESTIFANOS From East,U-turn,10,10,0,0.0,0.0,0.0,10.0,0.0
+warm,Saint Joseph,ESTIFANOS From East,Right,873,765,-108,27.6,1.8,55.0,735.8,-137.2
+warm,Saint Joseph,ESTIFANOS From East,Through,1312,1292,-20,100.4,139.6,180.0,1072.8,-239.2
+warm,Saint Joseph,ESTIFANOS From East,Left,347,304,-43,18.0,0.0,31.8,290.2,-56.8
+warm,Saint Joseph,GOTERA From South,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+warm,Saint Joseph,GOTERA From South,Right,198,197,-1,2.0,1.0,0.0,198.0,0.0
+warm,Saint Joseph,GOTERA From South,Through,380,384,4,12.4,46.6,19.6,330.2,-49.8
+warm,Saint Joseph,GOTERA From South,Left,241,270,29,5.0,11.0,6.0,258.0,17.0
+warm,Legehar,mexico From West,U-turn,34,34,0,0.0,0.0,1.4,32.6,-1.4
+warm,Legehar,mexico From West,Right,69,70,1,1.0,0.0,1.0,70.0,1.0
+warm,Legehar,mexico From West,Through,953,800,-153,35.8,0.0,14.8,821.0,-132.0
+warm,Legehar,mexico From West,Left,204,206,2,6.0,0.0,7.4,204.6,0.6
+warm,Legehar,beharaw From North,U-turn,24,24,0,0.0,2.2,0.2,21.6,-2.4
+warm,Legehar,beharaw From North,Right,226,228,2,0.2,0.0,3.0,225.2,-0.8
+warm,Legehar,beharaw From North,Through,329,332,3,9.2,17.0,17.4,306.8,-22.2
+warm,Legehar,beharaw From North,Left,720,604,-116,1.0,60.0,18.0,527.0,-193.0
+warm,Legehar,stadium East,U-turn,53,53,0,3.0,0.0,2.0,54.0,1.0
+warm,Legehar,stadium East,Right,301,272,-29,25.6,32.4,33.4,231.8,-69.2
+warm,Legehar,stadium East,Through,1122,1012,-110,101.8,88.2,139.4,886.2,-235.8
+warm,Legehar,stadium East,Left,429,387,-42,38.0,31.0,69.0,325.0,-104.0
+warm,Legehar,cherkos From south,U-turn,19,19,0,0.0,0.0,0.0,19.0,0.0
+warm,Legehar,cherkos From south,Right,32,27,-5,0.0,0.0,1.0,26.0,-6.0
+warm,Legehar,cherkos From south,Through,532,537,5,11.0,2.2,14.0,531.8,-0.2
+warm,Legehar,cherkos From south,Left,166,168,2,0.2,0.0,2.0,166.2,0.2
+no_bherawi_e12,Saint Estifanos,STADIUM West,U-turn,20,20,0,0.0,0.0,1.6,18.4,-1.6
+no_bherawi_e12,Saint Estifanos,STADIUM West,Right,1026,1050,24,46.4,27.2,45.4,1023.8,-2.2
+no_bherawi_e12,Saint Estifanos,STADIUM West,Through,844,864,20,51.0,31.0,46.6,837.4,-6.6
+no_bherawi_e12,Saint Estifanos,STADIUM West,Left,181,185,4,8.0,3.4,14.8,174.8,-6.2
+no_bherawi_e12,Saint Estifanos,4 KILO North,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+no_bherawi_e12,Saint Estifanos,4 KILO North,Right,424,485,61,2.2,0.0,6.2,481.0,57.0
+no_bherawi_e12,Saint Estifanos,4 KILO North,Through,533,538,5,11.8,0.0,27.0,522.8,-10.2
+no_bherawi_e12,Saint Estifanos,4 KILO North,Left,127,128,1,0.0,0.0,1.0,127.0,0.0
+no_bherawi_e12,Saint Estifanos,Megenagna East,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+no_bherawi_e12,Saint Estifanos,Megenagna East,Right,116,117,1,0.0,0.0,7.6,109.4,-6.6
+no_bherawi_e12,Saint Estifanos,Megenagna East,Through,872,997,125,54.0,62.4,121.8,866.8,-5.2
+no_bherawi_e12,Saint Estifanos,Megenagna East,Left,129,130,1,4.0,0.0,5.8,128.2,-0.8
+no_bherawi_e12,Saint Estifanos,BOLE South,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+no_bherawi_e12,Saint Estifanos,BOLE South,Right,12,12,0,0.0,0.0,1.0,11.0,-1.0
+no_bherawi_e12,Saint Estifanos,BOLE South,Through,529,534,5,2.0,1.0,12.0,523.0,-6.0
+no_bherawi_e12,Saint Estifanos,BOLE South,Left,760,869,109,12.0,99.4,39.0,742.6,-17.4
+no_bherawi_e12,Saint Joseph,STADIUM From West,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+no_bherawi_e12,Saint Joseph,STADIUM From West,Right,113,133,20,5.0,7.2,8.4,122.4,9.4
+no_bherawi_e12,Saint Joseph,STADIUM From West,Through,1129,1317,188,65.4,59.6,66.6,1256.2,127.2
+no_bherawi_e12,Saint Joseph,STADIUM From West,Left,0,0,0,0.0,0.0,0.0,0.0,0.0
+no_bherawi_e12,Saint Joseph,GION From North,U-turn,1,1,0,0.0,0.0,0.0,1.0,0.0
+no_bherawi_e12,Saint Joseph,GION From North,Right,125,140,15,0.0,1.0,0.0,139.0,14.0
+no_bherawi_e12,Saint Joseph,GION From North,Through,154,156,2,1.0,0.0,2.0,155.0,1.0
+no_bherawi_e12,Saint Joseph,GION From North,Left,597,595,-2,0.0,1.0,5.0,589.0,-8.0
+no_bherawi_e12,Saint Joseph,ESTIFANOS From East,U-turn,10,10,0,0.0,0.0,0.0,10.0,0.0
+no_bherawi_e12,Saint Joseph,ESTIFANOS From East,Right,873,765,-108,27.4,1.0,57.8,733.6,-139.4
+no_bherawi_e12,Saint Joseph,ESTIFANOS From East,Through,1312,1292,-20,104.2,160.8,183.4,1052.0,-260.0
+no_bherawi_e12,Saint Joseph,ESTIFANOS From East,Left,347,304,-43,18.0,0.0,33.6,288.4,-58.6
+no_bherawi_e12,Saint Joseph,GOTERA From South,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+no_bherawi_e12,Saint Joseph,GOTERA From South,Right,198,197,-1,2.0,1.0,0.0,198.0,0.0
+no_bherawi_e12,Saint Joseph,GOTERA From South,Through,380,384,4,13.0,48.4,19.8,328.8,-51.2
+no_bherawi_e12,Saint Joseph,GOTERA From South,Left,241,270,29,5.0,11.4,5.4,258.2,17.2
+no_bherawi_e12,Legehar,mexico From West,U-turn,34,34,0,0.0,0.0,1.6,32.4,-1.6
+no_bherawi_e12,Legehar,mexico From West,Right,69,70,1,1.0,0.0,1.0,70.0,1.0
+no_bherawi_e12,Legehar,mexico From West,Through,953,800,-153,35.6,0.0,15.0,820.6,-132.4
+no_bherawi_e12,Legehar,mexico From West,Left,204,206,2,6.0,0.0,7.6,204.4,0.4
+no_bherawi_e12,Legehar,beharaw From North,U-turn,24,24,0,0.0,2.2,0.4,21.4,-2.6
+no_bherawi_e12,Legehar,beharaw From North,Right,226,228,2,0.2,0.0,3.0,225.2,-0.8
+no_bherawi_e12,Legehar,beharaw From North,Through,329,332,3,9.6,21.6,17.8,302.2,-26.8
+no_bherawi_e12,Legehar,beharaw From North,Left,720,604,-116,1.0,66.8,17.8,520.4,-199.6
+no_bherawi_e12,Legehar,stadium East,U-turn,53,53,0,3.0,0.0,3.6,52.4,-0.6
+no_bherawi_e12,Legehar,stadium East,Right,301,272,-29,26.2,36.4,32.0,229.8,-71.2
+no_bherawi_e12,Legehar,stadium East,Through,1122,1012,-110,102.6,100.0,140.8,873.8,-248.2
+no_bherawi_e12,Legehar,stadium East,Left,429,387,-42,36.8,36.8,66.0,321.0,-108.0
+no_bherawi_e12,Legehar,cherkos From south,U-turn,19,19,0,0.0,0.0,0.0,19.0,0.0
+no_bherawi_e12,Legehar,cherkos From south,Right,32,27,-5,0.0,0.0,1.0,26.0,-6.0
+no_bherawi_e12,Legehar,cherkos From south,Through,532,537,5,11.0,2.2,14.0,531.8,-0.2
+no_bherawi_e12,Legehar,cherkos From south,Left,166,168,2,0.2,0.0,2.0,166.2,0.2
+all_bherawi_e12,Saint Estifanos,STADIUM West,U-turn,20,20,0,0.0,0.0,2.2,17.8,-2.2
+all_bherawi_e12,Saint Estifanos,STADIUM West,Right,1026,1050,24,47.8,30.2,46.0,1021.6,-4.4
+all_bherawi_e12,Saint Estifanos,STADIUM West,Through,844,864,20,51.2,32.0,48.6,834.6,-9.4
+all_bherawi_e12,Saint Estifanos,STADIUM West,Left,181,185,4,8.2,4.0,16.4,172.8,-8.2
+all_bherawi_e12,Saint Estifanos,4 KILO North,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+all_bherawi_e12,Saint Estifanos,4 KILO North,Right,424,485,61,2.2,0.0,7.0,480.2,56.2
+all_bherawi_e12,Saint Estifanos,4 KILO North,Through,533,538,5,11.6,0.0,26.4,523.2,-9.8
+all_bherawi_e12,Saint Estifanos,4 KILO North,Left,127,128,1,0.0,0.0,1.0,127.0,0.0
+all_bherawi_e12,Saint Estifanos,Megenagna East,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+all_bherawi_e12,Saint Estifanos,Megenagna East,Right,116,117,1,0.0,0.0,8.2,108.8,-7.2
+all_bherawi_e12,Saint Estifanos,Megenagna East,Through,872,997,125,52.4,56.6,124.2,868.6,-3.4
+all_bherawi_e12,Saint Estifanos,Megenagna East,Left,129,130,1,4.0,0.0,5.8,128.2,-0.8
+all_bherawi_e12,Saint Estifanos,BOLE South,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+all_bherawi_e12,Saint Estifanos,BOLE South,Right,12,12,0,0.0,0.0,1.0,11.0,-1.0
+all_bherawi_e12,Saint Estifanos,BOLE South,Through,529,534,5,2.0,1.0,12.0,523.0,-6.0
+all_bherawi_e12,Saint Estifanos,BOLE South,Left,760,869,109,15.2,103.0,39.2,742.0,-18.0
+all_bherawi_e12,Saint Joseph,STADIUM From West,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+all_bherawi_e12,Saint Joseph,STADIUM From West,Right,113,133,20,5.4,8.0,6.6,123.8,10.8
+all_bherawi_e12,Saint Joseph,STADIUM From West,Through,1129,1317,188,67.8,64.2,66.6,1254.0,125.0
+all_bherawi_e12,Saint Joseph,STADIUM From West,Left,0,0,0,0.0,0.0,0.0,0.0,0.0
+all_bherawi_e12,Saint Joseph,GION From North,U-turn,1,1,0,0.0,0.0,0.0,1.0,0.0
+all_bherawi_e12,Saint Joseph,GION From North,Right,125,140,15,0.0,1.0,0.0,139.0,14.0
+all_bherawi_e12,Saint Joseph,GION From North,Through,154,156,2,1.0,0.0,2.0,155.0,1.0
+all_bherawi_e12,Saint Joseph,GION From North,Left,597,595,-2,0.0,1.0,5.0,589.0,-8.0
+all_bherawi_e12,Saint Joseph,ESTIFANOS From East,U-turn,10,10,0,0.6,0.0,0.0,10.6,0.6
+all_bherawi_e12,Saint Joseph,ESTIFANOS From East,Right,873,765,-108,27.4,2.4,55.0,735.0,-138.0
+all_bherawi_e12,Saint Joseph,ESTIFANOS From East,Through,1312,1292,-20,103.2,157.2,181.4,1056.6,-255.4
+all_bherawi_e12,Saint Joseph,ESTIFANOS From East,Left,347,304,-43,18.0,0.0,33.2,288.8,-58.2
+all_bherawi_e12,Saint Joseph,GOTERA From South,U-turn,0,0,0,0.0,0.0,0.0,0.0,0.0
+all_bherawi_e12,Saint Joseph,GOTERA From South,Right,198,197,-1,2.0,1.0,0.0,198.0,0.0
+all_bherawi_e12,Saint Joseph,GOTERA From South,Through,380,384,4,12.6,48.6,19.8,328.2,-51.8
+all_bherawi_e12,Saint Joseph,GOTERA From South,Left,241,270,29,5.0,11.4,5.6,258.0,17.0
+all_bherawi_e12,Legehar,mexico From West,U-turn,34,34,0,0.0,0.0,1.4,32.6,-1.4
+all_bherawi_e12,Legehar,mexico From West,Right,69,70,1,1.0,0.0,1.0,70.0,1.0
+all_bherawi_e12,Legehar,mexico From West,Through,953,800,-153,35.8,0.0,15.0,820.8,-132.2
+all_bherawi_e12,Legehar,mexico From West,Left,204,206,2,6.0,0.0,7.4,204.6,0.6
+all_bherawi_e12,Legehar,beharaw From North,U-turn,24,24,0,0.0,2.4,0.6,21.0,-3.0
+all_bherawi_e12,Legehar,beharaw From North,Right,226,228,2,0.0,0.0,3.0,225.0,-1.0
+all_bherawi_e12,Legehar,beharaw From North,Through,329,332,3,9.2,21.6,17.4,302.2,-26.8
+all_bherawi_e12,Legehar,beharaw From North,Left,720,604,-116,1.0,75.8,18.0,511.2,-208.8
+all_bherawi_e12,Legehar,stadium East,U-turn,53,53,0,3.2,0.0,2.0,54.2,1.2
+all_bherawi_e12,Legehar,stadium East,Right,301,272,-29,27.4,36.8,32.2,230.4,-70.6
+all_bherawi_e12,Legehar,stadium East,Through,1122,1012,-110,104.0,96.6,143.4,876.0,-246.0
+all_bherawi_e12,Legehar,stadium East,Left,429,387,-42,37.6,36.2,65.0,323.4,-105.6
+all_bherawi_e12,Legehar,cherkos From south,U-turn,19,19,0,0.0,0.0,0.0,19.0,0.0
+all_bherawi_e12,Legehar,cherkos From south,Right,32,27,-5,0.0,0.0,1.0,26.0,-6.0
+all_bherawi_e12,Legehar,cherkos From south,Through,532,537,5,11.0,2.2,14.0,531.8,-0.2
+all_bherawi_e12,Legehar,cherkos From south,Left,166,168,2,0.2,0.0,2.0,166.2,0.2

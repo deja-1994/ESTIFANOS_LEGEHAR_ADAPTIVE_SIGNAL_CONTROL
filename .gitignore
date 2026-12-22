@@ -1,0 +1,11 @@
+﻿# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+# IDE temporary files
+.idea/workspace.xml
+.idea/tasks.xml
+# SUMO generated simulation outputs
+**/outputs/
+# Accidental Git command output
+/tash show --name-only --include-untracked stash@{1}

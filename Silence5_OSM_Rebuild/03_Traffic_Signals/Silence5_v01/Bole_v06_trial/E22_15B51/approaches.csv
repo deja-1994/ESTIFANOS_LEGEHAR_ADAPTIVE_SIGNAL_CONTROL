@@ -1,0 +1,49 @@
+case,site,approach,observed,mean,residual,GEH
+closed,Saint Estifanos,STADIUM West,2071,2081.8,10.8,0.237
+closed,Saint Estifanos,4 KILO North,1084,1128.8,44.8,1.347
+closed,Saint Estifanos,Megenagna East,1117,1102.8,-14.2,0.426
+closed,Saint Estifanos,BOLE South,1301,1288.6,-12.4,0.345
+closed,Saint Joseph,STADIUM From West,1242,1419.0,177.0,4.853
+closed,Saint Joseph,GION From North,877,884,7,0.236
+closed,Saint Joseph,ESTIFANOS From East,2542,2088.2,-453.8,9.431
+closed,Saint Joseph,GOTERA From South,819,783.0,-36.0,1.272
+closed,Legehar,mexico From West,1260,1114.0,-146.0,4.238
+closed,Legehar,beharaw From North,1299,1085.6,-213.4,6.18
+closed,Legehar,stadium East,1905,1488.2,-416.8,10.119
+closed,Legehar,cherkos From south,749,737.4,-11.6,0.426
+anchor,Saint Estifanos,STADIUM West,2071,2044.0,-27.0,0.595
+anchor,Saint Estifanos,4 KILO North,1084,1120.0,36.0,1.084
+anchor,Saint Estifanos,Megenagna East,1117,1116.4,-0.6,0.018
+anchor,Saint Estifanos,BOLE South,1301,1278.0,-23.0,0.64
+anchor,Saint Joseph,STADIUM From West,1242,1393.8,151.8,4.181
+anchor,Saint Joseph,GION From North,877,869.2,-7.8,0.264
+anchor,Saint Joseph,ESTIFANOS From East,2542,2100.8,-441.2,9.157
+anchor,Saint Joseph,GOTERA From South,819,778.4,-40.6,1.437
+anchor,Legehar,mexico From West,1260,1039.8,-220.2,6.494
+anchor,Legehar,beharaw From North,1299,1115.8,-183.2,5.272
+anchor,Legehar,stadium East,1905,1487.8,-417.2,10.129
+anchor,Legehar,cherkos From south,749,737.2,-11.8,0.433
+entry,Saint Estifanos,STADIUM West,2071,2066.4,-4.6,0.101
+entry,Saint Estifanos,4 KILO North,1084,1120.6,36.6,1.102
+entry,Saint Estifanos,Megenagna East,1117,1095.8,-21.2,0.637
+entry,Saint Estifanos,BOLE South,1301,1233.4,-67.6,1.899
+entry,Saint Joseph,STADIUM From West,1242,1415.0,173.0,4.746
+entry,Saint Joseph,GION From North,877,869.2,-7.8,0.264
+entry,Saint Joseph,ESTIFANOS From East,2542,2036.0,-506.0,10.576
+entry,Saint Joseph,GOTERA From South,819,778.8,-40.2,1.422
+entry,Legehar,mexico From West,1260,1039.2,-220.8,6.512
+entry,Legehar,beharaw From North,1299,1134.2,-164.8,4.725
+entry,Legehar,stadium East,1905,1473.0,-432.0,10.512
+entry,Legehar,cherkos From south,749,737.2,-11.8,0.433
+free,Saint Estifanos,STADIUM West,2071,2021.8,-49.2,1.088
+free,Saint Estifanos,4 KILO North,1084,1114.6,30.6,0.923
+free,Saint Estifanos,Megenagna East,1117,1109.6,-7.4,0.222
+free,Saint Estifanos,BOLE South,1301,1260.2,-40.8,1.14
+free,Saint Joseph,STADIUM From West,1242,1365.6,123.6,3.423
+free,Saint Joseph,GION From North,877,862.2,-14.8,0.502
+free,Saint Joseph,ESTIFANOS From East,2542,2074.4,-467.6,9.733
+free,Saint Joseph,GOTERA From South,819,779.8,-39.2,1.386
+free,Legehar,mexico From West,1260,1026.6,-233.4,6.903
+free,Legehar,beharaw From North,1299,1099.0,-200.0,5.776
+free,Legehar,stadium East,1905,1475.8,-429.2,10.439
+free,Legehar,cherkos From south,749,728.2,-20.8,0.765

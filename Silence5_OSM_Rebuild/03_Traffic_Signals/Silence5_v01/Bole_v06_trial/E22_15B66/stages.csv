@@ -1,0 +1,65 @@
+case,origin,site,approach,movement,scheduled,elapsed_s,late,pending,inserted_late
+replace100,678126832,Legehar,stadium East,Left,183.0,261.5,48.2,9.6,38.6
+replace100,678126832,Legehar,stadium East,Right,113.0,65.63,33.2,8.6,24.6
+replace100,678126832,Legehar,stadium East,Through,371.0,141.26,104.0,27.2,76.8
+replace100,678126832,Saint Estifanos,Megenagna East,Left,129.0,101.3,5.0,0.0,5.0
+replace100,678126832,Saint Estifanos,Megenagna East,Right,116.0,118.58,7.8,0.4,7.4
+replace100,678126832,Saint Estifanos,Megenagna East,Through,999.0,386.8,172.6,48.6,124.0
+replace100,678126832,Saint Joseph,ESTIFANOS From East,Right,272.0,26.71,25.6,0.0,25.6
+replace100,678126832,Saint Joseph,ESTIFANOS From East,Through,727.0,149.03,177.0,48.6,128.4
+replace100,E1,Legehar,stadium East,Left,126.0,245.35,43.6,26.2,17.4
+replace100,E1,Legehar,stadium East,Right,87.0,63.44,24.2,14.2,10.0
+replace100,E1,Legehar,stadium East,Through,354.0,151.05,124.6,83.6,41.0
+replace100,E1,Saint Estifanos,BOLE South,Left,865.0,190.87,163.8,124.0,39.8
+replace100,E1,Saint Estifanos,BOLE South,Right,12.0,78.03,1.0,0.0,1.0
+replace100,E1,Saint Estifanos,BOLE South,Through,529.0,81.26,12.8,0.0,12.8
+replace100,E1,Saint Joseph,ESTIFANOS From East,Left,298.0,124.36,28.4,0.0,28.4
+replace100,E1,Saint Joseph,ESTIFANOS From East,Through,567.0,161.65,177.0,124.0,53.0
+timing,678126832,Legehar,stadium East,Left,183.0,297.28,43.0,6.2,36.8
+timing,678126832,Legehar,stadium East,Right,113.0,69.56,31.8,5.6,26.2
+timing,678126832,Legehar,stadium East,Through,371.0,146.64,101.8,18.8,83.0
+timing,678126832,Saint Estifanos,Megenagna East,Left,129.0,102.0,4.0,0.0,4.0
+timing,678126832,Saint Estifanos,Megenagna East,Right,116.0,116.27,4.8,0.0,4.8
+timing,678126832,Saint Estifanos,Megenagna East,Through,999.0,389.57,158.6,34.0,124.6
+timing,678126832,Saint Joseph,ESTIFANOS From East,Right,272.0,27.04,15.4,0.0,15.4
+timing,678126832,Saint Joseph,ESTIFANOS From East,Through,727.0,147.63,171.4,34.0,137.4
+timing,E1,Legehar,stadium East,Left,126.0,270.41,46.6,31.2,15.4
+timing,E1,Legehar,stadium East,Right,87.0,66.17,37.6,26.2,11.4
+timing,E1,Legehar,stadium East,Through,354.0,153.28,135.4,93.6,41.8
+timing,E1,Saint Estifanos,BOLE South,Left,865.0,198.06,184.2,151.0,33.2
+timing,E1,Saint Estifanos,BOLE South,Right,12.0,78.27,1.0,0.0,1.0
+timing,E1,Saint Estifanos,BOLE South,Through,529.0,82.58,10.0,0.0,10.0
+timing,E1,Saint Joseph,ESTIFANOS From East,Left,298.0,127.24,18.6,0.0,18.6
+timing,E1,Saint Joseph,ESTIFANOS From East,Through,567.0,166.1,205.6,151.0,54.6
+freeE1,678126832,Legehar,stadium East,Left,183.0,279.96,39.4,2.2,37.2
+freeE1,678126832,Legehar,stadium East,Right,113.0,64.83,24.4,2.0,22.4
+freeE1,678126832,Legehar,stadium East,Through,371.0,143.96,83.4,5.4,78.0
+freeE1,678126832,Saint Estifanos,Megenagna East,Left,129.0,101.28,5.0,0.0,5.0
+freeE1,678126832,Saint Estifanos,Megenagna East,Right,116.0,95.53,7.6,0.0,7.6
+freeE1,678126832,Saint Estifanos,Megenagna East,Through,999.0,315.6,130.8,10.2,120.6
+freeE1,678126832,Saint Joseph,ESTIFANOS From East,Right,272.0,26.54,25.0,0.0,25.0
+freeE1,678126832,Saint Joseph,ESTIFANOS From East,Through,727.0,139.91,137.2,10.2,127.0
+freeE1,E1,Legehar,stadium East,Left,126.0,220.62,51.6,34.4,17.2
+freeE1,E1,Legehar,stadium East,Right,87.0,61.46,32.0,22.0,10.0
+freeE1,E1,Legehar,stadium East,Through,354.0,148.19,145.8,105.6,40.2
+freeE1,E1,Saint Estifanos,BOLE South,Left,865.0,294.43,312.8,266.6,46.2
+freeE1,E1,Saint Estifanos,BOLE South,Right,12.0,167.97,6.2,6.0,0.2
+freeE1,E1,Saint Estifanos,BOLE South,Through,529.0,210.93,187.8,166.4,21.4
+freeE1,E1,Saint Joseph,ESTIFANOS From East,Left,298.0,122.1,128.8,104.6,24.2
+freeE1,E1,Saint Joseph,ESTIFANOS From East,Through,567.0,128.67,217.2,162.0,55.2
+double,678126832,Legehar,stadium East,Left,183.0,322.46,58.2,14.0,44.2
+double,678126832,Legehar,stadium East,Right,113.0,73.26,35.8,14.2,21.6
+double,678126832,Legehar,stadium East,Through,371.0,150.85,117.0,39.4,77.6
+double,678126832,Saint Estifanos,Megenagna East,Left,129.0,102.32,5.8,0.0,5.8
+double,678126832,Saint Estifanos,Megenagna East,Right,116.0,138.87,8.0,0.2,7.8
+double,678126832,Saint Estifanos,Megenagna East,Through,999.0,434.71,192.8,72.2,120.6
+double,678126832,Saint Joseph,ESTIFANOS From East,Right,272.0,26.52,28.2,0.0,28.2
+double,678126832,Saint Joseph,ESTIFANOS From East,Through,727.0,147.22,197.4,72.2,125.2
+double,E1,Legehar,stadium East,Left,126.0,281.79,54.4,36.8,17.6
+double,E1,Legehar,stadium East,Right,87.0,70.17,32.6,24.4,8.2
+double,E1,Legehar,stadium East,Through,354.0,155.51,151.2,113.2,38.0
+double,E1,Saint Estifanos,BOLE South,Left,865.0,197.8,212.2,174.4,37.8
+double,E1,Saint Estifanos,BOLE South,Right,12.0,77.97,1.0,0.0,1.0
+double,E1,Saint Estifanos,BOLE South,Through,529.0,80.85,12.8,0.0,12.8
+double,E1,Saint Joseph,ESTIFANOS From East,Left,298.0,125.78,29.4,0.0,29.4
+double,E1,Saint Joseph,ESTIFANOS From East,Through,567.0,168.37,223.0,174.4,48.6

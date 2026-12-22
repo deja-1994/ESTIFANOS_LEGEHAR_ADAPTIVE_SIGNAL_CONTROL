@@ -1,0 +1,8 @@
+Restored B56 junction folder. Run python verify.py in a fresh extraction.
+Open right60/SJ8_Research.sumocfg with SUMO-GUI to inspect the Right60 experiment.
+The compact download contains runnable inputs, code and the original summary tables.
+The full download adds regenerated trip evidence, logs and detailed results.
+The original working archive expired. The authoritative network was recovered
+directly from Silence5.net(1).xml, SHA256 e876d31a7123f7f7cff960f8ca2f4435c724bb5d1e3bf5ea16af1da2ade6ba4f.
+The separate 8506-trip compatibility pilot is retained as pilot42.csv only.
+No controller baseline has been approved.
