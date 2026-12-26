@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+  <laneAreaDetector id="B68_Stephen-outgoing_0" lane="Stephen-outgoing_0" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Stephen-outgoing_1" lane="Stephen-outgoing_1" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Stephen-outgoing_2" lane="Stephen-outgoing_2" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Stephen-outgoing_3" lane="Stephen-outgoing_3" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Stephen-outgoing_4" lane="Stephen-outgoing_4" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_St.Joseph-Outgoing_0" lane="St.Joseph-Outgoing_0" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_St.Joseph-Outgoing_1" lane="St.Joseph-Outgoing_1" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_St.Joseph-Outgoing_2" lane="St.Joseph-Outgoing_2" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_St.Joseph-Outgoing_3" lane="St.Joseph-Outgoing_3" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Legehar-Outgoing_0" lane="Legehar-Outgoing_0" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Legehar-Outgoing_1" lane="Legehar-Outgoing_1" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Legehar-Outgoing_2" lane="Legehar-Outgoing_2" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+  <laneAreaDetector id="B68_Legehar-Outgoing_3" lane="Legehar-Outgoing_3" pos="0" length="12" period="1" file="b68entry.xml" speedThreshold="0.1" timeThreshold="1" />
+</additional>

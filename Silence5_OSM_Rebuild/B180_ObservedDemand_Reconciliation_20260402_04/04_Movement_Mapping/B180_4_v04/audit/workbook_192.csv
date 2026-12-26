@@ -1,0 +1,193 @@
+﻿site,tls_id,survey_date,field_start,start_s,end_s,approach,main_edge,movement,observed,method,incoming,outgoing,sheet_index,source_cell,csv_approach,header_match,b93_approach
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,STADIUM From West,St.Joseph-Incoming,U-turn,5,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,1,B11,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,STADIUM From West,St.Joseph-Incoming,U-turn,6,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,1,B12,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,STADIUM From West,St.Joseph-Incoming,U-turn,4,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,1,B13,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,STADIUM From West,St.Joseph-Incoming,U-turn,5,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,1,B14,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,STADIUM From West,St.Joseph-Incoming,Right,200,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,1,C11,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,STADIUM From West,St.Joseph-Incoming,Right,255,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,1,C12,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,STADIUM From West,St.Joseph-Incoming,Right,271,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,1,C13,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,STADIUM From West,St.Joseph-Incoming,Right,300,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,1,C14,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,STADIUM From West,St.Joseph-Incoming,Through,169,controlled,St.Joseph-Incoming,Megenagna-Outgoing,1,D11,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,STADIUM From West,St.Joseph-Incoming,Through,210,controlled,St.Joseph-Incoming,Megenagna-Outgoing,1,D12,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,STADIUM From West,St.Joseph-Incoming,Through,218,controlled,St.Joseph-Incoming,Megenagna-Outgoing,1,D13,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,STADIUM From West,St.Joseph-Incoming,Through,247,controlled,St.Joseph-Incoming,Megenagna-Outgoing,1,D14,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,STADIUM From West,St.Joseph-Incoming,Left,31,controlled,St.Joseph-Incoming,4Kilo-outgoing,1,E11,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,STADIUM From West,St.Joseph-Incoming,Left,45,controlled,St.Joseph-Incoming,4Kilo-outgoing,1,E12,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,STADIUM From West,St.Joseph-Incoming,Left,53,controlled,St.Joseph-Incoming,4Kilo-outgoing,1,E13,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,STADIUM From West,St.Joseph-Incoming,Left,52,controlled,St.Joseph-Incoming,4Kilo-outgoing,1,E14,STADIUM From North,0,STADIUM West
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,4 KILO From North,4Kilo-Incoming,U-turn,0,unmapped field zero,,,1,F11,4 KILO From East,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,4 KILO From North,4Kilo-Incoming,U-turn,0,unmapped field zero,,,1,F12,4 KILO From East,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,4 KILO From North,4Kilo-Incoming,U-turn,0,unmapped field zero,,,1,F13,4 KILO From East,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,4 KILO From North,4Kilo-Incoming,U-turn,0,unmapped field zero,,,1,F14,4 KILO From East,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,4 KILO From North,4Kilo-Incoming,Right,108,branch proxy,151430192#0,4kilo-R,1,G11,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,4 KILO From North,4Kilo-Incoming,Right,99,branch proxy,151430192#0,4kilo-R,1,G12,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,4 KILO From North,4Kilo-Incoming,Right,96,branch proxy,151430192#0,4kilo-R,1,G13,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,4 KILO From North,4Kilo-Incoming,Right,121,branch proxy,151430192#0,4kilo-R,1,G14,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,4 KILO From North,4Kilo-Incoming,Through,127,controlled,4Kilo-Incoming,Bole-Outgoing,1,H11,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,4 KILO From North,4Kilo-Incoming,Through,126,controlled,4Kilo-Incoming,Bole-Outgoing,1,H12,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,4 KILO From North,4Kilo-Incoming,Through,125,controlled,4Kilo-Incoming,Bole-Outgoing,1,H13,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,4 KILO From North,4Kilo-Incoming,Through,155,controlled,4Kilo-Incoming,Bole-Outgoing,1,H14,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,4 KILO From North,4Kilo-Incoming,Left,41,controlled,4Kilo-Incoming,Megenagna-Outgoing,1,I11,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,4 KILO From North,4Kilo-Incoming,Left,28,controlled,4Kilo-Incoming,Megenagna-Outgoing,1,I12,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,4 KILO From North,4Kilo-Incoming,Left,24,controlled,4Kilo-Incoming,Megenagna-Outgoing,1,I13,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,4 KILO From North,4Kilo-Incoming,Left,34,controlled,4Kilo-Incoming,Megenagna-Outgoing,1,I14,4 KILO From East,0,4 KILO North
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,Megenagna From East,Megenagna-Incoming,U-turn,0,unmapped field zero,,,1,J11,Megenagna From South,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,Megenagna From East,Megenagna-Incoming,U-turn,0,unmapped field zero,,,1,J12,Megenagna From South,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,Megenagna From East,Megenagna-Incoming,U-turn,0,unmapped field zero,,,1,J13,Megenagna From South,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,Megenagna From East,Megenagna-Incoming,U-turn,0,unmapped field zero,,,1,J14,Megenagna From South,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,Megenagna From East,Megenagna-Incoming,Right,29,branch proxy,678126832,Megenagna-R,1,K11,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,Megenagna From East,Megenagna-Incoming,Right,28,branch proxy,678126832,Megenagna-R,1,K12,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,Megenagna From East,Megenagna-Incoming,Right,30,branch proxy,678126832,Megenagna-R,1,K13,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,Megenagna From East,Megenagna-Incoming,Right,29,branch proxy,678126832,Megenagna-R,1,K14,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,Megenagna From East,Megenagna-Incoming,Through,225,controlled,Megenagna-Incoming,Stephen-outgoing,1,L11,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,Megenagna From East,Megenagna-Incoming,Through,205,controlled,Megenagna-Incoming,Stephen-outgoing,1,L12,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,Megenagna From East,Megenagna-Incoming,Through,228,controlled,Megenagna-Incoming,Stephen-outgoing,1,L13,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,Megenagna From East,Megenagna-Incoming,Through,214,controlled,Megenagna-Incoming,Stephen-outgoing,1,L14,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,Megenagna From East,Megenagna-Incoming,Left,22,controlled,Megenagna-Incoming,Bole-Outgoing,1,M11,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,Megenagna From East,Megenagna-Incoming,Left,37,controlled,Megenagna-Incoming,Bole-Outgoing,1,M12,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,Megenagna From East,Megenagna-Incoming,Left,36,controlled,Megenagna-Incoming,Bole-Outgoing,1,M13,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,Megenagna From East,Megenagna-Incoming,Left,34,controlled,Megenagna-Incoming,Bole-Outgoing,1,M14,Megenagna From South,0,Megenagna East
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,BOLE From South,Bole-Incoming.57,U-turn,0,unmapped field zero,,,1,N11,BOLE From West,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,BOLE From South,Bole-Incoming.57,U-turn,0,unmapped field zero,,,1,N12,BOLE From West,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,BOLE From South,Bole-Incoming.57,U-turn,0,unmapped field zero,,,1,N13,BOLE From West,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,BOLE From South,Bole-Incoming.57,U-turn,0,unmapped field zero,,,1,N14,BOLE From West,0,
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,BOLE From South,Bole-Incoming.57,Right,2,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,1,O11,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,BOLE From South,Bole-Incoming.57,Right,3,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,1,O12,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,BOLE From South,Bole-Incoming.57,Right,2,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,1,O13,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,BOLE From South,Bole-Incoming.57,Right,5,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,1,O14,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,BOLE From South,Bole-Incoming.57,Through,123,controlled,Bole-Incoming.57,4Kilo-outgoing,1,P11,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,BOLE From South,Bole-Incoming.57,Through,164,controlled,Bole-Incoming.57,4Kilo-outgoing,1,P12,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,BOLE From South,Bole-Incoming.57,Through,112,controlled,Bole-Incoming.57,4Kilo-outgoing,1,P13,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,BOLE From South,Bole-Incoming.57,Through,130,controlled,Bole-Incoming.57,4Kilo-outgoing,1,P14,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:00:00,940,1840,BOLE From South,Bole-Incoming.57,Left,187,controlled,Bole-Incoming.57,Stephen-outgoing,1,Q11,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:15:00,1840,2740,BOLE From South,Bole-Incoming.57,Left,220,controlled,Bole-Incoming.57,Stephen-outgoing,1,Q12,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:30:00,2740,3640,BOLE From South,Bole-Incoming.57,Left,176,controlled,Bole-Incoming.57,Stephen-outgoing,1,Q13,BOLE From West,0,BOLE South
+Saint Estifanos,St.Stephen,2026-04-02,08:45:00,3640,4540,BOLE From South,Bole-Incoming.57,Left,177,controlled,Bole-Incoming.57,Stephen-outgoing,1,Q14,BOLE From West,0,BOLE South
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,STADIUM From West,Legehar-Incoming,U-turn,0,unmapped field zero,,,2,B11,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,STADIUM From West,Legehar-Incoming,U-turn,0,unmapped field zero,,,2,B12,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,STADIUM From West,Legehar-Incoming,U-turn,0,unmapped field zero,,,2,B13,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,STADIUM From West,Legehar-Incoming,U-turn,0,unmapped field zero,,,2,B14,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,STADIUM From West,Legehar-Incoming,Right,28,uncontrolled,Legehar-Incoming,Gotera-Outgoing,2,C11,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,STADIUM From West,Legehar-Incoming,Right,32,uncontrolled,Legehar-Incoming,Gotera-Outgoing,2,C12,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,STADIUM From West,Legehar-Incoming,Right,25,uncontrolled,Legehar-Incoming,Gotera-Outgoing,2,C13,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,STADIUM From West,Legehar-Incoming,Right,28,uncontrolled,Legehar-Incoming,Gotera-Outgoing,2,C14,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,STADIUM From West,Legehar-Incoming,Through,243,controlled,Legehar-Incoming,St.Joseph-Outgoing,2,D11,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,STADIUM From West,Legehar-Incoming,Through,290,controlled,Legehar-Incoming,St.Joseph-Outgoing,2,D12,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,STADIUM From West,Legehar-Incoming,Through,310,controlled,Legehar-Incoming,St.Joseph-Outgoing,2,D13,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,STADIUM From West,Legehar-Incoming,Through,286,controlled,Legehar-Incoming,St.Joseph-Outgoing,2,D14,STADIUM From North,0,STADIUM From West
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,STADIUM From West,Legehar-Incoming,Left,0,unmapped field zero,,,2,E11,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,STADIUM From West,Legehar-Incoming,Left,0,unmapped field zero,,,2,E12,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,STADIUM From West,Legehar-Incoming,Left,0,unmapped field zero,,,2,E13,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,STADIUM From West,Legehar-Incoming,Left,0,unmapped field zero,,,2,E14,STADIUM From North,0,
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GION From North,Ghion-Incoming,U-turn,0,uncontrolled,Ghion-Incoming,Ghion-Outgoing,2,F11,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GION From North,Ghion-Incoming,U-turn,0,uncontrolled,Ghion-Incoming,Ghion-Outgoing,2,F12,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GION From North,Ghion-Incoming,U-turn,0,uncontrolled,Ghion-Incoming,Ghion-Outgoing,2,F13,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GION From North,Ghion-Incoming,U-turn,1,uncontrolled,Ghion-Incoming,Ghion-Outgoing,2,F14,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GION From North,Ghion-Incoming,Right,30,branch proxy,E0,Ghion-R,2,G11,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GION From North,Ghion-Incoming,Right,36,branch proxy,E0,Ghion-R,2,G12,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GION From North,Ghion-Incoming,Right,30,branch proxy,E0,Ghion-R,2,G13,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GION From North,Ghion-Incoming,Right,29,branch proxy,E0,Ghion-R,2,G14,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GION From North,Ghion-Incoming,Through,45,controlled,Ghion-Incoming,Gotera-Outgoing,2,H11,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GION From North,Ghion-Incoming,Through,39,controlled,Ghion-Incoming,Gotera-Outgoing,2,H12,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GION From North,Ghion-Incoming,Through,35,controlled,Ghion-Incoming,Gotera-Outgoing,2,H13,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GION From North,Ghion-Incoming,Through,35,controlled,Ghion-Incoming,Gotera-Outgoing,2,H14,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GION From North,Ghion-Incoming,Left,134,controlled,Ghion-Incoming,St.Joseph-Outgoing,2,I11,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GION From North,Ghion-Incoming,Left,177,controlled,Ghion-Incoming,St.Joseph-Outgoing,2,I12,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GION From North,Ghion-Incoming,Left,144,controlled,Ghion-Incoming,St.Joseph-Outgoing,2,I13,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GION From North,Ghion-Incoming,Left,142,controlled,Ghion-Incoming,St.Joseph-Outgoing,2,I14,GION From East,0,GION From North
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,ESTIFANOS From East,St.Stephen-incoming,U-turn,2,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,2,J11,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,ESTIFANOS From East,St.Stephen-incoming,U-turn,3,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,2,J12,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,ESTIFANOS From East,St.Stephen-incoming,U-turn,3,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,2,J13,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,ESTIFANOS From East,St.Stephen-incoming,U-turn,2,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,2,J14,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,ESTIFANOS From East,St.Stephen-incoming,Right,211,branch proxy,St.Stephen-Incoming,E4,2,K11,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,ESTIFANOS From East,St.Stephen-incoming,Right,254,branch proxy,St.Stephen-Incoming,E4,2,K12,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,ESTIFANOS From East,St.Stephen-incoming,Right,215,branch proxy,St.Stephen-Incoming,E4,2,K13,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,ESTIFANOS From East,St.Stephen-incoming,Right,193,branch proxy,St.Stephen-Incoming,E4,2,K14,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,ESTIFANOS From East,St.Stephen-incoming,Through,336,controlled,St.Stephen-incoming,Legehar-Outgoing,2,L11,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,ESTIFANOS From East,St.Stephen-incoming,Through,352,controlled,St.Stephen-incoming,Legehar-Outgoing,2,L12,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,ESTIFANOS From East,St.Stephen-incoming,Through,325,controlled,St.Stephen-incoming,Legehar-Outgoing,2,L13,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,ESTIFANOS From East,St.Stephen-incoming,Through,299,controlled,St.Stephen-incoming,Legehar-Outgoing,2,L14,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,ESTIFANOS From East,St.Stephen-incoming,Left,70,controlled,St.Stephen-incoming,Gotera-Outgoing,2,M11,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,ESTIFANOS From East,St.Stephen-incoming,Left,117,controlled,St.Stephen-incoming,Gotera-Outgoing,2,M12,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,ESTIFANOS From East,St.Stephen-incoming,Left,87,controlled,St.Stephen-incoming,Gotera-Outgoing,2,M13,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,ESTIFANOS From East,St.Stephen-incoming,Left,73,controlled,St.Stephen-incoming,Gotera-Outgoing,2,M14,ESTIFANOS From South,0,ESTIFANOS From East
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GOTERA From South,Gotera-Incoming,U-turn,0,unmapped field zero,,,2,N11,GOTERA From West,0,
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GOTERA From South,Gotera-Incoming,U-turn,0,unmapped field zero,,,2,N12,GOTERA From West,0,
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GOTERA From South,Gotera-Incoming,U-turn,0,unmapped field zero,,,2,N13,GOTERA From West,0,
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GOTERA From South,Gotera-Incoming,U-turn,0,unmapped field zero,,,2,N14,GOTERA From West,0,
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GOTERA From South,Gotera-Incoming,Right,57,branch proxy,1231041677,Gotera-R,2,O11,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GOTERA From South,Gotera-Incoming,Right,56,branch proxy,1231041677,Gotera-R,2,O12,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GOTERA From South,Gotera-Incoming,Right,40,branch proxy,1231041677,Gotera-R,2,O13,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GOTERA From South,Gotera-Incoming,Right,45,branch proxy,1231041677,Gotera-R,2,O14,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GOTERA From South,Gotera-Incoming,Through,109,controlled,Gotera-Incoming,Ghion-Outgoing,2,P11,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GOTERA From South,Gotera-Incoming,Through,110,controlled,Gotera-Incoming,Ghion-Outgoing,2,P12,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GOTERA From South,Gotera-Incoming,Through,77,controlled,Gotera-Incoming,Ghion-Outgoing,2,P13,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GOTERA From South,Gotera-Incoming,Through,84,controlled,Gotera-Incoming,Ghion-Outgoing,2,P14,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:00:00,940,1840,GOTERA From South,Gotera-Incoming,Left,71,controlled,Gotera-Incoming,Legehar-Outgoing,2,Q11,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:15:00,1840,2740,GOTERA From South,Gotera-Incoming,Left,65,controlled,Gotera-Incoming,Legehar-Outgoing,2,Q12,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:30:00,2740,3640,GOTERA From South,Gotera-Incoming,Left,49,controlled,Gotera-Incoming,Legehar-Outgoing,2,Q13,GOTERA From West,0,GOTERA From South
+Saint Joseph,St.Joseph,2026-04-03,08:45:00,3640,4540,GOTERA From South,Gotera-Incoming,Left,56,controlled,Gotera-Incoming,Legehar-Outgoing,2,Q14,GOTERA From West,0,GOTERA From South
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,mexico From West,Mexico-Incoming,U-turn,7,uncontrolled,Mexico-Incoming,Mexico-Outgoing,3,B11,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,mexico From West,Mexico-Incoming,U-turn,9,uncontrolled,Mexico-Incoming,Mexico-Outgoing,3,B12,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,mexico From West,Mexico-Incoming,U-turn,8,uncontrolled,Mexico-Incoming,Mexico-Outgoing,3,B13,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,mexico From West,Mexico-Incoming,U-turn,10,uncontrolled,Mexico-Incoming,Mexico-Outgoing,3,B14,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,mexico From West,Mexico-Incoming,Right,19,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,3,C11,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,mexico From West,Mexico-Incoming,Right,20,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,3,C12,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,mexico From West,Mexico-Incoming,Right,15,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,3,C13,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,mexico From West,Mexico-Incoming,Right,15,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,3,C14,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,mexico From West,Mexico-Incoming,Through,260,controlled,Mexico-Incoming,Stadium-Outgoing,3,D11,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,mexico From West,Mexico-Incoming,Through,214,controlled,Mexico-Incoming,Stadium-Outgoing,3,D12,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,mexico From West,Mexico-Incoming,Through,229,controlled,Mexico-Incoming,Stadium-Outgoing,3,D13,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,mexico From West,Mexico-Incoming,Through,250,controlled,Mexico-Incoming,Stadium-Outgoing,3,D14,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,mexico From West,Mexico-Incoming,Left,51,controlled,Mexico-Incoming,Bherawi-Outgoing,3,E11,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,mexico From West,Mexico-Incoming,Left,52,controlled,Mexico-Incoming,Bherawi-Outgoing,3,E12,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,mexico From West,Mexico-Incoming,Left,53,controlled,Mexico-Incoming,Bherawi-Outgoing,3,E13,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,mexico From West,Mexico-Incoming,Left,48,controlled,Mexico-Incoming,Bherawi-Outgoing,3,E14,mexico From West,1,mexico From West
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,beharaw From North,Bherawi-Incoming,U-turn,4,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,3,F11,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,beharaw From North,Bherawi-Incoming,U-turn,7,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,3,F12,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,beharaw From North,Bherawi-Incoming,U-turn,8,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,3,F13,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,beharaw From North,Bherawi-Incoming,U-turn,5,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,3,F14,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,beharaw From North,Bherawi-Incoming,Right,26,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,3,G11,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,beharaw From North,Bherawi-Incoming,Right,54,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,3,G12,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,beharaw From North,Bherawi-Incoming,Right,68,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,3,G13,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,beharaw From North,Bherawi-Incoming,Right,78,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,3,G14,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,beharaw From North,Bherawi-Incoming,Through,68,controlled,Bherawi-Incoming,Cherkos-Outgoing,3,H11,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,beharaw From North,Bherawi-Incoming,Through,100,controlled,Bherawi-Incoming,Cherkos-Outgoing,3,H12,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,beharaw From North,Bherawi-Incoming,Through,71,controlled,Bherawi-Incoming,Cherkos-Outgoing,3,H13,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,beharaw From North,Bherawi-Incoming,Through,90,controlled,Bherawi-Incoming,Cherkos-Outgoing,3,H14,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,beharaw From North,Bherawi-Incoming,Left,167,controlled,Bherawi-Incoming,Stadium-Outgoing,3,I11,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,beharaw From North,Bherawi-Incoming,Left,209,controlled,Bherawi-Incoming,Stadium-Outgoing,3,I12,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,beharaw From North,Bherawi-Incoming,Left,160,controlled,Bherawi-Incoming,Stadium-Outgoing,3,I13,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,beharaw From North,Bherawi-Incoming,Left,184,controlled,Bherawi-Incoming,Stadium-Outgoing,3,I14,beharaw From North,1,beharaw From North
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,stadium East,Stadium-Incoming,U-turn,10,uncontrolled,Stadium-Incoming,Stadium-Outgoing,3,J11,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,stadium East,Stadium-Incoming,U-turn,8,uncontrolled,Stadium-Incoming,Stadium-Outgoing,3,J12,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,stadium East,Stadium-Incoming,U-turn,20,uncontrolled,Stadium-Incoming,Stadium-Outgoing,3,J13,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,stadium East,Stadium-Incoming,U-turn,15,uncontrolled,Stadium-Incoming,Stadium-Outgoing,3,J14,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,stadium East,Stadium-Incoming,Right,98,branch proxy,1175387137#1,Stadium-R,3,K11,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,stadium East,Stadium-Incoming,Right,48,branch proxy,1175387137#1,Stadium-R,3,K12,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,stadium East,Stadium-Incoming,Right,80,branch proxy,1175387137#1,Stadium-R,3,K13,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,stadium East,Stadium-Incoming,Right,75,branch proxy,1175387137#1,Stadium-R,3,K14,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,stadium East,Stadium-Incoming,Through,288,controlled,Stadium-Incoming,Mexico-Outgoing,3,L11,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,stadium East,Stadium-Incoming,Through,252,controlled,Stadium-Incoming,Mexico-Outgoing,3,L12,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,stadium East,Stadium-Incoming,Through,280,controlled,Stadium-Incoming,Mexico-Outgoing,3,L13,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,stadium East,Stadium-Incoming,Through,302,controlled,Stadium-Incoming,Mexico-Outgoing,3,L14,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,stadium East,Stadium-Incoming,Left,131,controlled,Stadium-Incoming,Cherkos-Outgoing,3,M11,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,stadium East,Stadium-Incoming,Left,76,controlled,Stadium-Incoming,Cherkos-Outgoing,3,M12,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,stadium East,Stadium-Incoming,Left,142,controlled,Stadium-Incoming,Cherkos-Outgoing,3,M13,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,stadium East,Stadium-Incoming,Left,80,controlled,Stadium-Incoming,Cherkos-Outgoing,3,M14,stadium East,1,stadium East
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,cherkos From south,Cherkos-Incoming,U-turn,4,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,3,N11,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,cherkos From south,Cherkos-Incoming,U-turn,5,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,3,N12,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,cherkos From south,Cherkos-Incoming,U-turn,3,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,3,N13,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,cherkos From south,Cherkos-Incoming,U-turn,7,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,3,N14,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,cherkos From south,Cherkos-Incoming,Right,8,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,3,O11,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,cherkos From south,Cherkos-Incoming,Right,5,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,3,O12,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,cherkos From south,Cherkos-Incoming,Right,10,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,3,O13,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,cherkos From south,Cherkos-Incoming,Right,9,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,3,O14,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,cherkos From south,Cherkos-Incoming,Through,124,controlled,Cherkos-Incoming,Bherawi-Outgoing,3,P11,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,cherkos From south,Cherkos-Incoming,Through,115,controlled,Cherkos-Incoming,Bherawi-Outgoing,3,P12,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,cherkos From south,Cherkos-Incoming,Through,128,controlled,Cherkos-Incoming,Bherawi-Outgoing,3,P13,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,cherkos From south,Cherkos-Incoming,Through,165,controlled,Cherkos-Incoming,Bherawi-Outgoing,3,P14,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:00:00,940,1840,cherkos From south,Cherkos-Incoming,Left,39,controlled,Cherkos-Incoming,Mexico-Outgoing,3,Q11,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:15:00,1840,2740,cherkos From south,Cherkos-Incoming,Left,41,controlled,Cherkos-Incoming,Mexico-Outgoing,3,Q12,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:30:00,2740,3640,cherkos From south,Cherkos-Incoming,Left,30,controlled,Cherkos-Incoming,Mexico-Outgoing,3,Q13,cherkos From south,1,cherkos From south
+Legehar,Legehar,2026-04-04,08:45:00,3640,4540,cherkos From south,Cherkos-Incoming,Left,56,controlled,Cherkos-Incoming,Mexico-Outgoing,3,Q14,cherkos From south,1,cherkos From south

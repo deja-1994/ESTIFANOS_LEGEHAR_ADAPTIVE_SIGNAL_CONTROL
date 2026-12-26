@@ -1,0 +1,40 @@
+{
+  "source_name": "b68routes.xml",
+  "source_sha256": "bd871ae13e1d3c31aa0ebd4c97602ce2bb7e2c67c6ae23f84e4e5bcdc2e91017",
+  "header": {
+    "net-file": "Critical_B179_InternalLaneChangeRestricted.net.xml",
+    "route-files": "Silence5.rou.xml",
+    "begin": "0",
+    "end": "7200",
+    "step-length": "0.5",
+    "seed": "76002"
+  },
+  "legacy_checks": 40,
+  "legacy_mismatches": 0,
+  "review": "Header and historical counts agree",
+  "note": "For audit only. Confirm run provenance and B180.5 before interpreting any differences.",
+  "distinct_vehicle_ids": 11084,
+  "depart_records": 11084,
+  "arrival_records": 11084,
+  "last_depart_s": 4663.0,
+  "last_arrival_s": 4890.5,
+  "departed_in_window": 8957,
+  "arrived_in_window": 8861,
+  "scheduled_before_window_with_passage_in_window": 335,
+  "full_route_occurrences": {
+    "branch": 2509,
+    "direct": 17637
+  },
+  "window_passages": 16137,
+  "window_passages_pre_scheduled": 563,
+  "field_target_sum": 16266,
+  "b180_5": "Still requires same-run statistics, final state, warnings and initialization assessment.",
+  "window_distinct_passing_ids": 9122,
+  "latest_passage_s_of_pre_scheduled": 1388.5,
+  "last_exit_at_mapped_pair_s": 4865.5,
+  "horizon_s": 7200,
+  "counted_boundary_1840": 2,
+  "excluded_at_4540": 1,
+  "evaluated_rows": 168,
+  "second_count_mismatches": 0
+}

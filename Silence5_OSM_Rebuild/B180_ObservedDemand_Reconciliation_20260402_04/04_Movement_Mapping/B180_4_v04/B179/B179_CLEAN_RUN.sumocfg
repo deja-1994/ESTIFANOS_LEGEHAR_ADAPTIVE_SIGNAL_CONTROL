@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+  <input>
+    <net-file value="Critical_B179_InternalLaneChangeRestricted.net.xml" />
+    <route-files value="Silence5.rou.xml" />
+    <additional-files value="outputs_B179_CLEAN_RUN/Bole.add.run.xml,outputs_B179_CLEAN_RUN/entry.add.run.xml" />
+  </input>
+  <output>
+    <summary-output value="outputs_B179_CLEAN_RUN/summary.xml" />
+    <tripinfo-output value="outputs_B179_CLEAN_RUN/b68trip.xml" />
+    <tripinfo-output.write-unfinished value="true" />
+    <vehroute-output value="outputs_B179_CLEAN_RUN/b68routes.xml" />
+    <vehroute-output.exit-times value="true" />
+    <vehroute-output.write-unfinished value="true" />
+    <lanechange-output value="outputs_B179_CLEAN_RUN/changes.xml" />
+    <collision-output value="outputs_B179_CLEAN_RUN/b68coll.xml" />
+    <statistic-output value="outputs_B179_CLEAN_RUN/b68stats.xml" />
+  </output>
+  <time>
+    <begin value="0" />
+    <end value="7200" />
+    <step-length value="0.5" />
+  </time>
+  <processing>
+    <collision.action value="warn" />
+    <collision.check-junctions value="true" />
+    <time-to-teleport value="-1" />
+  </processing>
+  <report>
+    <error-log value="outputs_B179_CLEAN_RUN/b68warnings.log" />
+    <duration-log.disable value="false" />
+    <no-step-log value="false" />
+    <step-log.period value="50" />
+  </report>
+  <random_number>
+    <seed value="76002" />
+  </random_number>
+</configuration>

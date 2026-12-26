@@ -1,0 +1,49 @@
+﻿site,tls_id,survey_date,approach,main_edge,movement,method,incoming,outgoing,lane_pairs,link_indices,xml_dir,observed_hour,route_occurrences_all,route_occurrences_pre,route_occurrences_scheduled_940_4540
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,U-turn,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,4>4,,t,20,43,7,36
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,Right,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,0>0 | 1>1,,R,1026,1212,262,950
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,Through,controlled,St.Joseph-Incoming,Megenagna-Outgoing,2>0 | 3>1,9 | 10,s,844,985,214,771
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,Left,controlled,St.Joseph-Incoming,4Kilo-outgoing,4>2,11,l,181,217,47,170
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,U-turn,unmapped field zero,,,,,,0,,,
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,Right,branch proxy,151430192#0,4kilo-R,0>0 | 0>1,,R,424,622,147,475
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,Through,controlled,4Kilo-Incoming,Bole-Outgoing,0>2 | 1>3,12 | 13,L,533,682,145,537
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,Left,controlled,4Kilo-Incoming,Megenagna-Outgoing,2>2,14,l,127,161,33,128
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,U-turn,unmapped field zero,,,,,,0,,,
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,Right,branch proxy,678126832,Megenagna-R,0>0 | 0>1,,R,116,142,25,117
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,Through,controlled,Megenagna-Incoming,Stephen-outgoing,0>0 | 1>1 | 2>2,0 | 1 | 2,s,872,1219,242,977
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,Left,controlled,Megenagna-Incoming,Bole-Outgoing,3>3,3,l,129,153,23,130
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,U-turn,unmapped field zero,,,,,,0,,,
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,Right,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,0>0,,r,12,16,4,12
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,Through,controlled,Bole-Incoming.57,4Kilo-outgoing,0>0 | 1>1,4 | 5,R,529,654,121,533
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,Left,controlled,Bole-Incoming.57,Stephen-outgoing,2>2 | 3>3 | 4>4,6 | 7 | 8,s,760,1061,210,851
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,U-turn,unmapped field zero,,,,,,0,,,
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,Right,uncontrolled,Legehar-Incoming,Gotera-Outgoing,0>0,,r,113,153,40,113
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,Through,controlled,Legehar-Incoming,St.Joseph-Outgoing,0>0 | 1>1 | 2>2,9 | 10 | 11,s,1129,1480,351,1129
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,Left,unmapped field zero,,,,,,0,,,
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,U-turn,uncontrolled,Ghion-Incoming,Ghion-Outgoing,2>2,,t,1,1,0,1
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,Right,branch proxy,E0,Ghion-R,0>0 | 0>1,,r,125,170,40,130
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,Through,controlled,Ghion-Incoming,Gotera-Outgoing,0>0 | 1>1,12 | 13,s,154,199,44,155
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,Left,controlled,Ghion-Incoming,St.Joseph-Outgoing,1>2 | 2>3,14 | 15,l,597,716,123,593
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,U-turn,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,3>3,,t,10,12,4,8
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,Right,branch proxy,St.Stephen-Incoming,E4,0>0 | 1>1,,R,873,990,216,774
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,Through,controlled,St.Stephen-incoming,Legehar-Outgoing,0>0 | 1>1,0 | 1,s,1312,1570,321,1249
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,Left,controlled,St.Stephen-incoming,Gotera-Outgoing,2>1 | 3>2,2 | 3,l,347,373,65,308
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,U-turn,unmapped field zero,,,,,,0,,,
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,Right,branch proxy,1231041677,Gotera-R,0>0 | 0>1,,r,198,249,52,197
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,Through,controlled,Gotera-Incoming,Ghion-Outgoing,0>0 | 0>1 | 1>2,4 | 5 | 6,s,380,483,100,383
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,Left,controlled,Gotera-Incoming,Legehar-Outgoing,1>2 | 2>3,7 | 8,l,241,341,59,282
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,U-turn,uncontrolled,Mexico-Incoming,Mexico-Outgoing,2>2,,t,34,47,13,34
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,Right,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,0>0,,r,69,85,15,70
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,Through,controlled,Mexico-Incoming,Stadium-Outgoing,0>0 | 1>1,9 | 10,s,953,1115,177,938
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,Left,controlled,Mexico-Incoming,Bherawi-Outgoing,2>1,11,l,204,258,52,206
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,U-turn,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,3>2,,t,24,28,4,24
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,Right,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,0>0,,r,226,275,47,228
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,Through,controlled,Bherawi-Incoming,Cherkos-Outgoing,0>1 | 1>2,12 | 13,s,329,404,73,331
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,Left,controlled,Bherawi-Incoming,Stadium-Outgoing,2>1 | 3>2,14 | 15,l,720,913,190,723
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,U-turn,uncontrolled,Stadium-Incoming,Stadium-Outgoing,3>2,,t,53,58,16,42
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,Right,branch proxy,1175387137#1,Stadium-R,0>0 | 0>1,,R,301,336,55,281
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,Through,controlled,Stadium-Incoming,Mexico-Outgoing,0>0 | 1>1 | 2>2,0 | 1 | 2,s,1122,1298,249,1049
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,Left,controlled,Stadium-Incoming,Cherkos-Outgoing,2>1 | 3>2,3 | 4,l,429,501,100,401
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,U-turn,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,3>2,,t,19,24,5,19
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,Right,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,0>0,,r,32,34,8,26
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,Through,controlled,Cherkos-Incoming,Bherawi-Outgoing,0>0 | 1>1 | 2>2,5 | 6 | 7,s,532,659,123,536
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,Left,controlled,Cherkos-Incoming,Mexico-Outgoing,3>1,8,l,166,207,40,167

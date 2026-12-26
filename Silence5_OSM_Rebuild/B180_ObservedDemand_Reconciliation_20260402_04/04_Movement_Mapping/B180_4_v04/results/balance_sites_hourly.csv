@@ -1,0 +1,4 @@
+﻿site,tls_id,survey_date,observed,simulated,sim_minus_obs,observed_direct,simulated_direct,observed_branch,simulated_branch,pre_scheduled_passages,scheduled_pair_occurrences,carried_in,carried_out,timing_net,assigned_minus_observed,pct_difference,actual_departure_pair_occurrences,earlier_departures_counted,current_departures_exiting_later
+Legehar,Legehar,2026-04-04,5213,5098,-115,4912,4820,301,278,185,5075,185,162,23,-138,-2.206,5074,184,160
+Saint Estifanos,St.Stephen,2026-04-02,5573,5713,140,5033,5122,540,591,175,5687,175,149,26,114,2.512,5686,175,148
+Saint Joseph,St.Joseph,2026-04-03,5480,5326,-154,4284,4231,1196,1095,203,5322,203,199,4,-158,-2.81,5310,203,187

@@ -1,0 +1,49 @@
+﻿site,tls_id,survey_date,approach,main_edge,field_start,start_s,end_s,observed,simulated,sim_minus_obs,observed_direct,simulated_direct,observed_branch,simulated_branch,pre_scheduled_passages
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,08:00:00,940,1840,265,263,-2,265,263,0,0,8
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,08:15:00,1840,2740,370,327,-43,370,327,0,0,0
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,08:30:00,2740,3640,307,340,33,307,340,0,0,0
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,08:45:00,3640,4540,357,359,2,357,359,0,0,0
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,08:00:00,940,1840,175,185,10,175,185,0,0,14
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,08:15:00,1840,2740,166,148,-18,166,148,0,0,0
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,08:30:00,2740,3640,171,169,-2,171,169,0,0,0
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,08:45:00,3640,4540,237,242,5,237,242,0,0,0
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,08:00:00,940,1840,337,331,-6,337,331,0,0,35
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,08:15:00,1840,2740,295,303,8,295,303,0,0,0
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,08:30:00,2740,3640,305,298,-7,305,298,0,0,0
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,08:45:00,3640,4540,323,322,-1,323,322,0,0,0
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,08:00:00,940,1840,527,455,-72,429,397,98,58,128
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,08:15:00,1840,2740,384,469,85,336,393,48,76,0
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,08:30:00,2740,3640,522,458,-64,442,387,80,71,0
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,08:45:00,3640,4540,472,429,-43,397,356,75,73,0
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,08:00:00,940,1840,276,283,7,168,163,108,120,6
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,08:15:00,1840,2740,253,252,-1,154,146,99,106,0
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,08:30:00,2740,3640,245,264,19,149,152,96,112,0
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,08:45:00,3640,4540,310,329,19,189,192,121,137,0
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,08:00:00,940,1840,312,312,0,312,312,0,0,15
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,08:15:00,1840,2740,387,389,2,387,389,0,0,0
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,08:30:00,2740,3640,290,337,47,290,337,0,0,0
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,08:45:00,3640,4540,312,349,37,312,349,0,0,0
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,08:00:00,940,1840,276,317,41,247,289,29,28,48
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,08:15:00,1840,2740,270,306,36,242,278,28,28,0
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,08:30:00,2740,3640,294,329,35,264,297,30,32,0
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,08:45:00,3640,4540,277,302,25,248,274,29,28,0
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,08:00:00,940,1840,405,484,79,405,484,0,0,106
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,08:15:00,1840,2740,516,538,22,516,538,0,0,0
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,08:30:00,2740,3640,546,466,-80,546,466,0,0,0
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,08:45:00,3640,4540,604,456,-148,604,456,0,0,0
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,08:00:00,940,1840,619,620,1,408,416,211,204,104
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,08:15:00,1840,2740,726,600,-126,472,424,254,176,0
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,08:30:00,2740,3640,630,566,-64,415,381,215,185,0
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,08:45:00,3640,4540,567,556,-11,374,354,193,202,0
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,08:00:00,940,1840,209,187,-22,179,156,30,31,6
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,08:15:00,1840,2740,252,252,0,216,215,36,37,0
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,08:30:00,2740,3640,209,224,15,179,191,30,33,0
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,08:45:00,3640,4540,207,215,8,178,185,29,30,0
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,08:00:00,940,1840,237,226,-11,180,176,57,50,16
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,08:15:00,1840,2740,231,193,-38,175,138,56,55,0
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,08:30:00,2740,3640,166,210,44,126,165,40,45,0
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,08:45:00,3640,4540,185,210,25,140,163,45,47,0
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,08:00:00,940,1840,271,332,61,271,332,0,0,77
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,08:15:00,1840,2740,322,340,18,322,340,0,0,0
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,08:30:00,2740,3640,335,291,-44,335,291,0,0,0
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,08:45:00,3640,4540,314,304,-10,314,304,0,0,0

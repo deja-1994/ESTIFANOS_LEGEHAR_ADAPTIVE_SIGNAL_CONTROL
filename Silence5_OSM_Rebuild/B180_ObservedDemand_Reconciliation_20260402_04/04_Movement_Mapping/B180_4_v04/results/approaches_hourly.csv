@@ -1,0 +1,13 @@
+﻿site,tls_id,survey_date,approach,main_edge,observed,simulated,sim_minus_obs,observed_direct,simulated_direct,observed_branch,simulated_branch,pre_scheduled_passages
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,1299,1289,-10,1299,1289,0,0,8
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,749,744,-5,749,744,0,0,14
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,1260,1254,-6,1260,1254,0,0,35
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,1905,1811,-94,1604,1533,301,278,128
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,1084,1128,44,660,653,424,475,6
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,1301,1387,86,1301,1387,0,0,15
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,1117,1254,137,1001,1138,116,116,48
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,2071,1944,-127,2071,1944,0,0,106
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,2542,2342,-200,1669,1575,873,767,104
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,877,878,1,752,747,125,131,6
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,819,839,20,621,642,198,197,16
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,1242,1267,25,1242,1267,0,0,77

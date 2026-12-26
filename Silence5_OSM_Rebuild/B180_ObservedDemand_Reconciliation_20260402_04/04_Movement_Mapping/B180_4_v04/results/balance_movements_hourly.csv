@@ -1,0 +1,43 @@
+﻿site,survey_date,approach,movement,method,incoming,outgoing,observed,simulated,sim_minus_obs,scheduled_pair_occurrences,carried_in,carried_out,timing_net,assigned_minus_observed,pct_difference,actual_departure_pair_occurrences,earlier_departures_counted,current_departures_exiting_later
+Saint Estifanos,2026-04-02,STADIUM From West,U-turn,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,20,36,16,36,1,1,0,16,80.0,36,1,1
+Saint Estifanos,2026-04-02,STADIUM From West,Right,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,1026,946,-80,950,41,45,-4,-76,-7.797,950,41,45
+Saint Estifanos,2026-04-02,STADIUM From West,Through,controlled,St.Joseph-Incoming,Megenagna-Outgoing,844,790,-54,771,51,32,19,-73,-6.398,771,51,32
+Saint Estifanos,2026-04-02,STADIUM From West,Left,controlled,St.Joseph-Incoming,4Kilo-outgoing,181,172,-9,170,13,11,2,-11,-4.972,170,13,11
+Saint Estifanos,2026-04-02,4 KILO From North,Right,branch proxy,151430192#0,4kilo-R,424,475,51,475,1,1,0,51,12.028,474,1,0
+Saint Estifanos,2026-04-02,4 KILO From North,Through,controlled,4Kilo-Incoming,Bole-Outgoing,533,527,-6,537,5,15,-10,4,-1.126,537,5,15
+Saint Estifanos,2026-04-02,4 KILO From North,Left,controlled,4Kilo-Incoming,Megenagna-Outgoing,127,126,-1,128,0,2,-2,1,-0.787,128,0,2
+Saint Estifanos,2026-04-02,Megenagna From East,Right,branch proxy,678126832,Megenagna-R,116,116,0,117,0,1,-1,1,0.0,117,0,1
+Saint Estifanos,2026-04-02,Megenagna From East,Through,controlled,Megenagna-Incoming,Stephen-outgoing,872,1013,141,977,48,12,36,105,16.17,977,48,12
+Saint Estifanos,2026-04-02,Megenagna From East,Left,controlled,Megenagna-Incoming,Bole-Outgoing,129,125,-4,130,0,5,-5,1,-3.101,130,0,5
+Saint Estifanos,2026-04-02,BOLE From South,Right,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,12,11,-1,12,0,1,-1,0,-8.333,12,0,1
+Saint Estifanos,2026-04-02,BOLE From South,Through,controlled,Bole-Incoming.57,4Kilo-outgoing,529,530,1,533,10,13,-3,4,0.189,533,10,13
+Saint Estifanos,2026-04-02,BOLE From South,Left,controlled,Bole-Incoming.57,Stephen-outgoing,760,846,86,851,5,10,-5,91,11.316,851,5,10
+Saint Joseph,2026-04-03,STADIUM From West,Right,uncontrolled,Legehar-Incoming,Gotera-Outgoing,113,116,3,113,8,5,3,0,2.655,113,8,5
+Saint Joseph,2026-04-03,STADIUM From West,Through,controlled,Legehar-Incoming,St.Joseph-Outgoing,1129,1151,22,1129,69,47,22,0,1.949,1129,69,47
+Saint Joseph,2026-04-03,GION From North,U-turn,uncontrolled,Ghion-Incoming,Ghion-Outgoing,1,1,0,1,0,0,0,0,0.0,1,0,0
+Saint Joseph,2026-04-03,GION From North,Right,branch proxy,E0,Ghion-R,125,131,6,130,1,0,1,5,4.8,130,1,0
+Saint Joseph,2026-04-03,GION From North,Through,controlled,Ghion-Incoming,Gotera-Outgoing,154,155,1,155,1,1,0,1,0.649,155,1,1
+Saint Joseph,2026-04-03,GION From North,Left,controlled,Ghion-Incoming,St.Joseph-Outgoing,597,591,-6,593,4,6,-2,-4,-1.005,593,4,6
+Saint Joseph,2026-04-03,ESTIFANOS From East,U-turn,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1,8,1,0,1,-2,-10.0,8,1,0
+Saint Joseph,2026-04-03,ESTIFANOS From East,Right,branch proxy,St.Stephen-Incoming,E4,873,767,-106,774,20,27,-7,-99,-12.142,773,20,26
+Saint Joseph,2026-04-03,ESTIFANOS From East,Through,controlled,St.Stephen-incoming,Legehar-Outgoing,1312,1264,-48,1249,65,50,15,-63,-3.659,1249,65,50
+Saint Joseph,2026-04-03,ESTIFANOS From East,Left,controlled,St.Stephen-incoming,Gotera-Outgoing,347,302,-45,308,18,24,-6,-39,-12.968,308,18,24
+Saint Joseph,2026-04-03,GOTERA From South,Right,branch proxy,1231041677,Gotera-R,198,197,-1,197,0,0,0,-1,-0.505,197,0,0
+Saint Joseph,2026-04-03,GOTERA From South,Through,controlled,Gotera-Incoming,Ghion-Outgoing,380,368,-12,383,14,29,-15,3,-3.158,373,14,19
+Saint Joseph,2026-04-03,GOTERA From South,Left,controlled,Gotera-Incoming,Legehar-Outgoing,241,274,33,282,2,10,-8,41,13.693,281,2,9
+Legehar,2026-04-04,mexico From West,U-turn,uncontrolled,Mexico-Incoming,Mexico-Outgoing,34,34,0,34,1,1,0,0,0.0,34,1,1
+Legehar,2026-04-04,mexico From West,Right,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,69,70,1,70,1,1,0,1,1.449,70,1,1
+Legehar,2026-04-04,mexico From West,Through,controlled,Mexico-Incoming,Stadium-Outgoing,953,945,-8,938,27,20,7,-15,-0.839,938,27,20
+Legehar,2026-04-04,mexico From West,Left,controlled,Mexico-Incoming,Bherawi-Outgoing,204,205,1,206,6,7,-1,2,0.49,207,5,7
+Legehar,2026-04-04,beharaw From North,U-turn,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,24,24,0,24,0,0,0,0,0.0,24,0,0
+Legehar,2026-04-04,beharaw From North,Right,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,226,227,1,228,5,6,-1,2,0.442,228,5,6
+Legehar,2026-04-04,beharaw From North,Through,controlled,Bherawi-Incoming,Cherkos-Outgoing,329,320,-9,331,2,13,-11,2,-2.736,331,2,13
+Legehar,2026-04-04,beharaw From North,Left,controlled,Bherawi-Incoming,Stadium-Outgoing,720,718,-2,723,1,6,-5,3,-0.278,723,1,6
+Legehar,2026-04-04,stadium East,U-turn,uncontrolled,Stadium-Incoming,Stadium-Outgoing,53,40,-13,42,2,4,-2,-11,-24.528,42,2,4
+Legehar,2026-04-04,stadium East,Right,branch proxy,1175387137#1,Stadium-R,301,278,-23,281,8,11,-3,-20,-7.641,280,8,10
+Legehar,2026-04-04,stadium East,Through,controlled,Stadium-Incoming,Mexico-Outgoing,1122,1083,-39,1049,85,51,34,-73,-3.476,1049,85,51
+Legehar,2026-04-04,stadium East,Left,controlled,Stadium-Incoming,Cherkos-Outgoing,429,410,-19,401,33,24,9,-28,-4.429,401,33,24
+Legehar,2026-04-04,cherkos From south,U-turn,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,19,19,0,19,0,0,0,0,0.0,19,0,0
+Legehar,2026-04-04,cherkos From south,Right,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,32,27,-5,26,1,0,1,-6,-15.625,26,1,0
+Legehar,2026-04-04,cherkos From south,Through,controlled,Cherkos-Incoming,Bherawi-Outgoing,532,533,1,536,13,16,-3,4,0.188,535,13,15
+Legehar,2026-04-04,cherkos From south,Left,controlled,Cherkos-Incoming,Mexico-Outgoing,166,165,-1,167,0,2,-2,1,-0.602,167,0,2

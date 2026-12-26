@@ -1,0 +1,108 @@
+{
+  "local_checks": {
+    "last_step": {
+      "arrived": "11084",
+      "collisions": "0",
+      "discarded": "0",
+      "duration": "0",
+      "ended": "11084",
+      "halting": "0",
+      "inserted": "11084",
+      "loaded": "11084",
+      "meanSpeed": "-1.00",
+      "meanSpeedRelative": "-1.00",
+      "meanTravelTime": "171.18",
+      "meanWaitingTime": "11.33",
+      "running": "0",
+      "stopped": "0",
+      "teleports": "0",
+      "time": "7199.50",
+      "waiting": "0"
+    },
+    "nonblank_log_lines": 0,
+    "statistics": {
+      "performance": {
+        "begin": "0.00",
+        "clockBegin": "49631.56",
+        "clockDuration": "4994.86",
+        "clockEnd": "54626.42",
+        "duration": "7200.00",
+        "end": "7200.00",
+        "personUpdatesPerSecond": "0.00",
+        "realTimeFactor": "1.44",
+        "traciDuration": "166.15",
+        "vehicleUpdatesPerSecond": "759.71"
+      },
+      "safety": {
+        "collisions": "0",
+        "emergencyBraking": "0",
+        "emergencyStops": "0"
+      },
+      "teleports": {
+        "jam": "0",
+        "total": "0",
+        "wrongLane": "0",
+        "yield": "0"
+      },
+      "vehicleTripStatistics": {
+        "count": "11084",
+        "departDelay": "11.09",
+        "departDelayWaiting": "0.00",
+        "duration": "171.18",
+        "routeLength": "877.78",
+        "speed": "5.94",
+        "timeLoss": "106.45",
+        "totalDepartDelay": "122959.76",
+        "totalTravelTime": "1897317.00",
+        "waitingTime": "83.14"
+      },
+      "vehicles": {
+        "inserted": "11084",
+        "loaded": "11084",
+        "running": "0",
+        "waiting": "0"
+      }
+    },
+    "step_records": 14400,
+    "tripinfo_check": {
+      "different_or_missing_arrivals": 0,
+      "different_or_missing_departures": 0,
+      "duplicates": 0,
+      "extra_ids": 0,
+      "missing_ids": 0,
+      "records": 11084
+    }
+  },
+  "originals_match": true,
+  "scope": "Local sibling files only. Run identity and technical contents need review.",
+  "supplementary_files": {
+    "Bole.add.run.xml": {
+      "original_sha256": "210b7b5ba895133ace2ec0f22824d70babfa8441cd233390dfeb9043f9ee88bd",
+      "shared_sha256": "66243b4804d873225e16412d160ec1e5ad7b961315f365b767ebb39114bc7d4a"
+    },
+    "b68coll.xml": {
+      "original_sha256": "baf2fcc60ce7c7bb0bb61d0f28b18992849a78c11786a0b2bdb6f0a6ac330795",
+      "shared_sha256": "838b10f1da51a6a2af078cfe565bfe703cde00b3d33065856d7696589749fa64"
+    },
+    "b68stats.xml": {
+      "original_sha256": "e9f6048ee925e9bbdfb20c2527d59fb56f5be120ee3c4078dc49e354b8ae0c5b",
+      "shared_sha256": "bbf93f7615d60d43b7f5433c27949889bf533de448677c79c77b0a51eb0432c7"
+    },
+    "b68trip.xml": {
+      "original_sha256": "4a78da42c225f6dd9e471a85c0672544bf502e5069fdf24b7e3a05f0aecd984d",
+      "shared_sha256": "604296f1b65223159597a7fed5aca27372073141ef4b718eba90a63d148e5624"
+    },
+    "b68warnings.log": {
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "shared_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "entry.add.run.xml": {
+      "original_sha256": "6d211bbe5314a4b882758ede92862b6d422abd0c2c9698d89381a53ffc640f20",
+      "shared_sha256": "72bd9f4185b7df0ec5c03c27c1a8f4a40a2e53e7d1ec9d6c0cecbf86ea4a2528"
+    },
+    "summary.xml": {
+      "original_sha256": "c945b16f9ba122198c33d6227d92128da17cc5a0c03ae2ece91ebf7ddff3bd54",
+      "shared_sha256": "3c9e6c354bb5d2c86fafcab1bfeab8dea7e80dc0cc70c6007a080a6a87db830c"
+    }
+  }
+}

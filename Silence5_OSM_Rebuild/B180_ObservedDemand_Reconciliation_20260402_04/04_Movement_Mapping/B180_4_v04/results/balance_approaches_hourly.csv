@@ -1,0 +1,13 @@
+﻿site,tls_id,survey_date,approach,main_edge,observed,simulated,sim_minus_obs,observed_direct,simulated_direct,observed_branch,simulated_branch,pre_scheduled_passages,scheduled_pair_occurrences,carried_in,carried_out,timing_net,assigned_minus_observed,pct_difference,actual_departure_pair_occurrences,earlier_departures_counted,current_departures_exiting_later
+Legehar,Legehar,2026-04-04,beharaw From North,Bherawi-Incoming,1299,1289,-10,1299,1289,0,0,8,1306,8,25,-17,7,-0.77,1306,8,25
+Legehar,Legehar,2026-04-04,cherkos From south,Cherkos-Incoming,749,744,-5,749,744,0,0,14,748,14,18,-4,-1,-0.668,747,14,17
+Legehar,Legehar,2026-04-04,mexico From West,Mexico-Incoming,1260,1254,-6,1260,1254,0,0,35,1248,35,29,6,-12,-0.476,1249,34,29
+Legehar,Legehar,2026-04-04,stadium East,Stadium-Incoming,1905,1811,-94,1604,1533,301,278,128,1773,128,90,38,-132,-4.934,1772,128,89
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4Kilo-Incoming,1084,1128,44,660,653,424,475,6,1140,6,18,-12,56,4.059,1139,6,17
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,Bole-Incoming.57,1301,1387,86,1301,1387,0,0,15,1396,15,24,-9,95,6.61,1396,15,24
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna-Incoming,1117,1254,137,1001,1138,116,116,48,1224,48,18,30,107,12.265,1224,48,18
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,St.Joseph-Incoming,2071,1944,-127,2071,1944,0,0,106,1927,106,89,17,-144,-6.132,1927,106,89
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,St.Stephen-incoming,2542,2342,-200,1669,1575,873,767,104,2339,104,101,3,-203,-7.868,2338,104,100
+Saint Joseph,St.Joseph,2026-04-03,GION From North,Ghion-Incoming,877,878,1,752,747,125,131,6,879,6,7,-1,2,0.114,879,6,7
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,Gotera-Incoming,819,839,20,621,642,198,197,16,862,16,39,-23,43,2.442,851,16,28
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,Legehar-Incoming,1242,1267,25,1242,1267,0,0,77,1242,77,52,25,0,2.013,1242,77,52

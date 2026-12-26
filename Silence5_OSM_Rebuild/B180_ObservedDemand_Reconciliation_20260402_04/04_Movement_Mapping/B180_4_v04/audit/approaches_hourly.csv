@@ -1,0 +1,13 @@
+﻿site,tls_id,survey_date,approach,csv_approach,main_edge,approach_from_node,node_dx_m,node_dy_m,observed_all,observed_direct,observed_branch,branch_pair,handoff_observed,field_restored,handoff_sim_direct_0_3600,old_clock_direct_minus_obs_direct,scheduled_route_occurrences_940_4540
+Saint Estifanos,St.Stephen,2026-04-02,STADIUM From West,STADIUM From North,St.Joseph-Incoming,5170751727,253.74,-34.89,2071,2071,0,,0,2071,1878,-193,1927
+Saint Estifanos,St.Stephen,2026-04-02,4 KILO From North,4 KILO From East,4Kilo-Incoming,5736089086,0.8,-103.81,1084,660,424,151430192#0 > 4kilo-R,1084,0,634,-26,1140
+Saint Estifanos,St.Stephen,2026-04-02,Megenagna From East,Megenagna From South,Megenagna-Incoming,cluster14181439513_1642556856_3305993139,-138.41,-11.23,1117,1001,116,678126832 > Megenagna-R,1117,0,1066,65,1224
+Saint Estifanos,St.Stephen,2026-04-02,BOLE From South,BOLE From West,Bole-Incoming.57,J1,-76.8,61.08,1301,1301,0,,1301,0,1358,57,1396
+Saint Joseph,St.Joseph,2026-04-03,STADIUM From West,STADIUM From North,Legehar-Incoming,clustercluster1656605665_5170751740_cluster271723034_5170751741,385.81,-57.16,1242,1242,0,,1242,0,1260,18,1242
+Saint Joseph,St.Joseph,2026-04-03,GION From North,GION From East,Ghion-Incoming,5663044108,41.58,-67.34,877,752,125,E0 > Ghion-R,877,0,724,-28,879
+Saint Joseph,St.Joseph,2026-04-03,ESTIFANOS From East,ESTIFANOS From South,St.Stephen-incoming,5663044120,-98.99,11.44,2542,1669,873,St.Stephen-Incoming > E4,2542,0,1497,-172,2339
+Saint Joseph,St.Joseph,2026-04-03,GOTERA From South,GOTERA From West,Gotera-Incoming,1642556860,1.67,67.63,819,621,198,1231041677 > Gotera-R,819,0,622,1,862
+Legehar,Legehar,2026-04-04,mexico From West,mexico From West,Mexico-Incoming,533590862,346.61,51.04,1260,1260,0,,1260,0,1138,-122,1248
+Legehar,Legehar,2026-04-04,beharaw From North,beharaw From North,Bherawi-Incoming,484584209,20.28,-117.18,1299,1299,0,,1299,0,1236,-63,1306
+Legehar,Legehar,2026-04-04,stadium East,stadium East,Stadium-Incoming,533591046,-114.53,-8.86,1905,1604,301,1175387137#1 > Stadium-R,1905,0,1409,-195,1773
+Legehar,Legehar,2026-04-04,cherkos From south,cherkos From south,Cherkos-Incoming,cluster533590897_5584858602,-17.98,77.65,749,749,0,,749,0,664,-85,748

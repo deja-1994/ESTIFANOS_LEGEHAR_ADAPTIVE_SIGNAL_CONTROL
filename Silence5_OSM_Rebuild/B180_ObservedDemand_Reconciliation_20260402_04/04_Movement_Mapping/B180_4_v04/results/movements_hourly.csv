@@ -1,0 +1,43 @@
+﻿site,survey_date,approach,movement,method,incoming,outgoing,observed,simulated,sim_minus_obs
+Saint Estifanos,2026-04-02,STADIUM From West,U-turn,uncontrolled,St.Joseph-Incoming,Stephen-outgoing,20,36,16
+Saint Estifanos,2026-04-02,STADIUM From West,Right,uncontrolled,St.Joseph-Incoming,Bole-Outgoing,1026,946,-80
+Saint Estifanos,2026-04-02,STADIUM From West,Through,controlled,St.Joseph-Incoming,Megenagna-Outgoing,844,790,-54
+Saint Estifanos,2026-04-02,STADIUM From West,Left,controlled,St.Joseph-Incoming,4Kilo-outgoing,181,172,-9
+Saint Estifanos,2026-04-02,4 KILO From North,Right,branch proxy,151430192#0,4kilo-R,424,475,51
+Saint Estifanos,2026-04-02,4 KILO From North,Through,controlled,4Kilo-Incoming,Bole-Outgoing,533,527,-6
+Saint Estifanos,2026-04-02,4 KILO From North,Left,controlled,4Kilo-Incoming,Megenagna-Outgoing,127,126,-1
+Saint Estifanos,2026-04-02,Megenagna From East,Right,branch proxy,678126832,Megenagna-R,116,116,0
+Saint Estifanos,2026-04-02,Megenagna From East,Through,controlled,Megenagna-Incoming,Stephen-outgoing,872,1013,141
+Saint Estifanos,2026-04-02,Megenagna From East,Left,controlled,Megenagna-Incoming,Bole-Outgoing,129,125,-4
+Saint Estifanos,2026-04-02,BOLE From South,Right,uncontrolled,Bole-Incoming.57,Megenagna-Outgoing,12,11,-1
+Saint Estifanos,2026-04-02,BOLE From South,Through,controlled,Bole-Incoming.57,4Kilo-outgoing,529,530,1
+Saint Estifanos,2026-04-02,BOLE From South,Left,controlled,Bole-Incoming.57,Stephen-outgoing,760,846,86
+Saint Joseph,2026-04-03,STADIUM From West,Right,uncontrolled,Legehar-Incoming,Gotera-Outgoing,113,116,3
+Saint Joseph,2026-04-03,STADIUM From West,Through,controlled,Legehar-Incoming,St.Joseph-Outgoing,1129,1151,22
+Saint Joseph,2026-04-03,GION From North,U-turn,uncontrolled,Ghion-Incoming,Ghion-Outgoing,1,1,0
+Saint Joseph,2026-04-03,GION From North,Right,branch proxy,E0,Ghion-R,125,131,6
+Saint Joseph,2026-04-03,GION From North,Through,controlled,Ghion-Incoming,Gotera-Outgoing,154,155,1
+Saint Joseph,2026-04-03,GION From North,Left,controlled,Ghion-Incoming,St.Joseph-Outgoing,597,591,-6
+Saint Joseph,2026-04-03,ESTIFANOS From East,U-turn,uncontrolled,St.Stephen-incoming,St.Joseph-Outgoing,10,9,-1
+Saint Joseph,2026-04-03,ESTIFANOS From East,Right,branch proxy,St.Stephen-Incoming,E4,873,767,-106
+Saint Joseph,2026-04-03,ESTIFANOS From East,Through,controlled,St.Stephen-incoming,Legehar-Outgoing,1312,1264,-48
+Saint Joseph,2026-04-03,ESTIFANOS From East,Left,controlled,St.Stephen-incoming,Gotera-Outgoing,347,302,-45
+Saint Joseph,2026-04-03,GOTERA From South,Right,branch proxy,1231041677,Gotera-R,198,197,-1
+Saint Joseph,2026-04-03,GOTERA From South,Through,controlled,Gotera-Incoming,Ghion-Outgoing,380,368,-12
+Saint Joseph,2026-04-03,GOTERA From South,Left,controlled,Gotera-Incoming,Legehar-Outgoing,241,274,33
+Legehar,2026-04-04,mexico From West,U-turn,uncontrolled,Mexico-Incoming,Mexico-Outgoing,34,34,0
+Legehar,2026-04-04,mexico From West,Right,uncontrolled,Mexico-Incoming,Cherkos-Outgoing,69,70,1
+Legehar,2026-04-04,mexico From West,Through,controlled,Mexico-Incoming,Stadium-Outgoing,953,945,-8
+Legehar,2026-04-04,mexico From West,Left,controlled,Mexico-Incoming,Bherawi-Outgoing,204,205,1
+Legehar,2026-04-04,beharaw From North,U-turn,uncontrolled,Bherawi-Incoming,Bherawi-Outgoing,24,24,0
+Legehar,2026-04-04,beharaw From North,Right,uncontrolled,Bherawi-Incoming,Mexico-Outgoing,226,227,1
+Legehar,2026-04-04,beharaw From North,Through,controlled,Bherawi-Incoming,Cherkos-Outgoing,329,320,-9
+Legehar,2026-04-04,beharaw From North,Left,controlled,Bherawi-Incoming,Stadium-Outgoing,720,718,-2
+Legehar,2026-04-04,stadium East,U-turn,uncontrolled,Stadium-Incoming,Stadium-Outgoing,53,40,-13
+Legehar,2026-04-04,stadium East,Right,branch proxy,1175387137#1,Stadium-R,301,278,-23
+Legehar,2026-04-04,stadium East,Through,controlled,Stadium-Incoming,Mexico-Outgoing,1122,1083,-39
+Legehar,2026-04-04,stadium East,Left,controlled,Stadium-Incoming,Cherkos-Outgoing,429,410,-19
+Legehar,2026-04-04,cherkos From south,U-turn,uncontrolled,Cherkos-Incoming,Cherkos-Outgoing,19,19,0
+Legehar,2026-04-04,cherkos From south,Right,uncontrolled,Cherkos-Incoming,Stadium-Outgoing,32,27,-5
+Legehar,2026-04-04,cherkos From south,Through,controlled,Cherkos-Incoming,Bherawi-Outgoing,532,533,1
+Legehar,2026-04-04,cherkos From south,Left,controlled,Cherkos-Incoming,Mexico-Outgoing,166,165,-1

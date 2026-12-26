@@ -1,0 +1,4 @@
+﻿site,tls_id,survey_date,observed,simulated,sim_minus_obs,observed_direct,simulated_direct,observed_branch,simulated_branch,pre_scheduled_passages
+Legehar,Legehar,2026-04-04,5213,5098,-115,4912,4820,301,278,185
+Saint Estifanos,St.Stephen,2026-04-02,5573,5713,140,5033,5122,540,591,175
+Saint Joseph,St.Joseph,2026-04-03,5480,5326,-154,4284,4231,1196,1095,203
